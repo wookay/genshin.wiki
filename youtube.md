@@ -1,0 +1,57 @@
+---------
+# 캐릭
+### 쿠사나리 데비
+- 쿠사나리 데비 https://www.youtube.com/watch?v=HK3KmnaCLjI
+
+### 피슬
+- 피슬 6돌   - C6 Fischl  https://youtu.be/5LiWY3vlp8M
+
+### 야란
+- 야란 3왕관  https://youtu.be/LisP7HtaIPY
+- 야란 전설 임무  https://youtu.be/RREUSVLNAL4
+- Chiki Chiki Yelan  https://youtu.be/Zhkf6XCCR1o
+- 해가 저무는 곳에 감춰진 꿈  https://www.youtube.com/watch?v=lRG5lb8PmdY
+- 夜蘭 - Yelan 🏹😎  https://www.youtube.com/watch?v=kSQIKa1cmqA
+
+### 코코미
+- 코츠즈미(小鼓) 마스터  https://youtu.be/tqXNo4mMGr8
+- 침추습검록 6권  https://youtu.be/PthLa70Gn6o
+- 라이덴 쇼군 2돌, 산고노미야 코코미 2돌  https://youtu.be/arQsCFP_qxE
+- 몽상 낙토의 죽음 - 코코미 솔로 클리어  https://youtu.be/n3mVFZC-OYU
+- 산호궁에서의 사색(思索)  https://www.youtube.com/watch?v=E4ewP5Zoodc
+- 거울 속 세계의 소리 - 코코미  https://youtu.be/WUF52ZF0vaI
+- 돌려줘 https://youtu.be/sYLiAKV53W8
+- 발사대 코코미 https://youtu.be/0qWGUom4jyw
+- 85레벨 코코미 https://youtu.be/xl8WJ32R1Gw
+
+### 리사
+- 술잔의 작은 꿈 - 리사, 진  https://youtu.be/83Mv6seG-dw
+
+### 라이덴 쇼군
+- 라이덴 쇼군 2돌, 산고노미야 코코미 2돌  https://youtu.be/arQsCFP_qxE
+- 더블 라이덴  https://youtu.be/b2yCVoNZjnQ
+- 라이덴 쇼군, 번개 행자 조합 - 무기, 성유물,  운명의 자리, 특성  https://youtu.be/omuawfzdafQ
+- 라이덴 쇼군, 번개 행자 조합  https://youtu.be/1hLhiGYLYk0
+
+### 감우
+- 윈드블룸 축제 - 바람의 노래 - 감우  https://youtu.be/Ua_EdkhlggA
+
+### 호두
+- 해등절 호두 https://youtu.be/DBevdAcU1FU
+- 축월절 호두 https://youtu.be/KnFc6a4i920
+- 윈드블룸 축제 - 바람의 노래 - 호두  https://youtu.be/5UEOSilMIDA
+- 호두 https://youtu.be/YqMTXIj81N8
+
+### 야에 미코
+- 야에 미코 - 고로 신사 대결 씬  https://youtu.be/OxKVNylwez0
+
+---------
+# 생축
+- 라이덴 쇼군 (June 26th) - 삼색 경단, 벚꽃 모찌, 경단 우유  https://youtu.be/vwocB4E-cJg
+- 리사 (June 9th) - 마법 스파게티, 고리고리 쥬스  https://youtu.be/fGUTsnNKeQI
+- 피슬 (May 27th) - 벚꽃 수구, 축복의 교향곡  https://youtu.be/gRPxiR_p6nU
+- 운근 (May 21st) - 흘호암  https://youtu.be/NTRMUnwc-ek
+
+
+---------
+# 층암거연
