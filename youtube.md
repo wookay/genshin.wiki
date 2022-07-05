@@ -47,6 +47,7 @@
 
 ---------
 # 생축
+- 바바라 (July 5th) - 통통 연꽃, 매운맛 스튜  https://youtu.be/URrRtFlhX50
 - 라이덴 쇼군 (June 26th) - 삼색 경단, 벚꽃 모찌, 경단 우유  https://youtu.be/vwocB4E-cJg
 - 리사 (June 9th) - 마법 스파게티, 고리고리 쥬스  https://youtu.be/fGUTsnNKeQI
 - 피슬 (May 27th) - 벚꽃 수구, 축복의 교향곡  https://youtu.be/gRPxiR_p6nU
