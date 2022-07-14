@@ -47,6 +47,7 @@
 
 ---------
 # 생축
+- 호두 (July 15th) - 유령 대행군, 생선 살코기  https://youtu.be/mkHZMCz_dSY
 - 바바라 (July 5th) - 통통 연꽃, 매운맛 스튜  https://youtu.be/URrRtFlhX50
 - 라이덴 쇼군 (June 26th) - 삼색 경단, 벚꽃 모찌, 경단 우유  https://youtu.be/vwocB4E-cJg
 - 리사 (June 9th) - 마법 스파게티, 고리고리 쥬스  https://youtu.be/fGUTsnNKeQI
