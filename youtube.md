@@ -4,6 +4,7 @@
 - 쿠사나리 데비 https://www.youtube.com/watch?v=HK3KmnaCLjI
 
 ### 피슬
+- 피슬  코스튬 - 극야의 진실된 꿈  [https://youtu.be/koSdq8WiVbQ](https://www.youtube.com/watch?v=koSdq8WiVbQ&t=0s)
 - 피슬 6돌   - C6 Fischl  https://youtu.be/5LiWY3vlp8M
 
 ### 야란
