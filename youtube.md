@@ -1,11 +1,17 @@
 ---------
 # 캐릭
-### 쿠사나리 데비
-- 쿠사나리 데비 https://www.youtube.com/watch?v=HK3KmnaCLjI
+
+### 모나
+- 모나 방 (여름 바다와 시의 여정 - 태고의 푸른 별)  https://youtu.be/EAqjm8PIHvw
+- 모나 일퀘 - 지불해야 될 건 지불하자  https://youtu.be/535FAyfQzQE
 
 ### 피슬
-- 피슬  코스튬 - 극야의 진실된 꿈  https://youtu.be/koSdq8WiVbQ
+- 연극이 끝난 후 (여름 바다와 시의 여정 - 유야의 고성)  https://youtu.be/Lc8lf7C0Coc
+- 피슬 코스튬 - 극야의 진실된 꿈  https://youtu.be/koSdq8WiVbQ
 - 피슬 6돌   - C6 Fischl  https://youtu.be/5LiWY3vlp8M
+
+### 쿠사나리 데비
+- 쿠사나리 데비 https://www.youtube.com/watch?v=HK3KmnaCLjI
 
 ### 야란
 - 야란 3왕관  https://youtu.be/LisP7HtaIPY
