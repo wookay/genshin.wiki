@@ -51,6 +51,7 @@
 
 ### 야에 미코
 - 야에 미코 - 고로 신사 대결 씬  https://youtu.be/OxKVNylwez0
+- 역신무녀  https://youtu.be/MRLc8qXF0gI
 
 ---------
 # 생축
@@ -63,5 +64,33 @@
 
 
 ---------
-# 지역
+[촙tv 이어보기]
+# 지역, 이벤트
+
+### 여름 바다와 시의 여정 
+- 소라를 원래 있어야 할 자리로 돌려놓기 (흩어진 과거의 조각 - 잘못된 위치의 소라)  https://youtu.be/3R-NWQC5toY
+- 밀실에서 벗어날 방법 찾기 (헛수고의 이유)  https://youtu.be/vfq515NW22k
+- 바닷소금이 묻은 열쇠 (별들의 전당 개방 후)  https://youtu.be/2DiGOJKrSKA
+- 모나 방 (태고의 푸른 별) https://youtu.be/EAqjm8PIHvw
+- 연극이 끝난 후 (유야의 고성) https://youtu.be/Lc8lf7C0Coc
+- 피슬 코스튬 - 극야의 진실된 꿈  https://youtu.be/koSdq8WiVbQ
+
 ### 층암거연
+* 층암거연 (지하 광구)
+  - 층암거연 - 폐쇄기 안전장치 해제하기 - 깜박이는 빈도 변경 - 낮은 빈도 2곳, 높은 빈도 1곳 - 3개 활성화 & 대포 발사  https://www.youtube.com/watch?v=WUL1UGMOXxo
+  - 층암거연 - 촉매 에너지를 자마란에게 나눠주기 (유명석 에너지가 부족합니다)  https://www.youtube.com/watch?v=I3zWPnNg0Kw
+  - 층암거연 - 유적 양쪽의 종 두드리기  https://www.youtube.com/watch?v=EufNPHJ9Aa0
+  - 층암거연 - 유적 꼭대기 층의 중앙 방으로 가기 (데인슬레이프 마신 임무)   https://www.youtube.com/watch?v=ybAlHwAmTUs
+  - 층암거연 - 임시 주요 갱도 북서쪽 문 열기 (뱀 바위 동굴 워프포인트 찍고 나서)   https://www.youtube.com/watch?v=FtfjGHtN_l8
+  - 층암거연 - 생명의 계곡 - 말라버린 씨앗 (거연 주요 광갱 남동쪽)  https://www.youtube.com/watch?v=QSo4JdtZVE8
+  - 층암거연 - 지경의 편지, 서늘한 유리 수정 - Zhiqiong's Letter, Frostglaze Crystal  https://www.youtube.com/watch?v=kiGio7Yi52o
+  - 층암거연 - 고대 생물 조사 - 이상한 돌의 사진 5장 - Photo of a Strange Rock  https://www.youtube.com/watch?v=WQjG0hbnQMQ
+  - 층암거연 - 푸른 심연의 보주 9개 - 유적에 있는 밀실을 열기 - Orb of the Blue Depths, CREDE TENEBRAE  https://www.youtube.com/watch?v=xvsHQX3D4GM
+
+* 층암거연 (지상)
+  - 층암거연 - 일곱신상 워프 포인트 찍기 https://www.youtube.com/watch?v=E_e_Byx83H0
+  - 층암거연 - 암중 협곡 비경 들어가기  https://www.youtube.com/watch?v=cDmsoYa8bXs
+  - 층암거연 - 노석 3개  https://www.youtube.com/watch?v=qdFNu9WvuCk
+  - 층암거연 - 교활한 토끼의 굴 업적 (거연 주요 광갱 북쪽 진입)  https://www.youtube.com/watch?v=owvxjkRYdo0
+  - 층암거연 - 탈리에신이 도둑맞은 반지 찾기 https://www.youtube.com/watch?v=Pq-UKBP1jIY
+  - 층암거연 - 천공 협곡 워프포인트 아래쪽에 있는 화려한 보물상자 열기  https://www.youtube.com/watch?v=2LZGKWo0EVc
