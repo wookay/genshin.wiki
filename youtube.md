@@ -2,6 +2,9 @@
 # 캐릭
 
 ### 모나
+- 모나 - 별들의 전당 - 운명의 자리  https://www.youtube.com/watch?v=-JAKX7RQTfg
+- 모나 - 난 가끔 현금이 없었을 뿐  https://www.youtube.com/watch?v=mDzdW_KTsTg
+- 모나 - 구름 속 화려한 보물 상자 (여름 바다와 시의 여정)  https://www.youtube.com/watch?v=8kCVcegm9NQ
 - 모나 방 (여름 바다와 시의 여정 - 태고의 푸른 별)  https://youtu.be/EAqjm8PIHvw
 - 모나 일퀘 - 지불해야 될 건 지불하자  https://youtu.be/535FAyfQzQE
 
@@ -55,6 +58,7 @@
 
 ---------
 # 생축
+- 엠버 (August 10th) - 달콤달콤꽃, 정찰 기사 바비큐!  [https://youtu.be/HKYtxpNVurM](https://www.youtube.com/watch?v=HKYtxpNVurM&t=0s)
 - 연비(July 28th) - 나름의 규칙, 축복의 연고  https://youtu.be/XjDc9FsTWBs
 - 호두 (July 15th) - 유령 대행군, 생선 살코기  https://youtu.be/mkHZMCz_dSY
 - 바바라 (July 5th) - 통통 연꽃, 매운맛 스튜  https://youtu.be/URrRtFlhX50
