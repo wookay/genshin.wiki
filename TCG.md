@@ -2,7 +2,8 @@ TCG  [[TCG Cards]]
 
 계1
  - 완성: 💦행추 🔥향릉 ⚡피슬
- - ❄️아야카 💦로데리아 ⚡사이노
+ - ❄️아야카 ❄️중운 💦행추           https://gall.dcinside.com/mgallery/board/view/?id=onshinproject&no=7948406&page=1
+ - 💦로데리아 ⚡사이노
  - 🌪️진
 
 계2
