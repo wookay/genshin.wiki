@@ -10,6 +10,7 @@ TCG  [[TCG Cards]]
  - 완성: ❄️감우 💦모나 🔥요이미야
  - 완성: 🍞응광 🔥베넷 ⚡레이저
  - ❄️디오나 🌪️설탕
+ - 츄츄왕 🔥베넷 채무처리인  https://m.dcinside.com/board/onshinproject/7958671
 
 계3
  - 완성: 🔥다이루크 ❄️중운 ⚡피슬
