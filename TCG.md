@@ -4,7 +4,7 @@ TCG  [[TCG Cards]]
  - 완성: 💦행추 🔥향릉 ⚡피슬
  - 완성: ❄️아야카 ❄️중운 💦행추           https://gall.dcinside.com/mgallery/board/view/?id=onshinproject&no=7948406&page=1
  - 💦로데리아 ⚡사이노
- - 🌪️진
+ - 🌪️진 모나 설탕https://m.dcinside.com/board/paimon/37020
 
 계2
  - 완성: ❄️감우 💦모나 🔥요이미야
