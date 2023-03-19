@@ -6,7 +6,11 @@ abyss
 
 Wenut
 시간 counting
-1
+https://www.youtube.com/watch?v=5c2IPplpR38
+09:12 후반 시작
+09:09 1 up
+09:04 1 down (5s)
+
 2
 3
 4
