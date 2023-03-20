@@ -4,17 +4,33 @@ abyss
 ```
 3번방
 
-Wenut
+Setekh Wenut  바람 침식 모래 벌레
 시간 counting
 https://www.youtube.com/watch?v=5c2IPplpR38
-09:12 후반 시작
-09:09 1 up
-09:04 1 down (5s)
+09:12 Floor 12 - Chamber 3 - Second Half 후반 시작
 
-2
-3
-4
-5
+09:09 1 up           WXY11      북12        Stream of Gales
+09:05 1 down         A5         ->남6                   
+
+09:01 2 up           E7         남6         Dig
+08:55 2 down         GW9        ->서9
+
+08:52 3 up           GK1 + VW2  북동1       Stormbreath
+08:44 3 down
+
+08:40 4 up           GWT4 -> R3 남동4       Dig
+08:34 4 down         VW2        ->북동2
+
+08:32 5 up           A10 -> GW9 북서10      Floating State
+08:26 5              E7                    hit the Windbite Bullets
+08:25 5              A5 + GWT4             become paralyzed (10s, loses 45% RES)
+08:10 5 down         R3 + VW2   북동2
+
+08:07 1 (2nd) up     VW2        북동2       Thrust
+08:02 1 (2nd) down   
+
+07:59 2 (2nd) up     WXY11      북12        Stream of Gales
+07:52 2 (2nd) down   WT9       서9
 ```
 - https://www.youtube.com/watch?v=vaOYaxF97mo
   How to BEAT 3.5 SPIRAL ABYSS Floor 11 & 12: Guide & Tips w/ 4-Star Teams! | Genshin Impact 3.5
