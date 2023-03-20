@@ -67,6 +67,8 @@ Destroy the Wind Bite Pellets in order to decrease the Setekh Wenut's RES, and i
 
 ```
 a2
+향베코데
+신카모감
 
 데향카코
 타알피도
