@@ -9,7 +9,7 @@ sudo apt-get -y install cuda-toolkit-12-3
 ```
 
 - https://wiki.yowu.dev/ko/dev/Ubuntu/ffmpeg-compile-with-nvidia-accelerator
-sudo apt install build-essential yasm cmake libtool libc6 libc6-dev unzip wget libnuma1 libnuma-dev openssl libssl-dev libass-dev libfdk-aac-dev libmp3lame-dev libopus-dev libtheora-dev libvorbis-dev libvpx-dev libx264-dev libx265-dev -
+sudo apt install build-essential yasm cmake libtool libc6 libc6-dev unzip wget libnuma1 libnuma-dev openssl libssl-dev libass-dev libfdk-aac-dev libmp3lame-dev libopus-dev libtheora-dev libvorbis-dev libvpx-dev libx264-dev libx265-dev -y
 
 ./configure \
 --enable-nonfree \
@@ -23,15 +23,13 @@ sudo apt install build-essential yasm cmake libtool libc6 libc6-dev unzip wget l
 --enable-libfdk-aac \
 --enable-libfreetype \
 --enable-libmp3lame \
+--enable-libopus \
+--enable-libtheora \
 --enable-libvorbis \
 --enable-libvpx \
 --enable-libx264 \
 --enable-libx265 \
 --enable-nonfree
-
---enable-libtheora \
---enable-libopus \
---disable-x86asm
 
 
 sudo apt-get install libfdk-aac-dev
