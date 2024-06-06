@@ -1,14 +1,17 @@
 |                       |      계1    |        계2      |
 |-----------------------|-------------|----------------|
-| 솔라리스 랭크           |  Rank 4     |    Rank 3      |
-| 연각 레벨              |   Lv 36      |     Lv 22     | 
+| 솔라리스 랭크           |  Rank 4     |    Rank 4      |
+| 연각 레벨              |   Lv 36      |     Lv 30     | 
 |                       |              |               |
-| 🔆방랑자 Rover Spectro |             | 5              |
-| 🌪️양양 Yangyang        | 53          | 16             |
-| 🔥치샤 Chixia          | 60          | 41             |
+| 🔆방랑자 Rover Spectro |             |                |
+| 🍥방랑자 Rover Havoc   | 51          | 5               |
+| 🌪️양양 Yangyang        | 53          | 19             |
+| 🔥치샤 Chixia          | 60          | 51             |
 | ❄️설지 Baizhi          | 51          | 1              |  
-| ❄️산화 Sanhua          | 52          |                |
-| 🍥방랑자 Rover Havoc   | 51          |                |
+| ❄️산화 Sanhua          | 52          | 1              |
 |                       |              |                |
-| 🔆벨리나 Verina        |             | 30              |
+| 🔆벨리나 Verina        |             | 51              |
 |                       |              |                |
+
+뽑을거
+- 🔥장리 Changli 长离
