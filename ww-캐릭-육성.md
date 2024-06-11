@@ -8,7 +8,7 @@
 | 🔆벨리나 Verina         |  -          | ✅    52        |
 | 🍥방랑자 Rover Havoc    | ✅c2 51     |    c2  5        |
 | 🍥도기 Taoqi  桃祈      |    c1  1     | 🚧c1 51        |
-| 🌪️양양 Yangyang 秧秧    | 🚧c1 53     |       21        |
+| 🌪️양양 Yangyang 秧秧    | 🚧c2 54     |       21        |
 | 🌪️알토 Aalto            | 🚧    1     |                 |
 | ⚡연무 Yuanwu 渊武      |    c2  1     |                 |
 | 🔥치샤 Chixia 炽霞       | ✅   61     | ✅   52        |
