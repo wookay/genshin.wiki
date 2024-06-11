@@ -11,7 +11,7 @@
 | 🌪️양양 Yangyang 秧秧    | 🚧c1 53     |       21        |
 | 🌪️알토 Aalto            | 🚧    1     |                 |
 | ⚡연무 Yuanwu 渊武      |    c2  1     |                 |
-| 🔥치샤 Chixia 炽霞       | ✅   60     | ✅   52        |
+| 🔥치샤 Chixia 炽霞       | ✅   61     | ✅   52        |
 | 🔥모르테피 Mortefi       |              |   c1  1        |
 | ❄️설지 Baizhi 白芷      | ✅   51      |       1        |  
 | ❄️산화 Sanhua 散华      | ✅c1 52      |       1        |
