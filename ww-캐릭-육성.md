@@ -7,12 +7,12 @@
 | 🔆방랑자 Rover Spectro  |             |                 |
 | 🔆벨리나 Verina         |  -          | ✅    52        |
 | 🍥방랑자 Rover Havoc    | ✅c2 51     |    c2  5        |
-| 🍥도기 Taoqi  桃祈      |    c1  1     | 🚧c1 51        |
+| 🍥도기 Taoqi  桃祈      |    c1  1     | ✅c2 52        |
 | 🌪️양양 Yangyang 秧秧    | 🚧c2 54     |       21        |
 | 🌪️알토 Aalto            | 🚧    1     |                 |
 | ⚡연무 Yuanwu 渊武      |    c2  1     |                 |
-| 🔥치샤 Chixia 炽霞       | ✅   61     | ✅   52        |
-| 🔥모르테피 Mortefi       |              |   c1  1        |
+| 🔥치샤 Chixia 炽霞       | ✅   61     | ✅c2 52        |
+| 🔥모르테피 Mortefi       |              |   c3  1        |
 | ❄️설지 Baizhi 白芷      | ✅   51      |       1        |  
 | ❄️산화 Sanhua 散华      | ✅c1 53      |       1        |
 |                        |               |                |
