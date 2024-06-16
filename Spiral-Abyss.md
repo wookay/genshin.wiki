@@ -1,4 +1,4 @@
-[[Imaginarium Theater]]  Spiral Abyss
+[[캐릭 육성]]  [[Imaginarium Theater]]  Spiral Abyss
 
 ## 계1
 | 🌪️🍞⚡🌱💦🔥❄️ | ⚔️무기          | 성유물     |
