@@ -1,7 +1,7 @@
 [[캐릭 육성]]  Imaginarium Theater  [[Spiral Abyss]]
 
-v4.7 🌪️⚡🔥
-v4.8 💦❄️🌪️
+* v4.7 🌪️⚡🔥
+* v4.8 💦❄️🌪️
 
 # 4.7
 ### 🌪️⚡🔥 캐릭터
