@@ -13,6 +13,7 @@
 | 🌪️블랙 스완 Black Swan  |    80        |                |                 |
 | 🌠은랑 Silver Wolf 銀狼 |    80        |                |                 |
 | 🌾레이시오 Dr. Ratio    |    80        |                |                 |
+| 🌾화합 척자             | c2 80        |                |                 |
 |                        |              |                |                 |
 | 🗡한아 Hanya 寒鴉       | c6 80        | c4 51          |                 |
 | 🔥보존 척자 Trailblazer | c6 80        | c3 61          |                  |
