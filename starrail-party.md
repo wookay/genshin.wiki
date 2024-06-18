@@ -1,19 +1,7 @@
+starrail 캐릭 육성  [[starrail party]]
+
 🗡🔥❄️⚡🌪️🌠🌾
 
-### 🌾웰트 Welt
-  https://game8.co/games/Honkai-Star-Rail/archives/405763
-```
-Main Stats
-  Body: CRIT Rate or Effect Hit %
-  Feet: SPD
-  Sphere: Imaginary DMG%
-  Rope: ATK% or Energy Regen
-Sub Stats
-  Effect Hit % ★★★
-  CRIT Rate ★★★
-  CRIT DMG ★★★
-  SPD ★★
-```
 
 ### 🗡로빈 Robin
   https://game8.co/games/Honkai-Star-Rail/archives/Robin-Best-Builds
@@ -28,4 +16,19 @@ Sub Stats
   HP% ★★
   DEF% ★★
   SPD ★
+```
+
+### 🌾웰트 Welt
+  https://game8.co/games/Honkai-Star-Rail/archives/405763
+```
+Main Stats
+  Body: CRIT Rate or Effect Hit %
+  Feet: SPD
+  Sphere: Imaginary DMG%
+  Rope: ATK% or Energy Regen
+Sub Stats
+  Effect Hit % ★★★
+  CRIT Rate ★★★
+  CRIT DMG ★★★
+  SPD ★★
 ```
