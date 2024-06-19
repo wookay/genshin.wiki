@@ -8,7 +8,7 @@ starrail 캐릭 육성  [[starrail builds]]
 | 🗡클라라 Clara         | c1 71         |                | 계1 클라라 행적작 |
 | 🔥히메코 Himeko 姫子    |    80        |                |                 |
 | 🔥계네빈 Guinaifen      | c6 80        |                |                 |
-| 🔥반디 Firefly 流螢     |    77        |                |                 |
+| 🔥반디 Firefly 流螢     |    77        |                | 계1 반디 행적작   |
 | ❄️완매 Ruan Mei 阮梅   |    80        |                |                 |
 | ⚡아케론 Acheron       | c2 77        |                |                 |
 | 🌪️브로냐 Bronya        |    79        |                |                 |
