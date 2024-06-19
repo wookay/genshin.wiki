@@ -8,6 +8,7 @@ starrail 캐릭 육성  [[starrail builds]]
 | 🗡클라라 Clara         | c1 71         |                | 계1 클라라 행적작 |
 | 🔥히메코 Himeko 姫子    |    80        |                |                 |
 | 🔥계네빈 Guinaifen      | c6 80        |                |                 |
+| 🔥반디 Firefly 流螢     |    77        |                |                 |
 | ❄️완매 Ruan Mei 阮梅   |    80        |                |                 |
 | ⚡아케론 Acheron       | c2 77        |                |                 |
 | 🌪️브로냐 Bronya        |    79        |                |                 |
@@ -15,7 +16,7 @@ starrail 캐릭 육성  [[starrail builds]]
 | 🌪️블랙 스완 Black Swan  |    80        |                |                 |
 | 🌠은랑 Silver Wolf 銀狼 |    80        |                |                 |
 | 🌾레이시오 Dr. Ratio    |    80        |                |                 |
-| 🌾화합 척자             | c2 80        |                |                 |
+| 🌾화합 척자             | c3 80        |                |                 |
 |                        |              |                |                 |
 | 🗡한아 Hanya 寒鴉       | c6 80        | c4 51          |                 |
 | 🔥보존 척자 Trailblazer | c6 80        | c3 71          |                  |
