@@ -26,7 +26,7 @@ starrail 캐릭 육성  [[starrail builds]]
 | 🌠링스 Lynx            | c6 80       |    71           |                  |
 | 🌠설의 Xueyi 雪衣      | c6 80        | c6 75           |                 |
 |                       |              |                 |                 |
-| 🗡로빈 Robin          |              |   71            |                 |
-| ⚡아를란 Arlan         |              |   68            | 계2 아를란 71 up |
+| 🗡로빈 Robin          |              |   75            |                 |
+| ⚡아를란 Arlan         |              |  68            | 계2 아를란 71 up |
 | 🌾웰트 Welt           |              |   61            | 계2 웰트 71 up   |
 |                       |              |                 |                 |
