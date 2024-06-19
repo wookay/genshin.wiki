@@ -1,4 +1,4 @@
-wish  [[play]]  [[bonsai]]
+[[play]]  wish  [[bonsai]]
 
 ### 원신 - 기원 기록
 * 계1
