@@ -32,9 +32,9 @@ wish [[bonsai]]
 
 ### 명조
 * 계1
-  - 🔆금희 Jinhsi 今汐
+  - 🔆금희 Jinhsi 今汐  June 28, 2024
 * 계2
-  - 🔥장리 Changli 長離
+  - 🔥장리 Changli 長離  July 18, 2024
 
 ### ELDEN RING
 * DLC - June 21, 2024
