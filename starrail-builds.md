@@ -1,6 +1,6 @@
 [[starrail 캐릭 육성]]  starrail builds
 
-* 👩‍🚀Relics and 🪀Ornament
+* 👩‍🚀Relics and 🪀Planar Ornament
   - 🪀불로인2 - 속도 120 이상이면 모든 아군 공격력 8% 증가 (웰트 속도 123, 로빈 속도 120)
 
 * https://github.com/wookay/starrail/wiki/party
