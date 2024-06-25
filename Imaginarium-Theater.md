@@ -1,5 +1,6 @@
 [[캐릭 육성]]  Imaginarium Theater  [[Spiral Abyss]]
 
+현실 속 환상극
 * https://homdgcat.wiki/gi/maze
 * v4.7 🔥⚡🌪️   2024/07/01 - 2024/08/01
 * v4.8 💦❄️🌪️  2024/08/01 - 2024/09/01
