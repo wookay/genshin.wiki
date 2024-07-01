@@ -1,3 +1,5 @@
+[[캐릭 육성]]  [[Imaginarium Theater]]  [[Spiral Abyss]]
+
 play  [[wish]]  [[bonsai]]
 
 ## 原神  
