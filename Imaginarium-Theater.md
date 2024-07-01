@@ -1,5 +1,5 @@
 [[캐릭 육성]]  Imaginarium Theater  [[Spiral Abyss]]
-- [[Imaginarium Theater party]]
+  - [[Imaginarium Theater party]]
 
 현실 속 환상극
 * https://homdgcat.wiki/gi/maze
