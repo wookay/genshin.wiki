@@ -1,3 +1,5 @@
+[[캐릭 육성]]  [[Imaginarium Theater]]  [[Spiral Abyss]]
+
 [[play]]  [[wish]]  bonsai
 
 |              |          | 원신               |           |             | 스타레일 | 명조     |  ZZZ          | 스팀      |
