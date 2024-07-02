@@ -4,7 +4,7 @@
 | 연각 레벨 Union Level   |   Lv 49      |     Lv 45      |               |
 | 데이터 스테이션 Data Bank |     21      |        21      |               |
 |                        |             |                 |               |
-| 🔆방랑자 Rover Spectro  |   c4 61     |                 |               |
+| 🔆방랑자 Rover Spectro  |   c5 61     |                 |               |
 | 🔆벨리나 Verina         |       -     | ✅    53        | 계2 벨리나 up  |
 | 🔆금희 Jinhsi 今汐      |        1     |        -        |               |
 | 🍥방랑자 Rover Havoc    |    c2 61     |    c2  5        |               |
