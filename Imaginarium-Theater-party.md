@@ -21,9 +21,10 @@
  - 신염 베넷 향릉
 
 ### 계3 - 2nd
- - 설탕 피슬 북두 향릉 리넷
- - 세토스 도리 레이저 연비 신염 베넷
- - 엠버
+ - v4.7 Imaginarium Theater - 6 Trial Characters and Only 4 Star Characters
+ - 설탕 피슬 북두 향릉
+ - 리넷 세토스 도리 레이저
+ - 연비 신염 베넷 엠버
 
 ----
 
