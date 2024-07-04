@@ -1,6 +1,6 @@
 | Zenless Zone Zero           |       |
 |-----------------------------|-------|
-| 로프넷 레벨  Inter-Knot Level | Lv 14 |
+| 로프넷 레벨  Inter-Knot Level | Lv 16 |
 |                             |       |
 
 | 🗡🔥❄️⚡✨                | Rank | Style   | Faction                 | Lv.     | W-Engines                 |
