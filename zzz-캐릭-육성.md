@@ -1,3 +1,13 @@
+| 🗡🔥❄️⚡✨                |      계1         |
+|-----------------------------|-----------------|
+| 로프넷 레벨  Inter-Knot Level |      Lv 06      |
+|                             |                 |
+| ⚡엔비  Anby                 |        1       |
+| ✨니콜  Nicole               |        1       |
+|  🗡코린  Corin               |        1       |
+
+
+
 호시미 미야비  HOSHIMI MIYABI
 
 https://namu.wiki/w/%ED%98%B8%EC%8B%9C%EB%AF%B8%20%EB%AF%B8%EC%95%BC%EB%B9%84
