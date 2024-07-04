@@ -1,10 +1,18 @@
-| 🗡🔥❄️⚡✨                |      계1         |
-|-----------------------------|-----------------|
-| 로프넷 레벨  Inter-Knot Level |      Lv 06      |
-|                             |                 |
-| ⚡엔비  Anby                 |        1       |
-| ✨니콜  Nicole               |        1       |
-|  🗡코린  Corin               |        1       |
+| Zenless Zone Zero           |       |
+|-----------------------------|-------|
+| 로프넷 레벨  Inter-Knot Level | Lv 08 |
+|                             |       |
+
+| 🗡🔥❄️⚡✨                | Rank | Style   | Faction                 | Lv. | W-Engines             |
+|-----------------------------|------|---------|-------------------------|-----|-----------------------|
+| ⚡엔비  Anby                | A   | Stun    | Cunning Hares            |   9 |  데마라 배터리 II형 Lv.9 |
+| 🗡코린  Corin Wickes        | A   | Attack  | Victoria Housekeeping Co |   9 |                        |
+| 🔥11호  Soldier 11          | S   | Attack  | Obol Squad               |  10 |                        |
+| ✨니콜  Nicole Demara       | A   | Support | Cunning Hares            |   9 |                        |
+| 🔥루시                       | A   | Support | Sons of Calydon          |   1 |                        |
+| ❄️미야비  Hoshimi Miyabi     | A   |         | Section 6                |     |                        |
+|                             |     |         |                          |     |                        |
+
 
 
 
