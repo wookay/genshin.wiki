@@ -1,17 +1,17 @@
 | Zenless Zone Zero           |       |
 |-----------------------------|-------|
-| 로프넷 레벨  Inter-Knot Level | Lv 12 |
+| 로프넷 레벨  Inter-Knot Level | Lv 14 |
 |                             |       |
 
-| 🗡🔥❄️⚡✨                | Rank | Style   | Faction                 | Lv.   | W-Engines                 |
-|-----------------------------|------|---------|-------------------------|-------|---------------------------|
-| ⚡엔비  Anby                | A   | Stun    | Cunning Hares            |  9    |  데마라 배터리 II형 Lv.10/20 |
-| 🗡코린  Corin Wickes        | A   | Attack  | Victoria Housekeeping Co |  9    |                           |
-| 🔥11호  Soldier 11          | S   | Attack  | Obol Squad               | 10/20 |                           |
-| ✨니콜  Nicole Demara       | A   | Support | Cunning Hares            |   9   |                           |
-| 🔥루시                       | A   | Support | Sons of Calydon          | 10/20 |                           |
-| ❄️미야비  Hoshimi Miyabi     | A   |         | Section 6                |       |                           |
-|                             |     |         |                          |       |                           |
+| 🗡🔥❄️⚡✨                | Rank | Style   | Faction                 | Lv.     | W-Engines                 |
+|-----------------------------|------|---------|-------------------------|---------|---------------------------|
+| ⚡엔비  Anby                | A    | Stun    | Cunning Hares            |     9    | 데마라 배터리 II형 Lv.10/20 |
+| 🗡코린  Corin Wickes        | A    | Attack  | Victoria Housekeeping Co | c2 15/20 |                           |
+| 🔥11호  Soldier 11          | S    | Attack  | Obol Squad               |    15/20 |                           |
+| ✨니콜  Nicole Demara       | A    | Support | Cunning Hares            |     9    |                           |
+| 🔥루시                       | A    | Support | Sons of Calydon          |   15/20  |                           |
+| ❄️미야비  Hoshimi Miyabi     | A    |         | Section 6                |          |                           |
+|                             |      |          |                         |          |                           |
 
 
 
