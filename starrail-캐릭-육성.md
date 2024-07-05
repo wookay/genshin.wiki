@@ -5,10 +5,10 @@ starrail 캐릭 육성  [[starrail builds]]
 |                    | 균형 레벨 Equilibrium Lv |          |       6      |         5      |                 |
 |                    | 개척 레벨 Trailblaze Lv  |          |   Lv 70      |     Lv 60      |                 |
 |                    |                         |          |             |                 |                 |
-| FUA                | 🗡클라라 Clara          |  파멸     | c1 71        |                | 계1 클라라 행적작  |
+| FUA                | 🗡클라라 Clara          |  파멸     | c1 80        |                | 계1 클라라 행적작  |
 | FUA                | 🔥히메코 Himeko 姫子     |  지식     |    80        |                |                 |
 | DOT                | 🔥계네빈 Guinaifen       |  공허    | c6 80        |                |                  |
-| BREAK              | 🔥반디 Firefly 流螢      |  파멸    |    77        |                | 계1 반디 행적작    |
+| BREAK              | 🔥반디 Firefly 流螢      |  파멸    |    80        |                | 계1 반디 행적작    |
 | BREAK, BUFF, DELAY | ❄️완매 Ruan Mei 阮梅    |  화합     |    80        |                |                 |
 | DEBUFF             | ⚡아케론 Acheron        |  공허     | c2 77        |                |                 |
 | ADVANCE, BUFF      | 🌪️브로냐 Bronya         |   화합    |    79        |                |                 |
