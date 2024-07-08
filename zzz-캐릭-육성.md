@@ -5,14 +5,15 @@
 
 | 🗡🔥❄️⚡✨                | Rank | Style   | Faction                    | Lv.       | W-Engines                 |
 |-----------------------------|------|---------|----------------------------|-----------|---------------------------|
-| ⚡엔비  Anby                | A    | Stun    | Cunning Hares               | c1 10/20 | 데마라 배터리 II형 Lv.10/20  |
-| 🗡코린  Corin Wickes        | A    | Attack  | Victoria Housekeeping Co    | c2 15/20 |                           |
-| 🔥11호  Soldier 11          | S    | Attack  | Obol Squad                  |    15/20 |                           |
+| ⚡엔비  Anby                | A    | Stun    | Cunning Hares               | c1 10/20 | 데마라 배터리 II형 Lv.20/20  |
+| 🗡코린  Corin Wickes        | A    | Attack  | Victoria Housekeeping Co    | c2 25/30 | 루나 초승달 Lv.20/20        |
+| 🔥11호  Soldier 11          | S    | Attack  | Obol Squad                  |    25/30 |                           |
 | ✨니콜  Nicole Demara       | A    | Support | Cunning Hares               |    10/20 |                           |
-| 🔥루시  Lucy                 | A    | Support | Sons of Calydon             | c1 15/20 |                           |
+| 🔥루시  Lucy                 | A    | Support | Sons of Calydon             | c1 21/30 |                           |
 | ❄️소우카쿠  Soukaku          | A    | Support | Section 6                   | c1 10/20 |                           |
 | ❄️미야비  Hoshimi Miyabi     |      |         | Section 6                  |           |                           |
 | ✨주연  Zhu Yuan            | S    | Attack  | Criminal Investigation Team |          |                           |
+| 🗡네코미야                   | S    | Attack  | Cunning Hares               |          |                           |
 |                             |      |         |                             |          |                           |
 |                             |      |         |                             |          |                           |
 
