@@ -1,22 +1,29 @@
 | Zenless Zone Zero           |       |
 |-----------------------------|-------|
-| 로프넷 레벨  Inter-Knot Level | Lv 30 |
+| 로프넷 레벨  Inter-Knot Level | Lv 31 |
 |                             |       |
 
 | 🗡🔥❄️⚡✨                | Rank | Style   | Faction                    | Lv.       | W-Engines                 |
 |-----------------------------|------|---------|----------------------------|-----------|---------------------------|
 | ⚡엔비  Anby                | A    | Stun    | Cunning Hares               | c1 10/20 | 데마라 배터리 II형 Lv.20/20  |
-| 🗡코린  Corin Wickes        | A    | Attack  | Victoria Housekeeping Co    | c2 35/40 | 루나 초승달 Lv.20/20        |
-| 🔥11호  Soldier 11          | S    | Attack  | Obol Squad                  |    25/30 |                           |
-| ✨니콜  Nicole Demara       | A    | Support | Cunning Hares               |    20/30 |                           |
+| 🗡파이퍼 휠  Piper Wheel     | A    | Anomaly | Sons of Calydon             | c1  1/10 | A1 뛰뛰빵빵 Lv.10/10        |
+| 🗡코린  Corin Wickes        | A    | Attack  | Victoria Housekeeping Co    | c2 35/40 | A1 하우스키퍼 Lv.30/30      |
+| 🔥11호  Soldier 11          | S    | Attack  | Obol Squad                  |    35/40 | A2 별빛 엔진 Lv.30/30       |
+| ✨니콜  Nicole Demara       | A    | Support | Cunning Hares               |    35/40 | B5 잔향 II형 Lv.0/10        |
 | 🔥루시  Lucy                 | A    | Support | Sons of Calydon             | c1 21/30 |                           |
 | ❄️소우카쿠  Soukaku          | A    | Support | Section 6                   | c1 10/20 |                           |
-| ❄️미야비  Hoshimi Miyabi     |      |         | Section 6                  |           |                           |
-| ✨주연  Zhu Yuan            | S    | Attack  | Criminal Investigation Team |          |                           |
-| 🗡네코미야                   | S    | Attack  | Cunning Hares               |          |                           |
+| ❄️미야비  Hoshimi Miyabi     |      |         | Section 6                  |           | 뽑음                      |
 |                             |      |         |                             |          |                           |
+| 🗡네코미야                   | S    | Attack  | Cunning Hares               |          |                           |
+| ✨주연  Zhu Yuan            | S    | Attack  | Criminal Investigation Team |          | 안뽑음                      |
 |                             |      |         |                             |          |                           |
 
+** 🤖방부  Bangboo
+| 🤖🗡리볼버부 Bangvolver    | 🗡코린 🗡파이퍼 (물리 속성 2)   | S  | Lv.20/20  |
+| 🤖🔥날쌘부 Rocketboo       | 🔥11호 🔥루시 (불 속성 2)       | S  | Lv.1/10   |
+| 🤖에밀리온 Amillion        | ✨니콜 ⚡엔비 (교활한 토끼굴 2)  | S  | S급 지정   |
+| 🤖탐험부                   |                (지원 1)        | A  | Lv.20/20  |
+|                           |                                |    |           |
 
 ** 진영  Faction
 - 교활한 토끼굴  Cunning Hares
