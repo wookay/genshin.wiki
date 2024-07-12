@@ -1,12 +1,12 @@
 | Zenless Zone Zero           |       |
 |-----------------------------|-------|
-| 로프넷 레벨  Inter-Knot Level | Lv 32 |
+| 로프넷 레벨  Inter-Knot Level | Lv 33 |
 |                             |       |
 
 | 🗡🔥❄️⚡✨                | Rank | Style   | Faction                    | Lv.       | W-Engines                 |
 |-----------------------------|------|---------|----------------------------|-----------|---------------------------|
 | ⚡엔비  Anby                | A    | Stun    | Cunning Hares               | c1 10/20 | 데마라 배터리 II형 Lv.20/20  |
-| 🗡파이퍼 휠  Piper Wheel     | A    | Anomaly | Sons of Calydon             | c1  1/10 | A1 뛰뛰빵빵 Lv.30/30        |
+| 🗡파이퍼 휠  Piper Wheel     | A    | Anomaly | Sons of Calydon             | c1 35/40 | A1 뛰뛰빵빵 Lv.30/30        |
 | 🗡코린  Corin Wickes        | A    | Attack  | Victoria Housekeeping Co    | c2 35/40 | A1 하우스키퍼 Lv.30/30      |
 | 🔥11호  Soldier 11          | S    | Attack  | Obol Squad                  |    35/40 | A2 별빛 엔진 Lv.30/30       |
 | ✨니콜  Nicole Demara       | A    | Support | Cunning Hares               |    35/40 | B5 잔향 II형 Lv.0/10        |
