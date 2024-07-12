@@ -6,12 +6,12 @@
 | 🗡🔥❄️⚡✨                | Rank | Style   | Faction                    | Lv.       | W-Engines                 |
 |-----------------------------|------|---------|----------------------------|-----------|---------------------------|
 | ⚡엔비  Anby                | A    | Stun    | Cunning Hares               | c1 10/20 | 데마라 배터리 II형 Lv.20/20  |
-| 🗡파이퍼 휠  Piper Wheel     | A    | Anomaly | Sons of Calydon             | c1  1/10 | A1 뛰뛰빵빵 Lv.10/10        |
+| 🗡파이퍼 휠  Piper Wheel     | A    | Anomaly | Sons of Calydon             | c1  1/10 | A1 뛰뛰빵빵 Lv.30/30        |
 | 🗡코린  Corin Wickes        | A    | Attack  | Victoria Housekeeping Co    | c2 35/40 | A1 하우스키퍼 Lv.30/30      |
 | 🔥11호  Soldier 11          | S    | Attack  | Obol Squad                  |    35/40 | A2 별빛 엔진 Lv.30/30       |
 | ✨니콜  Nicole Demara       | A    | Support | Cunning Hares               |    35/40 | B5 잔향 II형 Lv.0/10        |
 | 🔥루시  Lucy                 | A    | Support | Sons of Calydon             | c1 21/30 |                           |
-| ❄️소우카쿠  Soukaku          | A    | Support | Section 6                   | c1 10/20 |                           |
+| ❄️소우카쿠  Soukaku          | A    | Support | Section 6                   | c2 10/20 |                           |
 | ❄️미야비  Hoshimi Miyabi     |      |         | Section 6                  |           | 뽑음                      |
 |                             |      |         |                             |          |                           |
 | 🗡네코미야                   | S    | Attack  | Cunning Hares               |          |                           |
