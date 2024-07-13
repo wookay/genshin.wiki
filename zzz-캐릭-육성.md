@@ -1,6 +1,6 @@
 | Zenless Zone Zero           |       |
 |-----------------------------|-------|
-| 로프넷 레벨  Inter-Knot Level | Lv 33 |
+| 로프넷 레벨  Inter-Knot Level | Lv 34 |
 |                             |       |
 
 | 🗡🔥❄️⚡✨                | Rank | Style   | Faction                    | Lv.       | W-Engines                 |
@@ -9,7 +9,7 @@
 | 🗡파이퍼 휠  Piper Wheel     | A    | Anomaly | Sons of Calydon             | c1 35/40 | A1 뛰뛰빵빵 Lv.40/40        |
 | 🗡코린  Corin Wickes        | A    | Attack  | Victoria Housekeeping Co    | c2 35/40 | A1 하우스키퍼 Lv.40/40      |
 | 🔥11호  Soldier 11          | S    | Attack  | Obol Squad                  |    35/40 | A2 별빛 엔진 Lv.30/30       |
-| ✨니콜  Nicole Demara       | A    | Support | Cunning Hares               |    35/40 | B5 잔향 II형 Lv.0/10        |
+| ✨니콜  Nicole Demara       | A    | Support | Cunning Hares               |    35/40 | A1 시간의 파편 Lv.20/20     |
 | 🔥루시  Lucy                 | A    | Support | Sons of Calydon             | c1 21/30 |                           |
 | ❄️소우카쿠  Soukaku          | A    | Support | Section 6                   | c2 10/20 |                           |
 | ❄️미야비  Hoshimi Miyabi     |      |         | Section 6                  |           | 뽑음                      |
@@ -19,7 +19,7 @@
 |                             |      |         |                             |          |                           |
 
 ** 🤖방부  Bangboo
-| 🤖🗡리볼버부 Bangvolver    | 🗡코린 🗡파이퍼 (물리 속성 2)   | S  | Lv.20/20  |
+| 🤖🗡리볼버부 Bangvolver    | 🗡코린 🗡파이퍼 (물리 속성 2)   | S  | Lv.30/30  |
 | 🤖🔥날쌘부 Rocketboo       | 🔥11호 🔥루시 (불 속성 2)       | S  | Lv.1/10   |
 | 🤖에밀리온 Amillion        | ✨니콜 ⚡엔비 (교활한 토끼굴 2)  | S  | S급 지정   |
 | 🤖탐험부                   |                (지원 1)        | A  | Lv.20/20  |
