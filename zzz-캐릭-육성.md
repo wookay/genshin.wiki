@@ -1,6 +1,6 @@
 | Zenless Zone Zero           |       |
 |-----------------------------|-------|
-| 로프넷 레벨  Inter-Knot Level | Lv 35 |
+| 로프넷 레벨  Inter-Knot Level | Lv 36 |
 |                             |       |
 
 | 🗡🔥❄️⚡✨                | Rank | Style   | Faction                    | Lv.       | W-Engines                 |
@@ -42,6 +42,8 @@
 - 칼리돈의 자손  Sons of Calydon
 - 오볼로스 소대  Obol Squad
 
+루시
+Luciana Auxesis Theodoro de Montefio
 
 호시미 미야비  HOSHIMI MIYABI
 https://namu.wiki/w/%ED%98%B8%EC%8B%9C%EB%AF%B8%20%EB%AF%B8%EC%95%BC%EB%B9%84
