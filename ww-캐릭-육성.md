@@ -7,10 +7,10 @@ ww 캐릭 육성  [[ww 역경의 탑]]
 | 데이터 스테이션 Data Bank |     21      |        21      |               |
 |                        |             |                 |               |
 | 🔆방랑자 Rover Spectro  |   c5 71     |                 |               |
-| 🔆벨리나 Verina         |       -     | ✅    53        | 계2 벨리나 up  |
+| 🔆벨리나 Verina         |       -     | ✅    61        | 계2 벨리나 up  |
 | 🔆금희 Jinhsi 今汐      |        1     |        -        |               |
 | 🍥방랑자 Rover Havoc    |    c2 71     |    c2  5        |               |
-| 🍥도기 Taoqi  桃祈      |    c2  1     | ✅c3 52        | 계2 도기 up    |
+| 🍥도기 Taoqi  桃祈      |    c2  1     | ✅c3 61        | 계2 도기 up    |
 | 🍥단근 Danji 丹瑾       | ✅c1 71     |       -         | 계1 단근 스킬작 |
 | 🌪️양양 Yangyang 秧秧    | ✅c4 71     |       21        | 계1 양양 up    |
 | 🌪️알토 Aalto            |       3     |    c1 61        | 계2 알토 up    |
