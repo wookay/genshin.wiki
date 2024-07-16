@@ -42,8 +42,8 @@
 - 칼리돈의 자손  Sons of Calydon
 - 오볼로스 소대  Obol Squad
 
-루시
-Luciana Auxesis Theodoro de Montefio
+🔥루시 Luciana Auxesis Theodoro de Montefio
+⚡리나 Alexandrina Sebastiane
 
 호시미 미야비  HOSHIMI MIYABI
 https://namu.wiki/w/%ED%98%B8%EC%8B%9C%EB%AF%B8%20%EB%AF%B8%EC%95%BC%EB%B9%84
