@@ -1,5 +1,6 @@
 [[캐릭 육성]]  [[Imaginarium Theater]]  [[Spiral Abyss]]
   - [[Imaginarium Theater party]]
+  - [[play]]  [[wish]]  [[bonsai]]
   - genshin 캐릭 목록
 
 https://genshin-impact.fandom.com/wiki/Character/List
