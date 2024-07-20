@@ -2,14 +2,14 @@ zzz 캐릭 육성  [[zzz HDD]]
 
 | Zenless Zone Zero           |       |
 |-----------------------------|-------|
-| 로프넷 레벨  Inter-Knot Level | Lv 38 |
+| 로프넷 레벨  Inter-Knot Level | Lv 40 |
 |                             |       |
 
 | 🗡🔥❄️⚡✨                | Rank | Style   | Faction                    | Lv.       | W-Engines                 |
 |-----------------------------|------|---------|----------------------------|-----------|---------------------------|
 | ✨니콜  Nicole Demara       | A    | Support | Cunning Hares               |    40/40 | S1 흐느끼는 요람 Lv.40/40    |
 | 🗡파이퍼 휠  Piper Wheel     | A    | Anomaly | Sons of Calydon             | c1 40/40 | A1 뛰뛰빵빵 Lv.40/40        |
-| 🗡코린  Corin Wickes        | A    | Attack  | Victoria Housekeeping Co    | c2 35/40 | A1 하우스키퍼 Lv.40/40      |
+| 🗡코린  Corin Wickes        | A    | Attack  | Victoria Housekeeping Co    | c3 35/40 | A1 하우스키퍼 Lv.40/40      |
 | 🔥루시  Lucy                 | A    | Support | Sons of Calydon             | c2 40/40 | A1 시간의 파편 Lv.40/40     |
 | 🔥11호  Soldier 11          | S    | Attack  | Obol Squad                  |    35/40 | A2 별빛 엔진 Lv.30/30       |
 | ⚡엔비  Anby                | A    | Stun    | Cunning Hares               | c1 10/20 | 데마라 배터리 II형 Lv.20/20  |
