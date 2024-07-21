@@ -7,10 +7,10 @@ zzz 캐릭 육성  [[zzz HDD]]
 
 | 🗡🔥❄️⚡✨                | Rank | Style   | Faction                    | Lv.       | W-Engines                 |
 |-----------------------------|------|---------|----------------------------|-----------|---------------------------|
-| ✨니콜  Nicole Demara       | A    | Support | Cunning Hares               |    40/40 | S1 흐느끼는 요람 Lv.40/40    |
+| ✨니콜  Nicole Demara       | A    | Support | Cunning Hares               |    50/50 | S1 흐느끼는 요람 Lv.50/50    |
 | 🗡파이퍼 휠  Piper Wheel     | A    | Anomaly | Sons of Calydon             | c1 40/40 | A1 뛰뛰빵빵 Lv.40/40        |
-| 🗡코린  Corin Wickes        | A    | Attack  | Victoria Housekeeping Co    | c3 35/40 | A1 하우스키퍼 Lv.40/40      |
 | 🔥루시  Lucy                 | A    | Support | Sons of Calydon             | c2 40/40 | A1 시간의 파편 Lv.40/40     |
+| 🗡코린  Corin Wickes        | A    | Attack  | Victoria Housekeeping Co    | c3 35/40 | A1 하우스키퍼 Lv.40/40      |
 | 🔥11호  Soldier 11          | S    | Attack  | Obol Squad                  |    35/40 | A2 별빛 엔진 Lv.30/30       |
 | ⚡엔비  Anby                | A    | Stun    | Cunning Hares               | c1 10/20 | 데마라 배터리 II형 Lv.20/20  |
 | ❄️소우카쿠  Soukaku          | A    | Support | Section 6                   | c2 10/20 |                           |
@@ -30,7 +30,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🤖❄️사크부 Sharkboo       | ❄️미야비 ❄️소우카쿠 (얼음 속성 2)  | S1 | Lv.1/10   |
 | 🤖에밀리온 Amillion        |                                 | S1 | Lv.1/10  | 
 |                           |                                 |    |           |
-| 🤖아보카부 Avocaboo (힐)    |                    (지원 1)     | A1 | Lv.40/40  |
+| 🤖아보카부 Avocaboo (힐)    |                    (지원 1)     | A1 | Lv.50/50  |
 | 🤖탐험부 Exploreboo        |                    (지원 1)     | A3 | Lv.20/20  |
 | 🤖🔥울보부                 | (불 속성 2)                     | A2 |  Lv.10/20  |
 | 🤖🗡럭키부                | (물리 속성 2)                    | A2 |  Lv.1/10  |
