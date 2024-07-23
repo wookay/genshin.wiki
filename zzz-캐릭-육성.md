@@ -17,7 +17,8 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ❄️미야비  Hoshimi Miyabi     |      |         | Section 6                  |           | 뽑음                      |
 |                             |      |         |                             |          |                           |
 | 🗡네코미야                   | S    | Attack  | Cunning Hares               |          |                           |
-| ✨주연  Zhu Yuan            | S    | Attack  | Criminal Investigation Team |          | 안뽑음                      |
+| ⚡청의  Qingyi              | S    | Anomaly | Criminal Investigation Team |          | 명함                       |
+| ✨주연  Zhu Yuan            | S    | Attack  | Criminal Investigation Team |          | 안뽑음                     |
 |                             |      |         |                             |          |                           |
 
 ** 🤖방부  Bangboo
