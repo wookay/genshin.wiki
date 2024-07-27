@@ -7,23 +7,23 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 로프넷 레벨  Inter-Knot Level | Lv 42 |
 |                             |       |
 
-| 🗡🔥❄️⚡✨                | Rank | Style   | Faction                    | Lv.       | ⚙️ W-Engines              |
-|-----------------------------|------|---------|----------------------------|-----------|---------------------------|
-| 🗡파이퍼 휠  Piper Wheel     | A    | Anomaly | Sons of Calydon             | c1 50/50 | A1 뛰뛰빵빵 Lv.50/50        |
-| 🗡코린  Corin Wickes        | A    | Attack  | Victoria Housekeeping Co    | c3 35/40 | A1 하우스키퍼 Lv.40/40      |
-| ⚡엔비  Anby                | A    | Stun    | Cunning Hares               | c1 20/20 | 데마라 배터리 II형 Lv.20/20  |
-|                             |      |         |                             |          |                           |
-| ✨니콜  Nicole Demara       | A    | Support | Cunning Hares               |    50/50 | S1 흐느끼는 요람 Lv.50/50    |
-| 🔥루시  Lucy                 | A    | Support | Sons of Calydon             | c2 45/40 | A1 시간의 파편 Lv.40/40     |
-| 🔥11호  Soldier 11          | S    | Attack  | Obol Squad                  |    50/50 | A2 별빛 엔진 Lv.50/50       |
-|                             |      |         |                             |          |                           |
-| ❄️소우카쿠  Soukaku          | A    | Support | Section 6                   | c2 10/20 |                           |
-| ❄️미야비  Hoshimi Miyabi     |      |         | Section 6                  |           | 뽑음                      |
-|                             |      |         |                             |          |                           |
-| 🗡네코미야                   | S    | Attack  | Cunning Hares               |          |                           |
-| ⚡청의  Qingyi              | S    | Anomaly | Criminal Investigation Team |          | 명함                       |
-| ✨주연  Zhu Yuan            | S    | Attack  | Criminal Investigation Team |          | 안뽑음                     |
-|                             |      |         |                             |          |                           |
+| 🗡🔥❄️⚡✨                | Rank | Style   | Faction                    | Lv.       | ⚙️ W-Engines              |                        |
+|-----------------------------|------|---------|----------------------------|-----------|---------------------------|------------------------|
+| 🗡파이퍼 휠  Piper Wheel     | A    | Anomaly | Sons of Calydon             | c1 50/50 | A1 뛰뛰빵빵 Lv.50/50        | Roaring Ride           |
+| 🗡코린  Corin Wickes        | A    | Attack  | Victoria Housekeeping Co    | c3 35/40 | A1 하우스키퍼 Lv.40/40      | Housekeeper             |
+| ⚡엔비  Anby                | A    | Stun    | Cunning Hares               | c1 20/20 | 데마라 배터리 II형 Lv.20/20  | Demara Battery Mark II  |
+|                             |      |         |                             |          |                           |                         |
+| ✨니콜  Nicole Demara       | A    | Support | Cunning Hares               |    50/50 | S1 흐느끼는 요람 Lv.50/50    | Weeping Cradle          |
+| 🔥루시  Lucy                 | A    | Support | Sons of Calydon             | c2 45/40 | A1 시간의 파편 Lv.40/40     | Slice of Time           |
+| 🔥11호  Soldier 11          | S    | Attack  | Obol Squad                  |    50/50 | A2 별빛 엔진 Lv.50/50       | Starlight Engine        |
+|                             |      |         |                             |          |                           |                         |
+| ❄️소우카쿠  Soukaku          | A    | Support | Section 6                   | c2 10/20 |                           |                         |
+| ❄️미야비  Hoshimi Miyabi     |      |         | Section 6                  |           | 뽑음                      |                         |
+|                             |      |         |                             |          |                           |                         |
+| 🗡네코미야                   | S    | Attack  | Cunning Hares               |          |                           |                         |
+| ⚡청의  Qingyi              | S    | Anomaly | Criminal Investigation Team |          | 명함                       |                         |
+| ✨주연  Zhu Yuan            | S    | Attack  | Criminal Investigation Team |          | 안뽑음                     |                         |
+|                             |      |         |                             |          |                           |                         |
 
 ** 🤖방부  Bangboo
  * 지원 - 🔥루시 ✨니콜 ❄️소우카쿠
