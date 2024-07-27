@@ -1,5 +1,7 @@
 zzz 캐릭 육성  [[zzz HDD]]
 
+[[zzz 미야비]]
+
 | Zenless Zone Zero           |       |
 |-----------------------------|-------|
 | 로프넷 레벨  Inter-Knot Level | Lv 42 |
