@@ -19,9 +19,9 @@ zzz 캐릭 육성  [[zzz HDD]]
 |                             |      |         |                             |          |                           |                         |
 | ❄️소우카쿠  Soukaku          | A    | Support | Section 6                   | c2 10/20 |                           |                         |
 | ❄️미야비  Hoshimi Miyabi     |      |         | Section 6                  |           | 뽑음                      |                         |
-|                             |      |         |                             |          |                           |                         |
-| 🗡네코미야                   | S    | Attack  | Cunning Hares               |          |                           |                         |
 | ⚡청의  Qingyi              | S    | Anomaly | Criminal Investigation Team |          | 명함                       |                         |
+|                             |      |         |                             |          |                           |                         |
+| 🗡네코미야  Nekomiya Mana    | S    | Attack  | Cunning Hares               |          |                           |                         |
 | ✨주연  Zhu Yuan            | S    | Attack  | Criminal Investigation Team |          | 안뽑음                     |                         |
 |                             |      |         |                             |          |                           |                         |
 
