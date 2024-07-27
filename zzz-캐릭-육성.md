@@ -9,7 +9,6 @@ zzz 캐릭 육성  [[zzz HDD]]
 
 | 🗡🔥❄️⚡✨                | Rank | Style   | Faction                    | Lv.       | ⚙️ W-Engines              |
 |-----------------------------|------|---------|----------------------------|-----------|---------------------------|
-
 | 🗡파이퍼 휠  Piper Wheel     | A    | Anomaly | Sons of Calydon             | c1 50/50 | A1 뛰뛰빵빵 Lv.50/50        |
 | 🗡코린  Corin Wickes        | A    | Attack  | Victoria Housekeeping Co    | c3 35/40 | A1 하우스키퍼 Lv.40/40      |
 | ⚡엔비  Anby                | A    | Stun    | Cunning Hares               | c1 10/20 | 데마라 배터리 II형 Lv.20/20  |
