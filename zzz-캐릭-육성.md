@@ -58,6 +58,6 @@ zzz 캐릭 육성  [[zzz HDD]]
 - 칼리돈의 자손  Sons of Calydon
 - 오볼로스 소대  Obol Squad
 
-** 캐릭
+** 에이전트  Agents
 - 🔥루시 Luciana Auxesis Theodoro de Montefio
 - ⚡리나 Alexandrina Sebastiane
