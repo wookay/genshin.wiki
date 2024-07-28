@@ -15,8 +15,8 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ⚡엔비  Anby                | A    | Stun    | Cunning Hares               | c1 20/20 | 데마라 배터리 II형 Lv.20/20  | Demara Battery Mark II  |
 |                             |      |         |                             |          |                           |                         |
 | ✨니콜  Nicole Demara       | A    | Support | Cunning Hares               |    50/50 | S1 흐느끼는 요람 Lv.50/50    | Weeping Cradle          |
-| 🔥루시  Lucy                 | A    | Support | Sons of Calydon             | c2 45/40 | A1 시간의 파편 Lv.40/40     | Slice of Time           |
-| 🔥11호  Soldier 11          | S    | Attack  | Obol Squad                  |    50/50 | A2 별빛 엔진 Lv.50/50       | Starlight Engine        |
+| 🔥루시  Lucy                 | A    | Support | Sons of Calydon             | c2 45/40 | A2 시간의 파편 Lv.40/40     | Slice of Time           |
+| 🔥11호  Soldier 11          | S    | Attack  | Obol Squad                  |    50/50 | A3 별빛 엔진 Lv.50/50       | Starlight Engine        |
 |                             |      |         |                             |          |                           |                         |
 | ❄️소우카쿠  Soukaku          | A    | Support | Section 6                   | c2 10/20 |                           |                         |
 | ❄️미야비  Hoshimi Miyabi     |      |         | Section 6                  |           | 뽑음                      |                         |
