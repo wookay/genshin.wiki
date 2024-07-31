@@ -19,13 +19,14 @@ starrail 캐릭 육성  [[starrail builds]]
 | BREAK, BUFF, DELAY | 🌾화합 척자             |  화합     | c3 80        |                |                 |
 |                    |                         |          |             |                |                 |
 |                    | ❄️삼칠 Mar. 7th         |  보존     | c6 80       |                |                 |
+|                    | 🌾삼칠 Mar. 7th         |  수렵     | c1 80       |                |                 |
 | BUFF               | 🗡한아 Hanya 寒鴉       |          | c6 80        | c5 51          |                 |
 | BUFF               | 🔥아스타 Asta | 화합     |          |              |                |                 |
 | BREAK, DEBUFF      | 🔥보존 척자 Trailblazer |  보존     | c6 80        | c3 71          |                  |
 | FUA                | ❄️헤르타 Herta         |  지식     | c6 80        | c4 51          |                  |
 | DEBUFF             | ❄️페라 Pela            |  공허    | c6 80        |     20          |                  |
 | SP-UNFRIENDLY      | 🌠청작 Qingque 青雀    |   지식    | c6 80        | c1 31          |                   |
-|                    |  🌠링스 Lynx           |   풍요    | c6 80       |    71           |                  |
+|                    | 🌠링스 Lynx            |   풍요    | c6 80       |    71           |                  |
 | DOT                | 🌠설의 Xueyi 雪衣       |   파멸   | c6 80        | c6 75           |                  |
 | BUFF               | 🌾어공 Yukong          | 화합      |              |                 |                  |
 |                    |                       |          |              |                 |                   |
