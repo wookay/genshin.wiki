@@ -13,7 +13,7 @@ starrail 캐릭 육성  [[starrail builds]]
 | DEBUFF             | ⚡아케론 Acheron        |  공허     | c2 77        |                |                 |
 | ADVANCE, BUFF      | 🌪️브로냐 Bronya         |   화합    |    79        |                |                 |
 | BUFF, ENERGY       | 🌪️곽향 Huohuo 藿藿      |   풍요    |    80        |                |                 |
-| DEBUFF, DOT        | 🌪️블랙 스완 Black Swan  |  공허     |    80        |                |                 |
+| DEBUFF, DOT        | 🌪️블랙 스완 Black Swan  |  공허     |    80        |                |  1돌 pull        |
 | BREAK DEBUFF       | 🌠은랑 Silver Wolf 銀狼 |  공허     |    80        |                |                 |
 | DEBUFF, FUA        | 🌾레이시오 Dr. Ratio    |  수렵     |    80        |                |                 |
 | BREAK, BUFF, DELAY | 🌾화합 척자             |  화합     | c3 80        |                |                 |
