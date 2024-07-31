@@ -27,10 +27,11 @@ starrail 캐릭 육성  [[starrail builds]]
 |                    |  🌠링스 Lynx           |   풍요    | c6 80       |    71           |                  |
 | DOT                | 🌠설의 Xueyi 雪衣       |   파멸   | c6 80        | c6 75           |                  |
 | BUFF               | 🌾어공 Yukong          | 화합      |              |                 |                  |
-|                    |                        |          |              |                 |                  |
-| ADVANCE, BUFF, FUA | 🗡로빈 Robin           |   화합    |              |   75            |                  |
-|                    | ⚡아를란 Arlan         |  파멸     |              |  68             | 계2 아를란 71 up   |
+|                    |                       |          |              |                 |                   |
+| ADVANCE, BUFF, FUA | 🗡로빈 Robin          |   화합    |              |   75            |                   |
+|                    | 🗡운리 Yunli          |  파멸     |              |   50            |                   | 
 | DEBUFF, DELAY      | 🌾웰트 Welt           |  공허     |              |   61            | 계2 웰트 71 up     |
+|                    | ⚡아를란 Arlan         |  파멸     |             |   68            | 계2 아를란 71 up    |
 |                    |                       |          |              |                 |                   |
 |                    |                       |          |              |                 |                   |
 
