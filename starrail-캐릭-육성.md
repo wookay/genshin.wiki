@@ -17,7 +17,8 @@ starrail 캐릭 육성  [[starrail builds]]
 | BREAK DEBUFF       | 🌠은랑 Silver Wolf 銀狼 |  공허     |    80        |                |                 |
 | DEBUFF, FUA        | 🌾레이시오 Dr. Ratio    |  수렵     |    80        |                |                 |
 | BREAK, BUFF, DELAY | 🌾화합 척자             |  화합     | c3 80        |                |                 |
-|                    |                        |          |              |                |                 |
+|                    |                         |          |             |                |                 |
+|                    | ❄️삼칠 Mar. 7th         |  보존     | c6 80       |                |                 |
 | BUFF               | 🗡한아 Hanya 寒鴉       |          | c6 80        | c5 51          |                 |
 | BUFF               | 🔥아스타 Asta | 화합     |          |              |                |                 |
 | BREAK, DEBUFF      | 🔥보존 척자 Trailblazer |  보존     | c6 80        | c3 71          |                  |
