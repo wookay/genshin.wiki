@@ -1,5 +1,6 @@
 [[캐릭 육성]]  [[Imaginarium Theater]]  [[Spiral Abyss]]
   - Imaginarium Theater party
+  - [[공연 비결]]
 
 ### 계1
  - 푸리나 바바라 아야카 파루잔
