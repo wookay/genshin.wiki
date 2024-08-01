@@ -2,23 +2,16 @@
   - Imaginarium Theater party
 
 ### 계1
- - 도리 (계3 Supporting Cast)
- - 클로린드 토마 방랑자 파루잔
- - 진 미코 라이덴 데히야
- - 호두 리넷 설탕 리사
- - 슈브 베넷 향릉
 
 ### 계2
- - 리넷(계1 Supporting Cast) 
- - 아를레키노 한운 카즈하 벤티
- - 알하이탐 데히야 도리 피슬
- - 북두 슈브르즈 베넷 향릉
+ - 푸리나 디오나(왕실)
+ - 데히야 향릉
+ - 신학 감우(왕실) 벤티 샤를로트 코코미
+ - 행추 에일로이 유라 한운 모나
+ - 카즈하 진
 
 ### 계3
- - 클로린드 시노부 파루잔 한운
- - 소 라이오슬리 리넷 설탕
- - 도리 피슬 북두 연비
- - 신염 베넷 향릉
+
 
 ### 계3 - 2nd
  - v4.7 Imaginarium Theater - 6 Trial Characters and Only 4 Star Characters
