@@ -1,6 +1,7 @@
 [[캐릭 육성]]  Imaginarium Theater  [[Spiral Abyss]]
   - [[Imaginarium Theater party]]
   - [[genshin 캐릭 목록]]
+  - [[공연 비결]]
 
 현실 속 환상극
 * https://homdgcat.wiki/gi/maze
