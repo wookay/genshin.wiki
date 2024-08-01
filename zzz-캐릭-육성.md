@@ -12,7 +12,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 |-----------------------------|------|---------|----------------------------|-----------|---------------------------|------------------------|
 | 🗡파이퍼 휠  Piper Wheel     | A    | Anomaly | Sons of Calydon             | c1 50/50 | A1 뛰뛰빵빵 Lv.50/50        | Roaring Ride          |
 | 🗡코린  Corin Wickes        | A    | Attack  | Victoria Housekeeping Co    | c3 35/40 | A1 하우스키퍼 Lv.40/40      | Housekeeper            |
-| ⚡엔비  Anby                | A    | Stun    | Cunning Hares               | c1 40/40 | 데마라 배터리 II형 Lv.20/20  | Demara Battery Mark II |
+| ⚡엔비  Anby                | A    | Stun    | Cunning Hares               | c1 50/50 | 데마라 배터리 II형 Lv.20/20  | Demara Battery Mark II |
 |                             |      |         |                             |          |                           |                        |
 | ✨니콜  Nicole Demara       | A    | Support | Cunning Hares               |    50/50 | S1 흐느끼는 요람 Lv.50/50    | Weeping Cradle         |
 | 🔥루시  Lucy                 | A    | Support | Sons of Calydon             | c2 50/50 | A2 시간의 파편 Lv.50/50     | Slice of Time          |
