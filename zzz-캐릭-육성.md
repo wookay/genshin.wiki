@@ -12,9 +12,9 @@ zzz 캐릭 육성  [[zzz HDD]]
 |-----------------------------|------|---------|----------------------------|-----------|---------------------------|------------------------|
 | 🗡파이퍼 휠  Piper Wheel     | A    | Anomaly | Sons of Calydon             | c1 50/50 | A1 뛰뛰빵빵 Lv.50/50        | Roaring Ride          |
 | 🗡코린  Corin Wickes        | A    | Attack  | Victoria Housekeeping Co    | c3 35/40 | A1 하우스키퍼 Lv.40/40      | Housekeeper            |
-| ⚡엔비  Anby                | A    | Stun    | Cunning Hares               | c1 50/50 | 데마라 배터리 II형 Lv.50/50  | Demara Battery Mark II |
+| ⚡엔비  Anby                | A    | Stun    | 🐇Cunning Hares             | c1 50/50 | 데마라 배터리 II형 Lv.50/50  | Demara Battery Mark II |
 |                             |      |         |                             |          |                           |                        |
-| ✨니콜  Nicole Demara       | A    | Support | Cunning Hares               |    50/50 | S1 흐느끼는 요람 Lv.50/50    | Weeping Cradle         |
+| ✨니콜  Nicole Demara       | A    | Support | 🐇Cunning Hares             |    50/50 | S1 흐느끼는 요람 Lv.50/50    | Weeping Cradle         |
 | 🔥루시  Lucy                 | A    | Support | Sons of Calydon             | c2 50/50 | A2 시간의 파편 Lv.50/50     | Slice of Time          |
 | 🔥11호  Soldier 11          | S    | Attack  | Obol Squad                  |    50/50 | A4 별빛 엔진 Lv.50/50       | Starlight Engine       |
 |                             |      |         |                             |          |                           |                        |
@@ -22,7 +22,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ❄️미야비  Hoshimi Miyabi     |      |         | Section 6                  |           | 뽑음                      |                         |
 | ⚡청의  Qingyi              | S    | Anomaly | Criminal Investigation Team |          | 명함                       |                         |
 |                             |      |         |                             |          |                           |                         |
-| 🗡네코미야  Nekomiya Mana    | S    | Attack  | Cunning Hares               |          |                           |                         |
+| 🗡네코미야  Nekomiya Mana    | S    | Attack  | 🐇Cunning Hares            |          |                           |                         |
 | ✨주연  Zhu Yuan            | S    | Attack  | Criminal Investigation Team |          | 안뽑음                     |                         |
 |                             |      |         |                             |          |                           |                         |
 
@@ -31,10 +31,11 @@ zzz 캐릭 육성  [[zzz HDD]]
 
 | 보유                       |                                |    |           |
 |---------------------------|--------------------------------|----|-----------|
+| 🤖🐇에밀리온 Amillion      | ✨니콜 ⚡엔비                  | S1 | Lv.50/50  |
 | 🤖🗡리볼버부 Bangvolver    | 🗡파이퍼 🗡코린 (물리 속성 2)    | S1 | Lv.50/50  |
 | 🤖🔥날쌘부 Rocketboo       | 🔥11호 🔥루시 (불 속성 2)        | S1 | Lv.1/10   |
 | 🤖❄️사크부 Sharkboo       | ❄️미야비 ❄️소우카쿠 (얼음 속성 2)  | S1 | Lv.1/10   |
-| 🤖에밀리온 Amillion        |                                 | S1 | Lv.1/10  | 
+
 |                           |                                 |    |           |
 | 🤖아보카부 Avocaboo (힐)    |                    (지원 1)     | A2 | Lv.50/50  |
 | 🤖탐험부 Exploreboo        |                    (지원 1)     | A3 | Lv.20/20  |
