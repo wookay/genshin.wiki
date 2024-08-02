@@ -2,6 +2,7 @@
 
 zzz 미야비
 
+link [젠레스 존 제로/변조/독점 채널](https://namu.wiki/w/%EC%A0%A0%EB%A0%88%EC%8A%A4%20%EC%A1%B4%20%EC%A0%9C%EB%A1%9C/%EB%B3%80%EC%A1%B0/%EB%8F%85%EC%A0%90%20%EC%B1%84%EB%84%90)
 
 호시미 미야비  HOSHIMI MIYABI
 https://namu.wiki/w/%ED%98%B8%EC%8B%9C%EB%AF%B8%20%EB%AF%B8%EC%95%BC%EB%B9%84
