@@ -1,5 +1,6 @@
 zzz 캐릭 육성  [[zzz HDD]]
 
+[[zzz 빌드]]
 [[zzz 미야비]]
 
 | Zenless Zone Zero              |       |
