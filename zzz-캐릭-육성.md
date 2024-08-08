@@ -5,8 +5,8 @@ zzz 캐릭 육성  [[zzz HDD]]
 
 | Zenless Zone Zero              |       |
 |--------------------------------|-------|
-| 로프넷 레벨  Inter-Knot Level    | Lv 46 |
-| A 에테르 배터리 (배터리 60pt 회복) | 47    |
+| 로프넷 레벨  Inter-Knot Level    | Lv 47 |
+| A 에테르 배터리 (배터리 60pt 회복) | 45    |
 |                                |       |
 
 | 🗡🔥❄️⚡✨                | Rank | Style   | Faction                    | Lv.       | ⚙️ W-Engines              |                        |
