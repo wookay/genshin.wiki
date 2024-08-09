@@ -19,9 +19,9 @@ Disk 5   Flex
 Disk 6   Energy Regen
 
 🗡파이퍼
-Disk 4   Anomaly Proficiency >  ATK%
+Disk 4   이상 장악력 Anomaly Proficiency >  ATK%
 Disk 5   Physical DMG%  > ATK%  = PEN Ratio%
-Disk 6   Anomaly Mastery = ATK%
+Disk 6   이상 마스터리 Anomaly Mastery = ATK%
          Substats: Anomaly Proficiency > ATK% > PEN = ATK
 
 🔥11호
@@ -55,3 +55,21 @@ Disk 6   ATK%
  - 딱따구리 일렉트로 2 - 치확 8% -- 🔥11호 ⚡엔비 🗡코린
  - 복어 일렉트로 2 - 관통률 8% -- 🔥11호
  - 호르몬 펑크 2 - 공격력 10% -- 🗡코린
+
+
+https://gamerant.com/zenless-zone-zero-zzz-anomaly-proficiency-mastery-guide/
+**Anomaly Proficiency** is an Attribute Anomaly Damage Booster.
+Each Anomaly Proficiency you get for an Agent contributes 1% toward the overall damage they inflict on the enemies
+when their Attribute debuff is activated.
+Attribute Anomaly is a special debuff that each character can perform based on their element.
+Every successful attack builds up the gauge for an Attribute Anomaly release,
+and when an Agent accumulates enough power,
+they strike the enemy with a temporary stat nerf.
+The Anomaly Proficiency Effect increases the damage caused by this attack.
+
+**Anomaly Mastery** accelerates Attribute Anomaly’s replenishment.
+Each Anomaly Mastery point contributes 1% toward Attribute Anomaly buildup,
+resulting in more frequent triggers of this attack.
+To put the difference between Anomaly Mastery and Proficiency into perspective,
+Mastery increases the frequency of Attribute Anomaly
+while Proficiency enhances its power and overall damage.
