@@ -57,7 +57,7 @@ Disk 6   ATK%
  - 호르몬 펑크 2 - 공격력 10% -- 🗡코린
 
 
-https://gamerant.com/zenless-zone-zero-zzz-anomaly-proficiency-mastery-guide/
+
 **Anomaly Proficiency** is an Attribute Anomaly Damage Booster.
 Each Anomaly Proficiency you get for an Agent contributes 1% toward the overall damage they inflict on the enemies
 when their Attribute debuff is activated.
@@ -73,3 +73,5 @@ resulting in more frequent triggers of this attack.
 To put the difference between Anomaly Mastery and Proficiency into perspective,
 Mastery increases the frequency of Attribute Anomaly
 while Proficiency enhances its power and overall damage.
+
+https://gamerant.com/zenless-zone-zero-zzz-anomaly-proficiency-mastery-guide/
