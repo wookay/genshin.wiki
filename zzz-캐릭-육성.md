@@ -5,8 +5,8 @@ zzz 캐릭 육성  [[zzz HDD]]
 
 | Zenless Zone Zero              |       |
 |--------------------------------|-------|
-| 로프넷 레벨  Inter-Knot Level    | Lv 47 |
-| A 에테르 배터리 (배터리 60pt 회복) | 45    |
+| 로프넷 레벨  Inter-Knot Level    | Lv 49 |
+| A 에테르 배터리 (배터리 60pt 회복) |    53 |
 |                                |       |
 
 | 🗡🔥❄️⚡✨                | Rank | Style   | Faction                    | Lv.       | ⚙️ W-Engines              |                        |
@@ -17,11 +17,11 @@ zzz 캐릭 육성  [[zzz HDD]]
 |                             |      |         |                             |          |                           |                        |
 | 🔥11호  Soldier 11          | S    | Attack  | Obol Squad                  |    50/50 | A4 별빛 엔진 Lv.50/50       | Starlight Engine       |
 | 🔥루시  Lucy                 | A    | Support | Sons of Calydon             | c2 50/50 | A2 시간의 파편 Lv.50/50     | Slice of Time          |
-| 🗡코린  Corin Wickes        | A    | Attack  | Victoria Housekeeping Co    | c3 35/40 | A1 하우스키퍼 Lv.40/40      | Housekeeper            |
+| 🗡코린  Corin Wickes        | A    | Attack  | Victoria Housekeeping Co    | c6 35/40 | A1 하우스키퍼 Lv.40/40      | Housekeeper            |
+| ⚡청의  Qingyi              | S    | Stun    | Criminal Investigation Team |     1/10 | 명함                       |                        |
 |                             |      |         |                             |          |                           |                        |
 | ❄️소우카쿠  Soukaku          | A    | Support | Section 6                   | c4 10/20 |                           |                         |
 | ❄️미야비  Hoshimi Miyabi     |      |         | Section 6                  |           | 뽑음                      |                         |
-| ⚡청의  Qingyi              | S    | Stun | Criminal Investigation Team |          | 명함                       |                         |
 |                             |      |         |                             |          |                           |                       |
 | 🔥버니스  Burnice White     |       | Anomaly | Sons of Calydon             |           |                           |                       |
 | 🗡카이사르  Caesar King     |       | Defense | Sons of Calydon             |           |                           |                       |
