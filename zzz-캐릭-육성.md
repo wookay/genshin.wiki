@@ -53,7 +53,13 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🤖버틀러                   |       (빅토리아 하우스키핑 진영 2) | S  |           |
 | 🤖플러그부                 |                    (전기 속성 2) | S  |           |
 | 🤖세이프티                 |                 (벨로보그 진영 2) | S  |           |
+| 🤖Sumoboo                |                  (Stun 1)       | A  |           |
+| 🤖Bagboo                 |                  (Attack 1)     | A  |           |
+| 🤖Booressure             |                  (지원 1)        | A  |           |
+| 🤖Devilboo               |                  (에테르 속성 2)  | A  |           |
 |                           |                                 |    |           |
+
+
 
 ** 진영  Faction
 - 교활한 토끼굴  Cunning Hares
