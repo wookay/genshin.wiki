@@ -43,12 +43,13 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🤖🔥울보부 Cryboo          |                    (불 속성 2)  | A2 |  Lv.10/20 |
 | 🤖❄️사크부 Sharkboo       | ❄️미야비 ❄️소우카쿠 (얼음 속성 2)  | S1 | Lv.1/10   |
 | 🤖🔥날쌘부 Rocketboo       | 🔥11호 🔥루시      (불 속성 2)   | S1 | Lv.1/10    |
+| 🤖⚡플러그부 Plugboo       |                   (전기 속성 2) | S1 | Lv.1/10    |
 | 🤖펭귄부 Penguinboo        |                                |  A4 | Lv.1/10   |
 | 🤖🗡럭키부 Luckyboo       |                    (물리 속성 2) | A2 |  Lv.1/10   |
 | 🤖종이부 Paperboo         |                                 |  A5 | Lv.1/10   |
 | 🤖봉투부 Bagboo           |                  (Attack 1)     | A4  | Lv.1/10   |
 | 🤖과녁부 Boollseye        |                                 | A3 |  Lv.1/10   |
-| 🤖찌릿부 Electroboo       |                                 | A2 |  Lv.1/10   |
+| 🤖찌릿부 Electroboo       |                                 | A3 |  Lv.1/10   |
 | 🤖자석부 Magnetiboo       |                                 | A1 |  Lv.1/10   |
 | 🤖압력부 Booressure       |                  (지원 1)        | A3 |  Lv.1/10   |
 | 🤖✨데빌부 Devilboo       |                  (에테르 속성 2)  | A2 |  Lv.1/10   |
@@ -58,7 +59,6 @@ zzz 캐릭 육성  [[zzz HDD]]
 |---------------------------|---------------------------------|----|-----------|
 | 🤖🚧세이프티 Safety        |                 (벨로보그 진영 2) | S  |           |
 | 🤖🧹버틀러 Butler          |       (빅토리아 하우스키핑 진영 2) | S  |           |
-| 🤖⚡플러그부 Plugboo       |                    (전기 속성 2) | S  |           |
 | 🤖✨공명부 Resonaboo      |                  (에테르 속성 2)  | S  |           |
 | 🤖최 순찰대원 Officer Cui  |                                 | S  |           |
 | 🤖스모부 Sumoboo           |                  (Stun 1)       | A  |           |
