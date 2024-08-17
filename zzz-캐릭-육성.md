@@ -43,7 +43,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🤖🔥울보부 Cryboo          |                    (불 속성 2)  | A2 |  Lv.10/20 |
 | 🤖❄️사크부 Sharkboo       | ❄️미야비 ❄️소우카쿠 (얼음 속성 2)  | S1 | Lv.1/10   |
 | 🤖🔥날쌘부 Rocketboo       | 🔥11호 🔥루시      (불 속성 2)   | S1 | Lv.1/10    |
-| 🤖⚡플러그부 Plugboo       |                   (전기 속성 2) | S1 | Lv.1/10    |
+| 🤖⚡플러그부 Plugboo       | ⚡청의 ⚡엔비      (전기 속성 2) | S1 | Lv.1/10    |
 | 🤖펭귄부 Penguinboo        |                                |  A4 | Lv.1/10   |
 | 🤖🗡럭키부 Luckyboo       |                    (물리 속성 2) | A2 |  Lv.1/10   |
 | 🤖종이부 Paperboo         |                                 |  A5 | Lv.1/10   |
