@@ -5,14 +5,14 @@ zzz 캐릭 육성  [[zzz HDD]]
 
 | Zenless Zone Zero              |       |
 |--------------------------------|-------|
-| 로프넷 레벨  Inter-Knot Level    | Lv 49 |
-| A 에테르 배터리 (배터리 60pt 회복) |    55 |
+| 로프넷 레벨  Inter-Knot Level    | Lv 50 |
+| A 에테르 배터리 (배터리 60pt 회복) |    50 |
 |                                |       |
 
 | 🗡🔥❄️⚡✨                | Rank | Style   | Faction                    | Lv.       | ⚙️ W-Engines              |                        |
 |-----------------------------|------|---------|----------------------------|-----------|---------------------------|------------------------|
-| ✨니콜  Nicole Demara       | A    | Support | 🐇Cunning Hares             |    50/50 | S1 흐느끼는 요람 Lv.50/50    | Weeping Cradle         |
-| 🗡파이퍼 휠  Piper Wheel     | A    | Anomaly | 🏍️Sons of Calydon           | c2 50/50 | A1 뛰뛰빵빵 Lv.50/50        | Roaring Ride          |
+| ✨니콜  Nicole Demara       | A    | Support | 🐇Cunning Hares             |    60/60 | S1 흐느끼는 요람 Lv.50/50    | Weeping Cradle         |
+| 🗡파이퍼 휠  Piper Wheel     | A    | Anomaly | 🏍️Sons of Calydon           | c2 56/60 | A1 뛰뛰빵빵 Lv.50/50        | Roaring Ride          |
 | ⚡청의  Qingyi              | S    | Stun    | 🚔Criminal Investigation Team |  50/50 | A1 리볼버 로터 Lv.50/50     |                        |
 | ⚡엔비  Anby                | A    | Stun    | 🐇Cunning Hares             | c1 50/50 | 데마라 배터리 II형 Lv.50/50  | Demara Battery Mark II |
 |                             |      |         |                             |          |                           |                        |
