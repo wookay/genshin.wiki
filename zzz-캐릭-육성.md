@@ -6,14 +6,14 @@ zzz 캐릭 육성  [[zzz HDD]]
 | Zenless Zone Zero              |       |
 |--------------------------------|-------|
 | 로프넷 레벨  Inter-Knot Level    | Lv 50 |
-| A 에테르 배터리 (배터리 60pt 회복) |    51 |
+| A 에테르 배터리 (배터리 60pt 회복) |    56 |
 |                                |       |
 
 | 🗡🔥❄️⚡✨                | Rank | Style   | Faction                    | Lv.       | ⚙️ W-Engines              |                        |
 |-----------------------------|------|---------|----------------------------|-----------|---------------------------|------------------------|
 | ✨니콜  Nicole Demara       | A    | Support | 🐇Cunning Hares             |    60/60 | S1 흐느끼는 요람 Lv.50/50    | Weeping Cradle         |
 | 🗡파이퍼 휠  Piper Wheel     | A    | Anomaly | 🏍️Sons of Calydon           | c2 56/60 | A1 뛰뛰빵빵 Lv.50/50        | Roaring Ride          |
-| ⚡청의  Qingyi              | S    | Stun    | 🚔Criminal Investigation Team |  50/50 | A1 리볼버 로터 Lv.50/50     |                        |
+| ⚡청의  Qingyi              | S    | Stun    | 🚔Criminal Investigation Team |  55/60 | A1 리볼버 로터 Lv.50/50     |                        |
 | ⚡엔비  Anby                | A    | Stun    | 🐇Cunning Hares             | c1 50/50 | 데마라 배터리 II형 Lv.50/50  | Demara Battery Mark II |
 |                             |      |         |                             |          |                           |                        |
 | 🔥11호  Soldier 11          | S    | Attack  | 🥈Obol Squad                |    50/50 | A4 별빛 엔진 Lv.50/50       | Starlight Engine       |
@@ -46,6 +46,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🤖⚡플러그부 Plugboo       | ⚡청의 ⚡엔비      (전기 속성 2) | S1 | Lv.1/10    |
 | 🤖펭귄부 Penguinboo        |                                |  A4 | Lv.1/10   |
 | 🤖🗡럭키부 Luckyboo       |                    (물리 속성 2) | A2 |  Lv.1/10   |
+| 🤖스모부 Sumoboo           |                  (Stun 1)       | A1 | Lv.1/10   |
 | 🤖종이부 Paperboo         |                                 |  A5 | Lv.1/10   |
 | 🤖봉투부 Bagboo           |                  (Attack 1)     | A4  | Lv.1/10   |
 | 🤖과녁부 Boollseye        |                                 | A3 |  Lv.1/10   |
@@ -61,7 +62,6 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🤖🧹버틀러 Butler          |       (빅토리아 하우스키핑 진영 2) | S  |           |
 | 🤖✨공명부 Resonaboo      |                  (에테르 속성 2)  | S  |           |
 | 🤖최 순찰대원 Officer Cui  |                                 | S  |           |
-| 🤖스모부 Sumoboo           |                  (Stun 1)       | A  |           |
 |                           |                                 |    |           |
 
 
