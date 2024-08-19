@@ -90,8 +90,8 @@ https://genshin-impact.fandom.com/wiki/Character/List
 |⚡| 클로린드     | Clorinde   | June 05, 2024       |  4.7    |
 |⚡| 세토스       | Sethos     | "                   |         |
 |💦| 시그윈       | Sigewinne  | June 25, 2024       |  4.7    |
-|🌱| 에밀리       | Emilie     |                     |  4.8    |
-|  |             |            |                     |         |
+|🌱| 에밀리       | Emilie     | August 06, 2024     |  4.8    |
+|  |             |            |                     |  5.0    |
 |  |             |            |                     |         |
 |  |             |            |                     |         |
 |  |             |            |                     |         |
