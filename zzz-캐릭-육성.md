@@ -12,8 +12,8 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🗡🔥❄️⚡✨                | Rank | Style   | Faction                    | Lv.       | ⚙️ W-Engines              |                        |
 |-----------------------------|------|---------|----------------------------|-----------|---------------------------|------------------------|
 | ✨니콜  Nicole Demara       | A    | Support | 🐇Cunning Hares             |    60/60 | S1 흐느끼는 요람 Lv.60/60    | Weeping Cradle         |
-| 🗡파이퍼 휠  Piper Wheel     | A    | Anomaly | 🏍️Sons of Calydon           | c2 56/60 | A1 뛰뛰빵빵 Lv.50/50        | Roaring Ride          |
-| ⚡청의  Qingyi              | S    | Stun    | 🚔Criminal Investigation Team |  55/60 | A1 리볼버 로터 Lv.50/50     |                        |
+| 🗡파이퍼 휠  Piper Wheel     | A    | Anomaly | 🏍️Sons of Calydon           | c2 60/60 | A1 뛰뛰빵빵 Lv.50/50        | Roaring Ride          |
+| ⚡청의  Qingyi              | S    | Stun    | 🚔Criminal Investigation Team |  60/60 | A1 리볼버 로터 Lv.50/50     |                        |
 | ⚡엔비  Anby                | A    | Stun    | 🐇Cunning Hares             | c1 50/50 | 데마라 배터리 II형 Lv.50/50  | Demara Battery Mark II |
 |                             |      |         |                             |          |                           |                        |
 | 🔥11호  Soldier 11          | S    | Attack  | 🥈Obol Squad                |    50/50 | A4 별빛 엔진 Lv.50/50       | Starlight Engine       |
@@ -38,7 +38,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 |---------------------------|--------------------------------|----|-----------|
 | 🤖🐇에밀리온 Amillion      | ✨니콜 ⚡엔비     (토끼굴 2)    | S1 | Lv.50/50  |  
 | 🤖🗡리볼버부 Bangvolver    | 🗡파이퍼 🗡코린   (물리 속성 2)  | S1 | Lv.50/50  |
-| 🤖아보카부 Avocaboo (힐)    |                    (지원 1)    | A2 | Lv.50/50  | 
+| 🤖아보카부 Avocaboo (힐)    |                    (지원 1)    | A2 | Lv.60/60  | 
 | 🤖탐험부 Exploreboo        |                    (지원 1)    | A3 | Lv.20/20  |
 | 🤖🔥울보부 Cryboo          |                    (불 속성 2)  | A2 |  Lv.10/20 |
 | 🤖❄️사크부 Sharkboo       | ❄️미야비 ❄️소우카쿠 (얼음 속성 2)  | S1 | Lv.1/10   |
