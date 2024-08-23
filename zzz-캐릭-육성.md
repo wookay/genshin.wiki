@@ -49,10 +49,10 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🤖스모부 Sumoboo           |                  (Stun 1)       | A1 | Lv.1/10   |
 | 🤖종이부 Paperboo         |                                 |  A5 | Lv.1/10   |
 | 🤖봉투부 Bagboo           |                  (Attack 1)     | A4  | Lv.1/10   |
-| 🤖과녁부 Boollseye        |                                 | A3 |  Lv.1/10   |
+| 🤖과녁부 Boollseye        |                                 | A4 |  Lv.1/10   |
 | 🤖찌릿부 Electroboo       |                                 | A3 |  Lv.1/10   |
 | 🤖자석부 Magnetiboo       |                                 | A1 |  Lv.1/10   |
-| 🤖압력부 Booressure       |                  (지원 1)        | A3 |  Lv.1/10   |
+| 🤖압력부 Booressure       |                  (지원 1)        | A4 |  Lv.1/10   |
 | 🤖✨데빌부 Devilboo       |                  (에테르 속성 2)  | A2 |  Lv.1/10   |
 |                           |                                 |    |           |
 
