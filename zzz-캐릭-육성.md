@@ -5,8 +5,8 @@ zzz 캐릭 육성  [[zzz HDD]]
 
 | Zenless Zone Zero              |       |
 |--------------------------------|-------|
-| 로프넷 레벨  Inter-Knot Level    | Lv 50 |
-| A 에테르 배터리 (배터리 60pt 회복) |    52 |
+| 로프넷 레벨  Inter-Knot Level    | Lv 51 |
+| A 에테르 배터리 (배터리 60pt 회복) |    54 |
 |                                |       |
 
 | 🗡🔥❄️⚡✨                | Rank | Style   | Faction                    | Lv.       | ⚙️ W-Engines              |                        |
@@ -16,7 +16,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ⚡청의  Qingyi              | S    | Stun    | 🚔Criminal Investigation Team |  60/60 | A1 리볼버 로터 Lv.50/50     |                        |
 | ⚡엔비  Anby                | A    | Stun    | 🐇Cunning Hares             | c1 50/50 | 데마라 배터리 II형 Lv.50/50  | Demara Battery Mark II |
 |                             |      |         |                             |          |                           |                        |
-| 🔥11호  Soldier 11          | S    | Attack  | 🥈Obol Squad                |    50/50 | A4 별빛 엔진 Lv.50/50       | Starlight Engine       |
+| 🔥11호  Soldier 11          | S    | Attack  | 🥈Obol Squad                |    50/50 | A5 별빛 엔진 Lv.50/50       | Starlight Engine       |
 | 🔥루시  Lucy                 | A    | Support | 🏍️Sons of Calydon          | c2 50/50 | A2 시간의 파편 Lv.50/50     | Slice of Time          |
 | 🗡코린  Corin Wickes        | A    | Attack  | 🧹Victoria Housekeeping Co | c6 35/40 | A1 하우스키퍼 Lv.40/40      | Housekeeper            |
 |                             |      |         |                             |          |                           |                        |
