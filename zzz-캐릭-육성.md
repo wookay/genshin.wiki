@@ -11,9 +11,9 @@ zzz 캐릭 육성  [[zzz HDD]]
 
 | 🗡🔥❄️⚡✨                | Rank | Style   | Faction                    | Lv.       | ⚙️ W-Engines              |                        |
 |-----------------------------|------|---------|----------------------------|-----------|---------------------------|------------------------|
-| ✨니콜  Nicole Demara       | A    | Support | 🐇Cunning Hares             |    60/60 | S1 흐느끼는 요람 Lv.60/60    | Weeping Cradle         |
+| ✨니콜  Nicole Demara       | A    | Support | 🐇Cunning Hares             |    60/60 | S1 흐느끼는 요람 Lv.60/60    | Weeping Cradl         |
 | 🗡파이퍼 휠  Piper Wheel     | A    | Anomaly | 🏍️Sons of Calydon           | c2 60/60 | A1 뛰뛰빵빵 Lv.50/50        | Roaring Ride          |
-| ⚡청의  Qingyi              | S    | Stun    | 🚔Criminal Investigation Team |  60/60 | A1 리볼버 로터 Lv.50/50     |                        |
+| ⚡청의  Qingyi              | S    | 격파 Stun | 🚔Criminal Investigation Team |  60/60 | A2 리볼버 로터 Lv.50/50     | Six Shooter           |
 | ⚡엔비  Anby                | A    | Stun    | 🐇Cunning Hares             | c1 50/50 | 데마라 배터리 II형 Lv.50/50  | Demara Battery Mark II |
 |                             |      |         |                             |          |                           |                        |
 | 🔥11호  Soldier 11          | S    | Attack  | 🥈Obol Squad                |    50/50 | A5 별빛 엔진 Lv.50/50       | Starlight Engine       |
