@@ -39,7 +39,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🤖🐇에밀리온 Amillion      | ✨니콜 ⚡엔비     (토끼굴 2)    | S1 | Lv.60/60  |  
 | 🤖🗡리볼버부 Bangvolver    | 🗡파이퍼 🗡코린   (물리 속성 2)  | S1 | Lv.50/50  |
 | 🤖아보카부 Avocaboo (힐)    |                    (지원 1)    | A2 | Lv.60/60  | 
-| 🤖탐험부 Exploreboo        |                    (지원 1)    | A3 | Lv.20/20  |
+| 🤖탐험부 Exploreboo        |                    (지원 1)    | A4 | Lv.20/20  |
 | 🤖🔥울보부 Cryboo          |                    (불 속성 2)  | A2 |  Lv.10/20 |
 | 🤖❄️사크부 Sharkboo       | ❄️미야비 ❄️소우카쿠 (얼음 속성 2)  | S1 | Lv.1/10   |
 | 🤖🔥날쌘부 Rocketboo       | 🔥11호 🔥루시      (불 속성 2)   | S1 | Lv.1/10    |
@@ -48,11 +48,11 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🤖🗡럭키부 Luckyboo       |                    (물리 속성 2) | A2 |  Lv.1/10   |
 | 🤖스모부 Sumoboo           |                  (Stun 1)       | A1 | Lv.1/10   |
 | 🤖종이부 Paperboo         |                                 |  A5 | Lv.1/10   |
-| 🤖봉투부 Bagboo           |                  (Attack 1)     | A4  | Lv.1/10   |
+| 🤖봉투부 Bagboo           |                  (Attack 1)     | A5  | Lv.1/10   |
 | 🤖과녁부 Boollseye        |                                 | A4 |  Lv.1/10   |
 | 🤖찌릿부 Electroboo       |                                 | A3 |  Lv.1/10   |
 | 🤖자석부 Magnetiboo       |                                 | A1 |  Lv.1/10   |
-| 🤖압력부 Booressure       |                  (지원 1)        | A4 |  Lv.1/10   |
+| 🤖압력부 Booressure       |                  (지원 1)        | A5 |  Lv.1/10   |
 | 🤖✨데빌부 Devilboo       |                  (에테르 속성 2)  | A2 |  Lv.1/10   |
 |                           |                                 |    |           |
 
