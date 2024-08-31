@@ -22,9 +22,8 @@ zzz 캐릭 육성  [[zzz HDD]]
 |                             |      |         |                             |          |                           |                        |
 | ❄️소우카쿠  Soukaku          | A    | Support | 特 Section 6                | c4 10/20 |                           |                         |
 | ❄️미야비  Hoshimi Miyabi     |      |         | 特 Section 6                |           | 뽑음                      |                         |
-|                             |      |         |                             |          |                           |                       |
-| 🔥버니스  Burnice White     |       | Anomaly | 🏍️Sons of Calydon           |           |                           |                       |
-| 🗡카이사르  Caesar King     |       | Defense | 🏍️Sons of Calydon           |           |                           |                       |
+| 🔥버니스  Burnice White     |       | Anomaly | 🏍️Sons of Calydon           |           | 뽑음                      |                       |
+| 🗡카이사르  Caesar King     |       | Defense | 🏍️Sons of Calydon           |           |  뽑음                     |                       |
 |                             |      |         |                             |          |                           |                       |
 | 🗡네코미야  Nekomiya Mana    | S    | Attack  | 🐇Cunning Hares            |          |                           |                         |
 | ✨주연  Zhu Yuan            | S    | Attack  | 🚔Criminal Investigation Team |        | 안뽑음                     |                         |
