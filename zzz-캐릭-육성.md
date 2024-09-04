@@ -12,23 +12,25 @@ zzz 캐릭 육성  [[zzz HDD]]
 
 | 🗡🔥❄️⚡✨                | Rank | Style   | Faction                    | Lv.       | ⚙️ W-Engines              |                        |
 |-----------------------------|------|---------|----------------------------|-----------|---------------------------|------------------------|
-| ✨니콜  Nicole Demara       | A    | Support | 🐇Cunning Hares             |    60/60 | S1 흐느끼는 요람 Lv.60/60    | Weeping Cradl         |
-| 🗡파이퍼 휠  Piper Wheel     | A    | Anomaly | 🏍️Sons of Calydon           | c2 60/60 | A1 뛰뛰빵빵 Lv.50/50        | Roaring Ride          |
-| ⚡청의  Qingyi              | S    | 격파 Stun | 🚔Criminal Investigation Team |  60/60 | A2 리볼버 로터 Lv.50/50     | Six Shooter           |
+| ✨니콜  Nicole Demara       | A    | Support | 🐇Cunning Hares             |    60/60 | S1 흐느끼는 요람 Lv.60/60   | Weeping Cradl         |
+| 🗡파이퍼 휠  Piper Wheel     | A    | Anomaly | 🏍️Sons of Calydon           | c2 60/60 | A1 뛰뛰빵빵 Lv.50/50       | Roaring Ride          |
+| ⚡청의  Qingyi              | S    | 격파 Stun | 🚔N.E.P.S.                 |  60/60 | A2 리볼버 로터 Lv.50/50       | Six Shooter           |
 | ⚡엔비  Anby                | A    | Stun    | 🐇Cunning Hares             | c1 50/50 | 데마라 배터리 II형 Lv.50/50  | Demara Battery Mark II |
 |                             |      |         |                             |          |                           |                        |
 | 🔥11호  Soldier 11          | S    | Attack  | 🥈Obol Squad                |    50/50 | A5 별빛 엔진 Lv.50/50       | Starlight Engine       |
 | 🔥루시  Lucy                 | A    | Support | 🏍️Sons of Calydon          | c2 50/50 | A2 시간의 파편 Lv.50/50     | Slice of Time          |
-| 🗡코린  Corin Wickes        | A    | Attack  | 🧹Victoria Housekeeping Co | c6 35/40 | A1 하우스키퍼 Lv.40/40      | Housekeeper            |
+| 🗡코린  Corin Wickes        | A    | Attack  | 🧹Victoria Housekeeping Co | c6 35/40 | A1 하우스키퍼 Lv.40/40       | Housekeeper            |
 |                             |      |         |                             |          |                           |                        |
 | ❄️소우카쿠  Soukaku          | A    | Support | 特 Section 6                | c4 10/20 |                           |                         |
-| ❄️미야비  Hoshimi Miyabi     |      |         | 特 Section 6                |           | 뽑음                      |                         |
-| 🔥버니스  Burnice White     |       | Anomaly | 🏍️Sons of Calydon           |           | 뽑음                      |                       |
-| 🗡카이사르  Caesar King     |       | Defense | 🏍️Sons of Calydon           |           |  뽑음                     |                       |
-|                             |      |         |                             |          |                           |                       |
-| 🗡네코미야  Nekomiya Mana    | S    | Attack  | 🐇Cunning Hares            |          |                           |                         |
-| ✨주연  Zhu Yuan            | S    | Attack  | 🚔Criminal Investigation Team |        | 안뽑음                     |                         |
-|                             |      |         |                             |          |                           |                       |
+| ❄️미야비  Hoshimi Miyabi     |      |         | 特 Section 6                |          | 명전                      |                         |
+| 🔥버니스  Burnice White      |      | Anomaly | 🏍️Sons of Calydon           |          | ?                        |                        |
+| 🗡카이사르  Caesar King      |      | Defense | 🏍️Sons of Calydon           |          | 명함                      |                        |
+|                             |      |         |                             |           |                          |                        |
+| 🗡네코미야  Nekomiya Mana    | S    | Attack  | 🐇Cunning Hares             |          | 상시 선택권                |                         |
+| 🗡제인 도  Jane Doe         | S    | Anomaly | 🚔N.E.P.S.                  |           | 안뽑음                    |                         |
+| ✨주연  Zhu Yuan            | S    | Attack  | 🚔N.E.P.S.                  |          | 안뽑음                     |                         |
+| ❄️엘렌  Ellen               | S    | Attack  | 🧹Victoria Housekeeping Co  |          | 안뽑음                     |                         |
+|                             |      |         |                             |          |                           |                         |
 
 ** 🤖방부  Bangboo
  * 지원 - 🔥루시 ✨니콜 ❄️소우카쿠
