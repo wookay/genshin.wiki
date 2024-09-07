@@ -87,11 +87,24 @@ https://gamerant.com/zenless-zone-zero-zzz-anomaly-proficiency-mastery-guide/
 
 ----------
 ```
+Skills
+
+일반 공격 Basic Attack
+홀드 Hold
+
+회피 Dodge
+대시 공격 Dash Attack
+회피 반격 Dodge Counter
+
+지원 스킬 Assist
+빠른 지원 Quick Assist
+패링 지원 Defensive Assist
+지원 돌격 Assist Follow-Up
+
 특수 스킬  Special Attack
 강화 특수 스킬 EX Special Attack
+홀드 Hold
+
 콤보 스킬 Chain Attack
-특수 스킬 Special Attack
-지원 스킬 Assist
-회피 Dodge
-일반 공격 Basic Attack
+궁극기 Ultimate
 ```
