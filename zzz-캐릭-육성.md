@@ -10,27 +10,27 @@ zzz 캐릭 육성  [[zzz HDD]]
 | S 조율 튜너 (디스크 메인 속성 지정) |    4  |    5 존버   |
 |                                |       |            |
 
-| 🗡🔥❄️⚡✨                | Rank | Style   | Faction                    | Lv.       | ⚙️ W-Engines              |                        |
-|-----------------------------|------|---------|----------------------------|-----------|---------------------------|------------------------|
-| ✨니콜  Nicole Demara       | A    | Support | 🐇Cunning Hares             |    60/60 | S1 흐느끼는 요람 Lv.60/60   | Weeping Cradl         |
-| 🗡파이퍼 휠  Piper Wheel     | A    | Anomaly | 🏍️Sons of Calydon           | m2 60/60 | A1 뛰뛰빵빵 Lv.50/50       | Roaring Ride          |
-| ⚡청의  Qingyi              | S    | 격파 Stun | 🚔N.E.P.S.                 |  60/60 | A2 리볼버 로터 Lv.50/50       | Six Shooter           |
-| ⚡엔비  Anby                | A    | Stun    | 🐇Cunning Hares             | m1 60/60 | 데마라 배터리 II형 Lv.50/50  | Demara Battery Mark II |
-| 🔥루시  Lucy                 | A    | Support | 🏍️Sons of Calydon          | m2 60/60 | A2 시간의 파편 Lv.50/50     | Slice of Time          |
-| 🔥11호  Soldier 11          | S    | Attack  | 🥈Obol Squad                |    55/60 | A5 별빛 엔진 Lv.50/50       | Starlight Engine       |
-|                             |      |         |                             |          |                           |                        |
-| 🗡코린  Corin Wickes        | A    | Attack  | 🧹Victoria Housekeeping Co | m6 35/40 | A1 하우스키퍼 Lv.40/40       | Housekeeper            |
-|                             |      |         |                             |          |                           |                        |
-| ❄️소우카쿠  Soukaku          | A    | Support | 特 Section 6                | m4 10/20 |                           |                         |
-| ❄️미야비  Hoshimi Miyabi     |      |         | 特 Section 6                |          | 명전                      |                         |
-| 🔥버니스  Burnice White      |      | Anomaly | 🏍️Sons of Calydon           |          | ?                        |                        |
-| 🗡카이사르  Caesar King      |      | Defense | 🏍️Sons of Calydon           |          | 명함                      |                        |
-|                             |      |         |                             |           |                          |                        |
-| 🗡네코미야  Nekomiya Mana    | S    | Attack  | 🐇Cunning Hares             |          | 상시 선택권                |                         |
-| 🗡제인 도  Jane Doe         | S    | Anomaly | 🚔N.E.P.S.                  |           | 안뽑음                    |                         |
-| ✨주연  Zhu Yuan            | S    | Attack  | 🚔N.E.P.S.                  |          | 안뽑음                     |                         |
-| ❄️엘렌  Ellen               | S    | Attack  | 🧹Victoria Housekeeping Co  |          | 안뽑음                     |                         |
-|                             |      |         |                             |          |                           |                         |
+| 🗡🔥❄️⚡✨                | Rank | Faction                     | Lv.       | ⚙️ W-Engines              |                        |
+|-----------------------------|------|-----------------------------|-----------|---------------------------|------------------------|
+| ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             |    60/60 | S1 흐느끼는 요람 Lv.60/60    | Weeping Cradl          |
+| 🗡파이퍼 휠  Piper Wheel     | A    | 🏍️Sons of Calydon           | M2 60/60 | A1 뛰뛰빵빵      Lv.50/50   | Roaring Ride           |
+| ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  |    60/60 | A2 리볼버 로터    Lv.50/50   | Six Shooter            |
+| ⚡엔비  Anby                | A    | 🐇Cunning Hares             | M1 60/60 | 데마라 배터리 II형 Lv.50/50  | Demara Battery Mark II |
+| 🔥루시  Lucy                 | A    | 🏍️Sons of Calydon          | M2 60/60 | A2 시간의 파편    Lv.50/50   | Slice of Time          |
+| 🔥11호  Soldier 11          | S    | 🥈Obol Squad                |    55/60 | A5 별빛 엔진     Lv.50/50   | Starlight Engine       |
+|                             |      |                             |          |                            |                        |
+| 🗡코린  Corin Wickes        | A    | 🧹Victoria Housekeeping Co  | M6 35/40 | A1 하우스키퍼    Lv.40/40   | Housekeeper            |
+|                             |      |                             |          |                            |                        |
+| ❄️소우카쿠  Soukaku          | A    | 特 Section 6                | M4 10/20 |                            |                        |
+| ❄️미야비  Hoshimi Miyabi     |      | 特 Section 6                |          | 명전                       |                        |
+| 🔥버니스  Burnice White      |      | 🏍️Sons of Calydon           |          | ?                         |                        |
+| 🗡카이사르  Caesar King      |      | 🏍️Sons of Calydon           |          | 명함                       |                        |
+|                             |      |                              |          |                           |                        |
+| 🗡네코미야  Nekomiya Mana    | S    | 🐇Cunning Hares             |          | 상시 선택권                 |                        |
+| 🗡제인 도  Jane Doe         | S     | 🚔N.E.P.S.                  |          | 안뽑음                     |                        |
+| ✨주연  Zhu Yuan            | S    | 🚔N.E.P.S.                  |           | 안뽑음                     |                        |
+| ❄️엘렌  Ellen               | S    | 🧹Victoria Housekeeping Co  |           | 안뽑음                     |                        |
+|                             |      |                             |           |                           |                        |
 
 ** 🤖방부  Bangboo
  * 지원 - 🔥루시 ✨니콜 ❄️소우카쿠
@@ -79,3 +79,16 @@ zzz 캐릭 육성  [[zzz HDD]]
 ** 에이전트  Agents
 - 🔥루시 Luciana Auxesis Theodoro de Montefio
 - ⚡리나 Alexandrina Sebastiane
+
+** Roles
+|            | Role                   |                       |
+|------------|------------------------|-----------------------|
+| 🔥11호      | 퓨어 딜러 Pure DPS     |                        |
+| 🗡코린      | 퓨어 딜러 Pure DPS     | Charge                 |
+| 🗡파이퍼 휠 | 이상 딜러 Anomaly DPS   | Assault, Charge       |
+| ✨니콜     |          Support       | Debuff                |
+| ⚡청의     | 격파      Stun          | Charge, Debuff        |
+| ⚡엔비     | 격파      Stun          | Combo                 | 
+| 🔥루시      |          Support      | Buff, Charge, Minion   |
+
+
