@@ -15,7 +15,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             |    60/60 | S1 흐느끼는 요람 Lv.60/60    | Weeping Cradl          |
 | 🗡파이퍼 휠  Piper Wheel     | A    | 🏍️Sons of Calydon           | M2 60/60 | A1 뛰뛰빵빵      Lv.50/50   | Roaring Ride           |
 | ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  |    60/60 | A2 리볼버 로터    Lv.50/50   | Six Shooter            |
-| ⚡엔비  Anby                | A    | 🐇Cunning Hares             | M1 60/60 | 데마라 배터리 II형 Lv.50/50  | Demara Battery Mark II |
+| ⚡엔비  Anby                | A    | 🐇Cunning Hares             | M1 60/60 | 데마라 배터리 II형 Lv.60/60  | Demara Battery Mark II |
 | 🔥루시  Lucy                 | A    | 🏍️Sons of Calydon          | M2 60/60 | A2 시간의 파편    Lv.50/50   | Slice of Time          |
 | 🔥11호  Soldier 11          | S    | 🥈Obol Squad                |    55/60 | A5 별빛 엔진     Lv.50/50   | Starlight Engine       |
 |                             |      |                             |          |                            |                        |
