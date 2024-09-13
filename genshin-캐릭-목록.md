@@ -91,10 +91,11 @@ https://genshin-impact.fandom.com/wiki/Character/List
 |⚡| 세토스       | Sethos     | "                   |         |
 |💦| 시그윈       | Sigewinne  | June 25, 2024       |  4.7 후반 |
 |🌱| 에밀리       | Emilie     | August 06, 2024     |  4.8 후반 |
-|  |             |            |                     |  5.0    |
-|  |             |            |                     |         |
-|  |             |            |                     |         |
-|  |             |            |                     |         |
-|  |             |            |                     |         |
-|  |             |            |                     |         |
-|  |             |            |                     |         |
+|🍞| 카치나       | Kachina    | August 28, 2024     |  5.0 전반 |
+|💦| 말라니       | Mualani    | "                   |          |
+|🌱| 키니치       | Kinich     |                     |  5.1 후반 |
+|  |             |            |                     |          |
+|  |             |            |                     |          |
+|  |             |            |                     |          |
+|  |             |            |                     |          |
+|  |             |            |                     |          |
