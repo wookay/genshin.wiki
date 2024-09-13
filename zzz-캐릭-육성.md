@@ -31,7 +31,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 |                             |      |                              |          |                              |                        |
 | 🗡네코미야  Nekomiya Mana    | S    | 🐇Cunning Hares             |          | 상시 선택권                    |                        |
 | 🗡제인 도  Jane Doe         | S     | 🚔N.E.P.S.                  |          | 안뽑음                        |                        |
-| ✨주연  Zhu Yuan            | S    | 🚔N.E.P.S.                  |           | 안뽑음                        |                        |
+| ✨주연  Zhu Yuan            | S    | 🚔N.E.P.S.                  |           | 안뽑음                        | 꿰뚫기 Pierce-type      |
 | ❄️엘렌  Ellen               | S    | 🧹Victoria Housekeeping Co  |           | 안뽑음                        |                        |
 |                             |      |                             |           |                              |                        |
 
@@ -44,8 +44,8 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ✨니콜      | 지원      Support       | Debuff                |
 | 🔥루시       | 지원     Support       | Buff, Charge, Minion   |
 | ❄️소우카쿠   | 지원     Support        | Buff                  |
-| ⚡청의      | 격파      Stun          | Charge, Debuff        |
-| ⚡엔비      | 격파      Stun          | Combo                 | 
+| ⚡청의      | 격파     Stun           | Charge, Debuff        |
+| ⚡엔비      | 격파     Stun           | Combo                 | 
 |             |                        |                       |
 
 ** 🤖방부  Bangboo
@@ -53,40 +53,41 @@ zzz 캐릭 육성  [[zzz HDD]]
 
 | 보유                       |                                |    |           |
 |---------------------------|--------------------------------|----|-----------|
-| 🤖🐇에밀리온 Amillion      | ✨니콜 ⚡엔비     (토끼굴 2)    | S1 | Lv.60/60  |  
-| 🤖🗡리볼버부 Bangvolver    | 🗡파이퍼 🗡코린   (물리 속성 2)  | S1 | Lv.50/50  |
-| 🤖아보카부 Avocaboo (힐)    |                    (지원 1)    | A3 | Lv.60/60  | 
-| 🤖탐험부 Exploreboo        |                    (지원 1)    | A4 | Lv.20/20  |
-| 🤖🔥울보부 Cryboo          |                    (불 속성 2)  | A2 |  Lv.10/20 |
-| 🤖❄️사크부 Sharkboo       | ❄️미야비 ❄️소우카쿠 (얼음 속성 2)  | S1 | Lv.1/10   |
-| 🤖🔥날쌘부 Rocketboo       | 🔥11호 🔥루시      (불 속성 2)   | S1 | Lv.1/10    |
+| 🤖🐇에밀리온 Amillion      | ✨니콜 ⚡엔비      (🐇토끼굴 2) | S1 | Lv.60/60  |  
+| 🤖아보카부 Avocaboo (힐)    |                       (지원 1) | A3 | Lv.60/60  | 
+| 🤖🗡리볼버부 Bangvolver    | 🗡파이퍼 🗡코린    (물리 속성 2) | S1 | Lv.50/50  |
+| 🤖탐험부 Exploreboo        |                        (지원 1) | A4 | Lv.20/20  |
+| 🤖🔥울보부 Cryboo          |                     (불 속성 2) | A2 | Lv.10/20  |
+| 🤖❄️사크부 Sharkboo       | ❄️미야비 ❄️소우카쿠  (얼음 속성 2) | S1 | Lv.1/10   |
+| 🤖🔥날쌘부 Rocketboo       | 🔥11호 🔥루시        (불 속성 2) | S1 | Lv.1/10    |
 | 🤖⚡플러그부 Plugboo       | ⚡청의 ⚡엔비      (전기 속성 2) | S1 | Lv.1/10    |
-| 🤖펭귄부 Penguinboo        |                                |  A4 | Lv.1/10   |
-| 🤖🗡럭키부 Luckyboo       |                    (물리 속성 2) | A2 |  Lv.1/10   |
-| 🤖스모부 Sumoboo           |                  (Stun 1)       | A1 | Lv.1/10   |
-| 🤖종이부 Paperboo         |                                 |  A5 | Lv.1/10   |
-| 🤖봉투부 Bagboo           |                  (Attack 1)     | A5  | Lv.1/10   |
-| 🤖과녁부 Boollseye        |                                 | A4 |  Lv.1/10   |
-| 🤖찌릿부 Electroboo       |                                 | A3 |  Lv.1/10   |
-| 🤖자석부 Magnetiboo       |                                 | A1 |  Lv.1/10   |
-| 🤖압력부 Booressure       |                  (지원 1)        | A5 |  Lv.1/10   |
-| 🤖✨데빌부 Devilboo       |                  (에테르 속성 2)  | A2 |  Lv.1/10   |
+| 🤖펭귄부 Penguinboo        |                    (얼음 속성 2) | A4 | Lv.1/10   |
+| 🤖🗡럭키부 Luckyboo       |                    (물리 속성 2) | A2 | Lv.1/10   |
+| 🤖스모부 Sumoboo           |                   (격파 Stun 1) | A1 | Lv.1/10   |
+| 🤖종이부 Paperboo         |                 (방어 Defense 1) | A5 | Lv.1/10   |
+| 🤖봉투부 Bagboo           |                  (강공 Attack 1) | A5 | Lv.1/10   |
+| 🤖과녁부 Boollseye        |           (꿰뚫기 Pierce-type 1) | A4 | Lv.1/10   |
+| 🤖찌릿부 Electroboo       |                     (전기 속성 2) | A3 | Lv.1/10   |
+| 🤖자석부 Magnetiboo       |                 (이상 Anomaly 1) | A1 | Lv.1/10   |
+| 🤖압력부 Booressure       |                         (지원 1) | A5 | Lv.1/10   |
+| 🤖✨데빌부 Devilboo       |                   (에테르 속성 2) | A2 | Lv.1/10   |
 |                           |                                 |    |           |
 
 | 미보유                     |                                 |    |           |
 |---------------------------|---------------------------------|----|-----------|
-| 🤖🚧세이프티 Safety        |                 (벨로보그 진영 2) | S  |           |
-| 🤖🧹버틀러 Butler          |       (빅토리아 하우스키핑 진영 2) | S  |           |
-| 🤖✨공명부 Resonaboo      |                  (에테르 속성 2)  | S  |           |
-| 🤖최 순찰대원 Officer Cui  |                                 | S  |           |
-|                           |                                 |    |           |
+| 🤖🚧세이프티 Safety        |              (🚧벨로보그 진영 2) | S  |           |
+| 🤖🧹버틀러 Butler          |     (🧹빅토리아 하우스키핑 진영 2) | S  |           |
+| 🤖✨공명부 Resonaboo       |                  (에테르 속성 2) | S  |           |
+| 🤖🚔최 순찰대원 Officer Cui |             (🚔형사특수팀 진영 2) | S  |           |
+| 🤖🏍️ Red Moccus           |               (🏍️칼리돈의 자손 2) | S  |           |
+|                            |                                 |    |           |
 
 
 ** 진영  Faction
 - 🐇교활한 토끼굴  Cunning Hares
 - 🧹빅토리아 하우스키핑  Victoria Housekeeping Co
 - 🚧벨로보그 중공업  Belobog Heavy Industries
-- 🚔뉴에리두 치안국  Criminal Investigation Team
+- 🚔뉴에리두 치안국  Criminal Investigation Special Response Team - 형사특수팀 🚔N.E.P.S.
 - 特 대공동 특별행동부 제6과  Section 6
 - 🏍️칼리돈의 자손  Sons of Calydon
 - 🥈오볼로스 소대  Obol Squad
