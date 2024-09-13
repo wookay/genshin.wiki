@@ -35,10 +35,21 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ❄️엘렌  Ellen               | S    | 🧹Victoria Housekeeping Co  |           | 안뽑음                        |                        |
 |                             |      |                             |           |                              |                        |
 
+** Roles
+|            | Role                   |                       |
+|------------|------------------------|-----------------------|
+| 🔥11호      | 퓨어 딜러 Pure DPS      |                        |
+| 🗡코린      | 퓨어 딜러 Pure DPS      | Charge                 |
+| 🗡파이퍼 휠  | 이상 딜러 Anomaly DPS   | Assault, Charge       |
+| ✨니콜      | 지원      Support       | Debuff                |
+| 🔥루시       | 지원     Support       | Buff, Charge, Minion   |
+| ❄️소우카쿠   | 지원     Support        | Buff                  |
+| ⚡청의      | 격파      Stun          | Charge, Debuff        |
+| ⚡엔비      | 격파      Stun          | Combo                 | 
+|             |                        |                       |
 
 ** 🤖방부  Bangboo
- * 지원 - 🔥루시 ✨니콜 ❄️소우카쿠
- * S급 지정 - 🤖🐇에밀리온 Amillion
+ * S급 지정 - 가챠 존버해서 v1.2 방부 뽑기
 
 | 보유                       |                                |    |           |
 |---------------------------|--------------------------------|----|-----------|
@@ -83,16 +94,3 @@ zzz 캐릭 육성  [[zzz HDD]]
 ** 에이전트  Agents
 - 🔥루시 Luciana Auxesis Theodoro de Montefio
 - ⚡리나 Alexandrina Sebastiane
-
-** Roles
-|            | Role                   |                       |
-|------------|------------------------|-----------------------|
-| 🔥11호      | 퓨어 딜러 Pure DPS     |                        |
-| 🗡코린      | 퓨어 딜러 Pure DPS     | Charge                 |
-| 🗡파이퍼 휠 | 이상 딜러 Anomaly DPS   | Assault, Charge       |
-| ✨니콜     |          Support       | Debuff                |
-| ⚡청의     | 격파      Stun          | Charge, Debuff        |
-| ⚡엔비     | 격파      Stun          | Combo                 | 
-| 🔥루시      |          Support      | Buff, Charge, Minion   |
-
-
