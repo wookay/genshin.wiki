@@ -20,7 +20,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🔥11호  Soldier 11          | S    | 🥈Obol Squad                |    59/60 | A5 별빛 엔진         Lv.60/60  | Starlight Engine       |
 |                             |      |                             |          |                               |                        |
 | 🗡코린  Corin Wickes        | A    | 🧹Victoria Housekeeping Co  | M6 35/40 | A1 하우스키퍼        Lv.40/40   | Housekeeper            |
-| ❄️소우카쿠  Soukaku          | A    | 特 Section 6                | M4 10/20 |                               |                        |
+| ❄️소우카쿠  Soukaku          | A    | 特 Section 6                | M4 10/20 | B5 잔향 III형        Lv.0/10    | Reverb – Mark III      |
 |                             |      |                             |          |                               |                        |
 | 🗡카이사르  Caesar King      |      | 🏍️Sons of Calydon           |          | 명함                          |                        |
 | 🔥버니스  Burnice White      |      | 🏍️Sons of Calydon           |          | ?                            |                        |
