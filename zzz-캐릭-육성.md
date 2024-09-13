@@ -12,28 +12,28 @@ zzz 캐릭 육성  [[zzz HDD]]
 
 | 🗡🔥❄️⚡✨                | Rank | Faction                     | Lv.       | ⚙️ W-Engines                |                        |
 |-----------------------------|------|-----------------------------|-----------|-----------------------------|------------------------|
-| ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             |    60/60 | S1 흐느끼는 요람 Lv.60/60      | Weeping Cradl          |
-| 🗡파이퍼 휠  Piper Wheel     | A    | 🏍️Sons of Calydon           | M2 60/60 | A1 뛰뛰빵빵      Lv.60/60     | Roaring Ride           |
-| ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  |    60/60 | A2 리볼버 로터    Lv.60/60     | Six Shooter            |
-| ⚡엔비  Anby                | A    | 🐇Cunning Hares             | M1 60/60 | A1 데마라 배터리 II형 Lv.60/60 | Demara Battery Mark II |
-| 🔥루시  Lucy                 | A    | 🏍️Sons of Calydon          | M2 60/60 | A2 시간의 파편    Lv.50/50     | Slice of Time          |
-| 🔥11호  Soldier 11          | S    | 🥈Obol Squad                |    55/60 | A5 별빛 엔진     Lv.60/60     | Starlight Engine       |
+| ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             |    60/60 | S1 흐느끼는 요람     Lv.60/60  | Weeping Cradl          |
+| 🗡파이퍼 휠  Piper Wheel     | A    | 🏍️Sons of Calydon           | M2 60/60 | A1 뛰뛰빵빵         Lv.60/60  | Roaring Ride           |
+| ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  |    60/60 | A2 리볼버 로터       Lv.60/60  | Six Shooter            |
+| ⚡엔비  Anby                | A    | 🐇Cunning Hares             | M1 60/60 | A1 데마라 배터리 II형 Lv.60/60  | Demara Battery Mark II |
+| 🔥루시  Lucy                 | A    | 🏍️Sons of Calydon          | M2 60/60 | A4 시간의 파편        Lv.60/60  | Slice of Time          |
+| 🔥11호  Soldier 11          | S    | 🥈Obol Squad                |    59/60 | A5 별빛 엔진         Lv.60/60  | Starlight Engine       |
+|                             |      |                             |          |                               |                        |
+| 🗡코린  Corin Wickes        | A    | 🧹Victoria Housekeeping Co  | M6 35/40 | A1 하우스키퍼        Lv.40/40   | Housekeeper            |
+| ❄️소우카쿠  Soukaku          | A    | 特 Section 6                | M4 10/20 |                               |                        |
+|                             |      |                             |          |                               |                        |
+| 🗡카이사르  Caesar King      |      | 🏍️Sons of Calydon           |          | 명함                          |                        |
+| 🔥버니스  Burnice White      |      | 🏍️Sons of Calydon           |          | ?                            |                        |
 |                             |      |                             |          |                              |                        |
-| 🗡코린  Corin Wickes        | A    | 🧹Victoria Housekeeping Co  | M6 35/40 | A1 하우스키퍼    Lv.40/40      | Housekeeper            |
-|                             |      |                             |          |                              |                        |
-| 🗡카이사르  Caesar King      |      | 🏍️Sons of Calydon           |          | 명함                         |                        |
-| 🔥버니스  Burnice White      |      | 🏍️Sons of Calydon           |          | ?                           |                        |
-|                             |      |                             |           |                             |                        |
-| ❄️소우카쿠  Soukaku          | A    | 特 Section 6                | M4 10/20 |                              |                        |
-| ❄️미야비  Hoshimi Miyabi     |      | 特 Section 6                |          | 명전                         |                        |
-| 하루마사   Harumasa          |      | 特 Section 6                 |          |                             |                        |
-| 야나기     Yanagi            |      | 特 Section 6                 |          |                             |                        |
-|                             |      |                              |          |                             |                        |
-| 🗡네코미야  Nekomiya Mana    | S    | 🐇Cunning Hares             |          | 상시 선택권                   |                        |
-| 🗡제인 도  Jane Doe         | S     | 🚔N.E.P.S.                  |          | 안뽑음                       |                        |
-| ✨주연  Zhu Yuan            | S    | 🚔N.E.P.S.                  |           | 안뽑음                       |                        |
-| ❄️엘렌  Ellen               | S    | 🧹Victoria Housekeeping Co  |           | 안뽑음                       |                        |
-|                             |      |                             |           |                             |                        |
+| ❄️미야비  Hoshimi Miyabi     |      | 特 Section 6                |          | 명전                          |                        |
+| 하루마사   Harumasa          |      | 特 Section 6                 |          |                              |                        |
+| 야나기     Yanagi            |      | 特 Section 6                 |          |                              |                        |
+|                             |      |                              |          |                              |                        |
+| 🗡네코미야  Nekomiya Mana    | S    | 🐇Cunning Hares             |          | 상시 선택권                    |                        |
+| 🗡제인 도  Jane Doe         | S     | 🚔N.E.P.S.                  |          | 안뽑음                        |                        |
+| ✨주연  Zhu Yuan            | S    | 🚔N.E.P.S.                  |           | 안뽑음                        |                        |
+| ❄️엘렌  Ellen               | S    | 🧹Victoria Housekeeping Co  |           | 안뽑음                        |                        |
+|                             |      |                             |           |                              |                        |
 
 
 ** 🤖방부  Bangboo
