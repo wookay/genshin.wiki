@@ -136,3 +136,35 @@ Skills
 콤보 스킬 Chain Attack
 궁극기 Ultimate
 ```
+
+
+https://game8.co/games/Zenless-Zone-Zero/archives/439279  All Stats Explained
+```
+Stat	Meaning
+HP	Health Points are reduced each time the Agent takes damage. The Agent falls if their HP reaches 0 during combat.
+ATK	Increases the damage dealt by the Agent's attacks.
+DEF	Reduces the amount of damage received. The higher this stat is, the more the damage is reduced.
+Impact	Determines how fast the Agent can fill the Daze gauge of an enemy.
+CRIT Rate	Determines the chance of landing increased damage on each hit.
+CRIT DMG	Increases the damage of critical hits.
+PEN Ratio	The percentage of the target's DEF that will be ignored on each attack. Useful against enemies with high DEF stat.
+PEN	The flat amount of DEF that will be ignored on each attack. Useful against enemies with low DEF stat.
+Energy Regen	Shows how much Energy the Agent can generate automatically every second.
+Attribute Mastery	Increases the damage of Attribute Anomalies triggered by the Agent.
+
+Other Stats
+Stat	Meaning
+Energy Generation Rate	Increases the amount of Energy gained through attacks and normal Energy regen.
+Energy Limit	The maximum amount of Energy the Agent can obtain.
+Damage Bonus	Increases damage dealt from all sources by a percentage.
+Daze Bonus	Increases Daze buildup from attacks by a percentage.
+Anomaly Proficiency	Increases Anomaly buildup from Attribute attacks by a percentage.
+
+PEN Ratio Stat vs PEN Stat
+Both PEN Ratio and PEN stats ignore the target's DEF stat,
+thus increasing your damage output even higher.
+The difference is that one can be better than the other depending on the target's DEF.
+PEN Ratio will ignore a percentage of the target's DEF.
+This means the tankier your enemy is,
+the more their DEF will be penetrated, making them squishier.
+```
