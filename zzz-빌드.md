@@ -148,7 +148,7 @@ ATK	攻撃力  공격력  Increases the damage dealt by the Agent's attacks.
 DEF	防御力  방어력  Reduces the amount of damage received. The higher this stat is, the more the damage is reduced.
 Impact	衝撃力  충격력  Determines how fast the Agent can fill the Daze gauge of an enemy.
 CRIT Rate	会心率  회심률  Determines the chance of landing increased damage on each hit.
-CRIT DMG	Increases the damage of critical hits.
+CRIT DMG	会心ダメージ  회심 피해  Increases the damage of critical hits.
 PEN Ratio	貫通率  침투율  The percentage of the target's DEF that will be ignored on each attack. Useful against enemies with high DEF stat.
 PEN	The flat amount of DEF that will be ignored on each attack. Useful against enemies with low DEF stat.
 Energy Regen	エネルギー自動回復  에너지 자동 회복  Shows how much Energy the Agent can generate automatically every second.
@@ -171,3 +171,18 @@ PEN Ratio will ignore a percentage of the target's DEF.
 This means the tankier your enemy is,
 the more their DEF will be penetrated, making them squishier.
 ```
+
+
+https://www.youtube.com/watch?v=GQqg_c1IVBw
+시유 방어선 격변 노드 07 단기 루시 & 엔비 S 랭크 클리어
+복어 일렉트로   2세트: 관통률+8%
+딱따구리 일렉트로  4세트: [일반 공격], [회피 반격] 혹은 [강화 특수 스킬]이 적에게 명중하고 치명타 발동 시 착용자에게 각각 1스택의 버프 효과를 제공하며 버프 효과 스택당 착용자의 공격력이 9% 증가한다. 지속 시간: 6초, 각 스킬의 지속 시간은 따로 계산된다.    2세트: 치명타 확률+8%     
+🔥루시
+6 攻撃力  공격력
+5 貫通率  침투율
+4 会心率  회심률
+
+⚡엔비
+6 攻撃力  공격력
+5 電気属性ダメージ  전기 속성 피해
+4 会心ダメージ  회심 피해
