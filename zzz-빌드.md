@@ -144,14 +144,14 @@ https://game8.co/games/Zenless-Zone-Zero/archives/439279  All Stats Explained
 ```
 Stat	Meaning
 HP	Health Points are reduced each time the Agent takes damage. The Agent falls if their HP reaches 0 during combat.
-ATK	Increases the damage dealt by the Agent's attacks.
-DEF	Reduces the amount of damage received. The higher this stat is, the more the damage is reduced.
-Impact	Determines how fast the Agent can fill the Daze gauge of an enemy.
-CRIT Rate	Determines the chance of landing increased damage on each hit.
+ATK	攻撃力  공격력  Increases the damage dealt by the Agent's attacks.
+DEF	防御力  방어력  Reduces the amount of damage received. The higher this stat is, the more the damage is reduced.
+Impact	衝撃力  충격력  Determines how fast the Agent can fill the Daze gauge of an enemy.
+CRIT Rate	会心率  회심률  Determines the chance of landing increased damage on each hit.
 CRIT DMG	Increases the damage of critical hits.
-PEN Ratio	The percentage of the target's DEF that will be ignored on each attack. Useful against enemies with high DEF stat.
+PEN Ratio	貫通率  침투율  The percentage of the target's DEF that will be ignored on each attack. Useful against enemies with high DEF stat.
 PEN	The flat amount of DEF that will be ignored on each attack. Useful against enemies with low DEF stat.
-Energy Regen	Shows how much Energy the Agent can generate automatically every second.
+Energy Regen	エネルギー自動回復  에너지 자동 회복  Shows how much Energy the Agent can generate automatically every second.
 Attribute Mastery	Increases the damage of Attribute Anomalies triggered by the Agent.
 
 Other Stats
@@ -160,7 +160,8 @@ Energy Generation Rate	Increases the amount of Energy gained through attacks and
 Energy Limit	The maximum amount of Energy the Agent can obtain.
 Damage Bonus	Increases damage dealt from all sources by a percentage.
 Daze Bonus	Increases Daze buildup from attacks by a percentage.
-Anomaly Proficiency	Increases Anomaly buildup from Attribute attacks by a percentage.
+Anomaly Proficiency	異常マスタリー   이상 마스터리  Increases Anomaly buildup from Attribute attacks by a percentage.
+Shield Effect           シールド生成量  실드 생성량
 
 PEN Ratio Stat vs PEN Stat
 Both PEN Ratio and PEN stats ignore the target's DEF stat,
