@@ -91,7 +91,7 @@ Disk 6   ATK%
    - 2 - 관통률 8% -- 🔥루시, ⚡엔비, 🔥11호
  - 호르몬 펑크
    - 2 - 공격력 10% -- 🗡코린
-
+```
 
 
 **Anomaly Proficiency** is an Attribute Anomaly Damage Booster.
@@ -114,6 +114,7 @@ https://gamerant.com/zenless-zone-zero-zzz-anomaly-proficiency-mastery-guide/
 
 
 ----------
+
 ```
 Skills
 
@@ -139,6 +140,7 @@ Skills
 
 
 https://game8.co/games/Zenless-Zone-Zero/archives/439279  All Stats Explained
+
 ```
 Stat	Meaning
 HP	Health Points are reduced each time the Agent takes damage. The Agent falls if their HP reaches 0 during combat.
