@@ -16,7 +16,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🗡파이퍼 휠  Piper Wheel     | A    | 🏍️Sons of Calydon           | M2 60/60 | A1 뛰뛰빵빵         Lv.60/60  | Roaring Ride           |
 | ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  |    60/60 | A2 리볼버 로터       Lv.60/60  | Six Shooter            |
 | ⚡엔비  Anby                | A    | 🐇Cunning Hares             | M1 60/60 | A1 데마라 배터리 II형 Lv.60/60  | Demara Battery Mark II |
-| 🔥루시  Lucy                 | A    | 🏍️Sons of Calydon          | M2 60/60 | A4 시간의 파편        Lv.60/60  | Slice of Time          |
+| 🔥루시  Lucy                 | A    | 🏍️Sons of Calydon          | M2 60/60 | A5 시간의 파편        Lv.60/60  | Slice of Time          |
 | 🔥11호  Soldier 11          | S    | 🥈Obol Squad                |    60/60 | A5 별빛 엔진         Lv.60/60  | Starlight Engine       |
 |                             |      |                             |          |                               |                        |
 | 🗡코린  Corin Wickes        | A    | 🧹Victoria Housekeeping Co  | M6 35/40 | A1 하우스키퍼        Lv.40/40   | Housekeeper            |
