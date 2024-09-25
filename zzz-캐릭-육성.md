@@ -6,7 +6,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | Zenless Zone Zero              |       |  미야비 준비 |
 |--------------------------------|-------|------------|
 | 로프넷 레벨  Inter-Knot Level    | Lv 53 |            |
-| A 에테르 배터리 (배터리 60pt 회복) |    70 |  100 존버   |
+| A 에테르 배터리 (배터리 60pt 회복) |    62 |  100 존버   |
 | S 조율 튜너 (디스크 메인 속성 지정) |    5  |    5 존버   |
 |                                |       |            |
 
@@ -16,7 +16,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ⚡엔비  Anby                | A    | 🐇Cunning Hares             | M1 60/60 | A1 데마라 배터리 II형 Lv.60/60  | Demara Battery Mark II |
 | 🗡파이퍼 휠  Piper Wheel     | A    | 🏍️Sons of Calydon           | M3 60/60 | A1 뛰뛰빵빵         Lv.60/60  | Roaring Ride           |
 | 🔥루시  Lucy                 | A    | 🏍️Sons of Calydon          | M3 60/60 | A5 시간의 파편        Lv.60/60  | Slice of Time         |
-| 🗡카이사르  Caesar King      | S    | 🏍️Sons of Calydon           |    30/30 | A2 리볼버 로터       Lv.60/60  | Six Shooter            |
+| 🗡카이사르  Caesar King      | S    | 🏍️Sons of Calydon           |    51/60 | A2 리볼버 로터       Lv.60/60  | Six Shooter            |
 | ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  |    60/60 | A1 오리지널 변신 아이템 Lv.10/10 | Original Transmorpher  |
 | 🔥11호  Soldier 11          | S    | 🥈Obol Squad                |    60/60 | A5 별빛 엔진         Lv.60/60  | Starlight Engine       |
 |                             |      |                             |          |                               |                        |
@@ -36,17 +36,18 @@ zzz 캐릭 육성  [[zzz HDD]]
 |                             |      |                             |           |                              |                         |
 
 ** Roles
-|            | Role                   |                       |
-|------------|------------------------|-----------------------|
-| 🔥11호      | 퓨어 딜러 Pure DPS      |                        |
-| 🗡코린      | 퓨어 딜러 Pure DPS      | Charge                 |
-| 🗡파이퍼 휠  | 이상 딜러 Anomaly DPS   | Assault, Charge       |
-| ✨니콜      | 지원      Support       | Debuff                |
-| 🔥루시       | 지원     Support       | Buff, Charge, Minion   |
-| ❄️소우카쿠   | 지원     Support        | Buff                  |
-| ⚡청의      | 격파     Stun           | Charge, Debuff        |
-| ⚡엔비      | 격파     Stun           | Combo                 | 
-|             |                        |                       |
+|            | Role                   |                                      |
+|------------|------------------------|--------------------------------------|
+| 🔥11호      | 퓨어 딜러 Pure DPS      |                                      |
+| 🗡코린      | 퓨어 딜러 Pure DPS      | Charge                               |
+| 🗡파이퍼 휠  | 이상 딜러 Anomaly DPS   | Assault, Charge                     |
+| ✨니콜      | 지원      Support       | Debuff                              |
+| 🔥루시       | 지원     Support       | Buff, Charge, Minion                 |
+| ❄️소우카쿠   | 지원     Support        | Buff                                |
+| 🗡카이사르   | 방어     Defence        | Buff, Debuff, Hybrid (Stun), Shield |
+| ⚡청의      | 격파     Stun           | Charge, Debuff                      |
+| ⚡엔비      | 격파     Stun           | Combo                               | 
+|             |                        |                                     |
 
 ** 🤖방부  Bangboo
  * S급 지정 - 가챠 존버해서 v1.2 방부 뽑기
