@@ -16,8 +16,8 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ⚡엔비  Anby                | A    | 🐇Cunning Hares             | M1 60/60 | A1 데마라 배터리 II형 Lv.60/60  | Demara Battery Mark II |
 | 🗡파이퍼 휠  Piper Wheel     | A    | 🏍️Sons of Calydon           | M3 60/60 | A1 뛰뛰빵빵         Lv.60/60  | Roaring Ride           |
 | 🔥루시  Lucy                 | A    | 🏍️Sons of Calydon          | M3 60/60 | A5 시간의 파편        Lv.60/60  | Slice of Time         |
-| 🗡카이사르  Caesar King      | S    | 🏍️Sons of Calydon           |    30/30 | A1 오리지널 변신 아이템 Lv.10/10 | Original Transmorpher |
-| ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  |    60/60 | A2 리볼버 로터       Lv.60/60  | Six Shooter            |
+| 🗡카이사르  Caesar King      | S    | 🏍️Sons of Calydon           |    30/30 | A2 리볼버 로터       Lv.60/60  | Six Shooter            |
+| ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  |    60/60 | A1 오리지널 변신 아이템 Lv.10/10 | Original Transmorpher  |
 | 🔥11호  Soldier 11          | S    | 🥈Obol Squad                |    60/60 | A5 별빛 엔진         Lv.60/60  | Starlight Engine       |
 |                             |      |                             |          |                               |                        |
 | 🗡코린  Corin Wickes        | A    | 🧹Victoria Housekeeping Co  | M6 35/40 | A1 하우스키퍼        Lv.40/40   | Housekeeper            |
@@ -56,7 +56,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🤖🐇에밀리온 Amillion      | ✨니콜 ⚡엔비           (🐇토끼굴 2) | S1 | Lv.60/60  |  
 | 🤖아보카부 Avocaboo (힐)    |                            (지원 1) | A3 | Lv.60/60  | 
 | 🤖🗡리볼버부 Bangvolver    | 🗡파이퍼 🗡코린         (물리 속성 2) | S1 | Lv.50/50  |
-| 🤖레드모쿠스 Red Moccus     | 🗡카이사르 🗡파이퍼 🔥루시 (🏍️칼리돈 2) | S1 | Lv.30/30 |
+| 🤖레드모쿠스 Red Moccus     | 🗡카이사르 🗡파이퍼 🔥루시 (🏍️칼리돈 2) | S1 | Lv.60/60 |
 | 🤖탐험부 Exploreboo        |                          (지원 1)    | A4 | Lv.20/20  |
 | 🤖🔥울보부 Cryboo          |                          (불 속성 2) | A3 | Lv.10/20  |
 | 🤖❄️사크부 Sharkboo       | ❄️미야비 ❄️소우카쿠       (얼음 속성 2) | S1 | Lv.1/10   |
