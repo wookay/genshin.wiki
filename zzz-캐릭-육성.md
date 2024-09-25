@@ -6,13 +6,13 @@ zzz 캐릭 육성  [[zzz HDD]]
 | Zenless Zone Zero              |       |  미야비 준비 |
 |--------------------------------|-------|------------|
 | 로프넷 레벨  Inter-Knot Level    | Lv 53 |            |
-| A 에테르 배터리 (배터리 60pt 회복) |    68 |  100 존버   |
+| A 에테르 배터리 (배터리 60pt 회복) |    70 |  100 존버   |
 | S 조율 튜너 (디스크 메인 속성 지정) |    5  |    5 존버   |
 |                                |       |            |
 
 | 🗡🔥❄️⚡✨                | Rank | Faction                     | Lv.       | ⚙️ W-Engines                |                        |
 |-----------------------------|------|-----------------------------|-----------|-----------------------------|------------------------|
-| ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             | M1 60/60 | S1 흐느끼는 요람     Lv.60/60  | Weeping Cradl          |
+| ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             | M2 60/60 | S1 흐느끼는 요람     Lv.60/60  | Weeping Cradl          |
 | ⚡엔비  Anby                | A    | 🐇Cunning Hares             | M1 60/60 | A1 데마라 배터리 II형 Lv.60/60  | Demara Battery Mark II |
 | 🗡파이퍼 휠  Piper Wheel     | A    | 🏍️Sons of Calydon           | M3 60/60 | A1 뛰뛰빵빵         Lv.60/60  | Roaring Ride           |
 | 🔥루시  Lucy                 | A    | 🏍️Sons of Calydon          | M3 60/60 | A5 시간의 파편        Lv.60/60  | Slice of Time         |
