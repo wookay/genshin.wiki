@@ -12,11 +12,11 @@ zzz 캐릭 육성  [[zzz HDD]]
 
 | 🗡🔥❄️⚡✨                | Rank | Faction                     | Lv.       | ⚙️ W-Engines                |                        |
 |-----------------------------|------|-----------------------------|-----------|-----------------------------|------------------------|
-| ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             |    60/60 | S1 흐느끼는 요람     Lv.60/60  | Weeping Cradl          |
+| ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             | M1 60/60 | S1 흐느끼는 요람     Lv.60/60  | Weeping Cradl          |
 | 🗡파이퍼 휠  Piper Wheel     | A    | 🏍️Sons of Calydon           | M2 60/60 | A1 뛰뛰빵빵         Lv.60/60  | Roaring Ride           |
 | ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  |    60/60 | A2 리볼버 로터       Lv.60/60  | Six Shooter            |
 | ⚡엔비  Anby                | A    | 🐇Cunning Hares             | M1 60/60 | A1 데마라 배터리 II형 Lv.60/60  | Demara Battery Mark II |
-| 🔥루시  Lucy                 | A    | 🏍️Sons of Calydon          | M2 60/60 | A5 시간의 파편        Lv.60/60  | Slice of Time          |
+| 🔥루시  Lucy                 | A    | 🏍️Sons of Calydon          | M3 60/60 | A5 시간의 파편        Lv.60/60  | Slice of Time          |
 | 🔥11호  Soldier 11          | S    | 🥈Obol Squad                |    60/60 | A5 별빛 엔진         Lv.60/60  | Starlight Engine       |
 |                             |      |                             |          |                               |                        |
 | 🗡코린  Corin Wickes        | A    | 🧹Victoria Housekeeping Co  | M6 35/40 | A1 하우스키퍼        Lv.40/40   | Housekeeper            |
@@ -51,27 +51,28 @@ zzz 캐릭 육성  [[zzz HDD]]
 ** 🤖방부  Bangboo
  * S급 지정 - 가챠 존버해서 v1.2 방부 뽑기
 
-| 보유                       |                                |    |           |
-|---------------------------|--------------------------------|----|-----------|
-| 🤖🐇에밀리온 Amillion      | ✨니콜 ⚡엔비      (🐇토끼굴 2) | S1 | Lv.60/60  |  
-| 🤖아보카부 Avocaboo (힐)    |                       (지원 1) | A3 | Lv.60/60  | 
-| 🤖🗡리볼버부 Bangvolver    | 🗡파이퍼 🗡코린    (물리 속성 2) | S1 | Lv.50/50  |
-| 🤖탐험부 Exploreboo        |                        (지원 1) | A4 | Lv.20/20  |
-| 🤖🔥울보부 Cryboo          |                     (불 속성 2) | A2 | Lv.10/20  |
-| 🤖❄️사크부 Sharkboo       | ❄️미야비 ❄️소우카쿠  (얼음 속성 2) | S1 | Lv.1/10   |
-| 🤖🔥날쌘부 Rocketboo       | 🔥11호 🔥루시        (불 속성 2) | S1 | Lv.1/10    |
-| 🤖⚡플러그부 Plugboo       | ⚡청의 ⚡엔비      (전기 속성 2) | S1 | Lv.1/10    |
-| 🤖펭귄부 Penguinboo        |                    (얼음 속성 2) | A4 | Lv.1/10   |
-| 🤖🗡럭키부 Luckyboo       |                    (물리 속성 2) | A2 | Lv.1/10   |
-| 🤖스모부 Sumoboo           |                   (격파 Stun 1) | A1 | Lv.1/10   |
-| 🤖종이부 Paperboo         |                 (방어 Defense 1) | A5 | Lv.1/10   |
-| 🤖봉투부 Bagboo           |                  (강공 Attack 1) | A5 | Lv.1/10   |
-| 🤖과녁부 Boollseye        |           (꿰뚫기 Pierce-type 1) | A4 | Lv.1/10   |
-| 🤖찌릿부 Electroboo       |                     (전기 속성 2) | A3 | Lv.1/10   |
-| 🤖자석부 Magnetiboo       |                 (이상 Anomaly 1) | A1 | Lv.1/10   |
-| 🤖압력부 Booressure       |                         (지원 1) | A5 | Lv.1/10   |
-| 🤖✨데빌부 Devilboo       |                   (에테르 속성 2) | A2 | Lv.1/10   |
-|                           |                                 |    |           |
+| 보유                       |                                     |    |           |
+|---------------------------|-------------------------------------|----|-----------|
+| 🤖🐇에밀리온 Amillion      | ✨니콜 ⚡엔비           (🐇토끼굴 2) | S1 | Lv.60/60  |  
+| 🤖아보카부 Avocaboo (힐)    |                            (지원 1) | A3 | Lv.60/60  | 
+| 🤖🗡리볼버부 Bangvolver    | 🗡파이퍼 🗡코린         (물리 속성 2) | S1 | Lv.50/50  |
+| 🤖레드모쿠스 Red Moccus     | 🗡카이사르 🗡파이퍼 🔥루시 (🏍️칼리돈 2) | S1 | Lv.30/30 |
+| 🤖탐험부 Exploreboo        |                          (지원 1)    | A4 | Lv.20/20  |
+| 🤖🔥울보부 Cryboo          |                          (불 속성 2) | A3 | Lv.10/20  |
+| 🤖❄️사크부 Sharkboo       | ❄️미야비 ❄️소우카쿠       (얼음 속성 2) | S1 | Lv.1/10   |
+| 🤖🔥날쌘부 Rocketboo       | 🔥11호 🔥루시             (불 속성 2) | S1 | Lv.1/10    |
+| 🤖⚡플러그부 Plugboo       | ⚡청의 ⚡엔비           (전기 속성 2) | S1 | Lv.1/10    |
+| 🤖펭귄부 Penguinboo        |                         (얼음 속성 2) | A4 | Lv.1/10   |
+| 🤖🗡럭키부 Luckyboo       |                         (물리 속성 2) | A2 | Lv.1/10   |
+| 🤖스모부 Sumoboo           |                        (격파 Stun 1) | A1 | Lv.1/10   |
+| 🤖종이부 Paperboo         |                      (방어 Defense 1) | A5 | Lv.1/10   |
+| 🤖봉투부 Bagboo           |                       (강공 Attack 1) | A5 | Lv.1/10   |
+| 🤖과녁부 Boollseye        |                (꿰뚫기 Pierce-type 1) | A4 | Lv.1/10   |
+| 🤖찌릿부 Electroboo       |                          (전기 속성 2) | A3 | Lv.1/10   |
+| 🤖자석부 Magnetiboo       |                      (이상 Anomaly 1) | A1 | Lv.1/10   |
+| 🤖압력부 Booressure       |                              (지원 1) | A5 | Lv.1/10   |
+| 🤖✨데빌부 Devilboo       |                        (에테르 속성 2) | A3 | Lv.1/10   |
+|                           |                                      |    |           |
 
 | 미보유                     |                                 |    |           |
 |---------------------------|---------------------------------|----|-----------|
