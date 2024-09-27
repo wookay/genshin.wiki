@@ -16,7 +16,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ⚡엔비  Anby                | A    | 🐇Cunning Hares             | M1 60/60 | A1 데마라 배터리 II형 Lv.60/60  | Demara Battery Mark II |
 | 🗡파이퍼 휠  Piper Wheel     | A    | 🏍️Sons of Calydon           | M3 60/60 | A1 뛰뛰빵빵         Lv.60/60  | Roaring Ride           |
 | 🔥루시  Lucy                 | A    | 🏍️Sons of Calydon          | M3 60/60 | A5 시간의 파편        Lv.60/60  | Slice of Time         |
-| 🗡카이사르  Caesar King      | S    | 🏍️Sons of Calydon           |    51/60 | A2 리볼버 로터       Lv.60/60  | Six Shooter            |
+| 🗡카이사르  Caesar King      | S    | 🏍️Sons of Calydon           |    57/60 | A2 리볼버 로터       Lv.60/60  | Six Shooter            |
 | ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  |    60/60 | A1 오리지널 변신 아이템 Lv.10/10 | Original Transmorpher  |
 | 🔥11호  Soldier 11          | S    | 🥈Obol Squad                |    60/60 | A5 별빛 엔진         Lv.60/60  | Starlight Engine       |
 |                             |      |                             |          |                               |                        |
