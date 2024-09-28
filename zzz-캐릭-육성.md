@@ -19,17 +19,17 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🗡카이사르  Caesar King      | S    | 🏍️Sons of Calydon           |    60/60 | A2 리볼버 로터       Lv.60/60  | Six Shooter            |
 | ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  |    60/60 | A1 오리지널 변신 아이템 Lv.10/10 | Original Transmorpher  |
 | 🔥11호  Soldier 11          | S    | 🥈Obol Squad                |    60/60 | A5 별빛 엔진         Lv.60/60  | Starlight Engine       |
+| 🗡네코미야  Nekomiya Mana    | S    | 🐇Cunning Hares             |     1/10 |                               |                        |
 |                             |      |                             |          |                               |                        |
 | 🗡코린  Corin Wickes        | A    | 🧹Victoria Housekeeping Co  | M6 35/40 | A1 하우스키퍼        Lv.40/40   | Housekeeper            |
 | ❄️소우카쿠  Soukaku          | A    | 特 Section 6                | M4 10/20 | B5 잔향 III형        Lv.0/10    | Reverb – Mark III      |
 |                             |      |                             |          |                               |                         |
-| 🔥버니스  Burnice White      | S    | 🏍️Sons of Calydon           |          | ?                            | 10.16 버니스 루시 니콜     |
+| 🔥버니스  Burnice White      | S    | 🏍️Sons of Calydon           |          | 안뽑음                        | 10.16 버니스 루시 니콜     |
 |                             |      |                             |          |                              |                          |
 | ❄️미야비  Hoshimi Miyabi     |      | 特 Section 6                |          | 명전                          |                          |
-| 하루마사   Harumasa          |      | 特 Section 6                 |          |                              |                          |
-| ✨야나기  Yanagi            | S    | 特 Section 6                 |          |                              |                          |
+| ✨야나기  Yanagi            | S    | 特 Section 6                 |          | 뽑음                           |                        |
+| 하루마사   Harumasa          |      | 特 Section 6                 |          | 안뽑음                        |                          |
 |                             |      |                              |          |                              |                         |
-| 🗡네코미야  Nekomiya Mana    | S    | 🐇Cunning Hares             |          | 상시 선택권                    |                         |
 | 🗡제인 도  Jane Doe         | S     | 🚔N.E.P.S.                  |          | 안뽑음                        |                         |
 | ✨주연  Zhu Yuan            | S    | 🚔N.E.P.S.                  |           | 안뽑음                        | 꿰뚫기 Pierce-type       |
 | ❄️엘렌  Ellen               | S    | 🧹Victoria Housekeeping Co  |           | 안뽑음                        |                         |
