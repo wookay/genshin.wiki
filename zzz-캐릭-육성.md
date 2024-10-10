@@ -63,14 +63,14 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🤖❄️사크부 Sharkboo       | ❄️미야비 ❄️소우카쿠       (얼음 속성 2) | S1 | Lv.1/10   |
 | 🤖🔥날쌘부 Rocketboo       | 🔥11호 🔥루시             (불 속성 2) | S1 | Lv.1/10    |
 | 🤖⚡플러그부 Plugboo       | ⚡청의 ⚡엔비           (전기 속성 2) | S1 | Lv.1/10    |
-| 🤖펭귄부 Penguinboo        |                         (얼음 속성 2) | A4 | Lv.1/10   |
+| 🤖펭귄부 Penguinboo        |                         (얼음 속성 2) | A5 | Lv.1/10   |
 | 🤖🗡럭키부 Luckyboo       |                         (물리 속성 2) | A2 | Lv.1/10   |
-| 🤖스모부 Sumoboo           |                        (격파 Stun 1) | A1 | Lv.1/10   |
+| 🤖스모부 Sumoboo           |                        (격파 Stun 1) | A2 | Lv.1/10   |
 | 🤖종이부 Paperboo         |                      (방어 Defense 1) | A5 | Lv.1/10   |
 | 🤖봉투부 Bagboo           |                       (강공 Attack 1) | A5 | Lv.1/10   |
 | 🤖과녁부 Boollseye        |                (꿰뚫기 Pierce-type 1) | A5 | Lv.1/10   |
 | 🤖찌릿부 Electroboo       |                          (전기 속성 2) | A3 | Lv.1/10   |
-| 🤖자석부 Magnetiboo       |                      (이상 Anomaly 1) | A1 | Lv.1/10   |
+| 🤖자석부 Magnetiboo       |                      (이상 Anomaly 1) | A2 | Lv.1/10   |
 | 🤖압력부 Booressure       |                              (지원 1) | A5 | Lv.1/10   |
 | 🤖✨데빌부 Devilboo       |                        (에테르 속성 2) | A3 | Lv.1/10   |
 |                           |                                      |    |           |
