@@ -7,7 +7,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 |--------------------------------|-------|------------|
 | 로프넷 레벨  Inter-Knot Level    | Lv 54 |            |
 | A 에테르 배터리 (배터리 60pt 회복) |    76 |  100 존버   |
-| S 조율 튜너 (디스크 메인 속성 지정) |    6  |    5 존버   |
+| S 조율 튜너 (디스크 메인 속성 지정) |    7  |    5 존버   |
 |                                |       |            |
 
 | 🗡🔥❄️⚡✨                | Rank | Faction                     | Lv.       | ⚙️ W-Engines                |                        |
@@ -19,7 +19,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🗡카이사르  Caesar King      | S    | 🏍️Sons of Calydon           |    60/60 | A1 오리지널 변신 아이템 Lv.60/60 | Original Transmorpher |
 | ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  |    60/60 | A3 리볼버 로터       Lv.60/60   | Six Shooter           |
 | 🔥11호  Soldier 11          | S    | 🥈Obol Squad                |    60/60 | A5 별빛 엔진         Lv.60/60   | Starlight Engine      |
-| 🗡네코미야  Nekomiya Mana    | S    | 🐇Cunning Hares             |     1/10 |                               |                        |
+| 🗡네코미야  Nekomiya Mana    | S    | 🐇Cunning Hares              | M1 1/10  |                              |                        |
 |                             |      |                             |          |                               |                        |
 | 🗡코린  Corin Wickes        | A    | 🧹Victoria Housekeeping Co  | M6 35/40 | A1 하우스키퍼        Lv.40/40   | Housekeeper            |
 | ❄️소우카쿠  Soukaku          | A    | 特 Section 6                | M4 10/20 | B5 잔향 III형        Lv.0/10    | Reverb – Mark III      |
@@ -72,7 +72,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🤖찌릿부 Electroboo       |                          (전기 속성 2) | A3 | Lv.1/10   |
 | 🤖자석부 Magnetiboo       |                      (이상 Anomaly 1) | A2 | Lv.1/10   |
 | 🤖압력부 Booressure       |                              (지원 1) | A5 | Lv.1/10   |
-| 🤖✨데빌부 Devilboo       |                        (에테르 속성 2) | A3 | Lv.1/10   |
+| 🤖✨데빌부 Devilboo       |                        (에테르 속성 2) | A4 | Lv.1/10   |
 |                           |                                      |    |           |
 
 | 미보유                     |                                 |    |           |
