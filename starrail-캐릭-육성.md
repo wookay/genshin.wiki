@@ -18,23 +18,23 @@ starrail 캐릭 육성  [[starrail builds]]
 | DEBUFF, FUA        | 🌾레이시오 Dr. Ratio    |  수렵     |    80        |                |                 |
 | BREAK, BUFF, DELAY | 🌾화합 척자             |  화합     | c3 80        |                |                 |
 |                    |                         |          |             |                |                 |
-|                    | ❄️삼칠 Mar. 7th         |  보존     | c6 80       |                |                 |
+|                    | ❄️삼칠 Mar. 7th         |  보존     | c6 80       | c4 21          |                 |
 |                    | 🌾삼칠 Mar. 7th         |  수렵     | c1 80       |                |                 |
-| BUFF               | 🗡한아 Hanya 寒鴉       |          | c6 80        | c5 51          |                 |
+| BUFF               | 🗡한아 Hanya 寒鴉       |          | c6 80        | c5 78          |                 |
 | BUFF               | 🔥아스타 Asta | 화합     |          |              |                |                 |
 | BREAK, DEBUFF      | 🔥보존 척자 Trailblazer |  보존     | c6 80        | c3 71          |                  |
 | FUA                | ❄️헤르타 Herta         |  지식     | c6 80        | c4 51          |                  |
 | DEBUFF             | ❄️페라 Pela            |  공허    | c6 80        |     20          |                  |
 | SP-UNFRIENDLY      | 🌠청작 Qingque 青雀    |   지식    | c6 80        | c1 31          |                   |
-|                    | 🌠링스 Lynx            |   풍요    | c6 80       |    71           |                  |
-| DOT                | 🌠설의 Xueyi 雪衣       |   파멸   | c6 80        | c6 75           |                  |
+|                    | 🌠링스 Lynx            |   풍요    | c6 80       |    80           |                  |
+| DOT                | 🌠설의 Xueyi 雪衣       |   파멸   | c6 80        | c6 80           |                  |
 | BUFF               | 🌾어공 Yukong          | 화합      |              |                 |                  |
 |                    |                       |          |              |                 |                   |
-| ADVANCE, BUFF, FUA | 🗡로빈 Robin          |   화합    |              |   75            |                   |
-|                    | 🗡운리 Yunli          |  파멸     |              |   50            |                   |
+| ADVANCE, BUFF, FUA | 🗡로빈 Robin          |   화합    |              |   80            |                   |
+|                    | 🗡운리 Yunli          |  파멸     |              |   80            |                   |
 |                    | 🌾라파 Rappa          |   지식    |              |   57            |                   | 
-| DEBUFF, DELAY      | 🌾웰트 Welt           |  공허     |              |   61            | 계2 웰트 71 up     |
-|                    | ⚡아를란 Arlan         |  파멸     |             |   68            | 계2 아를란 71 up    |
+| DEBUFF, DELAY      | 🌾웰트 Welt           |  공허     |              |   80            | 계2 웰트 71 up     |
+|                    | ⚡아를란 Arlan         |  파멸     |             |   80            | 계2 아를란 71 up    |
 |                    |                       |          |              |                 |                   |
 |                    |                       |          |              |                 |                   |
 
