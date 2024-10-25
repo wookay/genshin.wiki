@@ -12,7 +12,7 @@ ww 캐릭 육성  [[ww 역경의 탑]]
 | 🍥단근 Danji 丹瑾       | ✅c3 88     |       -         |               |
 | 🍥방랑자 Rover Havoc    |    c2 71     |    c2  5        |               |
 | 🍥도기 Taoqi  桃祈      |    c4  1     | ✅c4 71        | 계2 도기 up    |
-| 🌪️양양 Yangyang 秧秧    | ✅c4 71     |       21        | 계1 양양 up    |
+| 🌪️양양 Yangyang 秧秧    | ✅c4 88     |       21        | 계1 양양 up    |
 | 🌪️알토 Aalto            |       3     |    c1 81        |               |
 | ⚡연무 Yuanwu 渊武      |    c3  1     |                 |               |
 | 🔥치샤 Chixia 炽霞       | ✅c1 88     | ✅c5 81        |               |
