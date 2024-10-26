@@ -40,7 +40,8 @@ zzz 캐릭 육성  [[zzz HDD]]
 |------------|------------------------|--------------------------------------|
 | 🔥11호      | 퓨어 딜러 Pure DPS      |                                      |
 | 🗡코린      | 퓨어 딜러 Pure DPS      | Charge                               |
-| 🗡파이퍼 휠  | 이상 딜러 Anomaly DPS   | Assault, Charge                     |
+| 🗡파이퍼 휠  | 이상 딜러 Anomaly DPS   | Assault, Charge                      |
+| ⚡야나기      | 이상 딜러 Anomaly DPS   |                                      |
 | ✨니콜      | 지원      Support       | Debuff                              |
 | 🔥루시       | 지원     Support       | Buff, Charge, Minion                 |
 | ❄️소우카쿠   | 지원     Support        | Buff                                |
