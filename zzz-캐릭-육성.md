@@ -27,7 +27,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🔥버니스  Burnice White      | S    | 🏍️Sons of Calydon           |          | 안뽑음                        | 10.16 버니스 루시 니콜     |
 |                             |      |                             |          |                              |                          |
 | ❄️미야비  Hoshimi Miyabi     |      | 特 Section 6                |          | 명전                          |                          |
-| ✨야나기  Yanagi            | S    | 特 Section 6                 |          | 뽑음                           |                        |
+| ⚡야나기  Yanagi            | S    | 特 Section 6                 |          | 뽑음                           |                        |
 | 하루마사   Harumasa          |      | 特 Section 6                 |          | 안뽑음                        |                          |
 |                             |      |                              |          |                              |                         |
 | 🗡제인 도  Jane Doe         | S     | 🚔N.E.P.S.                  |          | 안뽑음                        |                         |
