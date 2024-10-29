@@ -61,11 +61,11 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🤖아보카부 Avocaboo (힐)    |                            (지원 1) | A5 | Lv.60/60  | 
 | 🤖🗡리볼버부 Bangvolver    | 🗡파이퍼 🗡코린         (물리 속성 2) | S1 | Lv.50/50  |
 | 🤖탐험부 Exploreboo        |                          (지원 1)    | A4 | Lv.20/20  |
-| 🤖🔥울보부 Cryboo          |                          (불 속성 2) | A3 | Lv.10/20  |
 | 🤖❄️사크부 Sharkboo       | ❄️미야비 ❄️소우카쿠       (얼음 속성 2) | S1 | Lv.1/10   |
 | 🤖🔥날쌘부 Rocketboo       | 🔥11호 🔥루시             (불 속성 2) | S1 | Lv.1/10    |
+| 🤖울보부 Cryboo            |                          (불 속성 2) | A3 | Lv.10/20  |
 | 🤖펭귄부 Penguinboo        |                         (얼음 속성 2) | A5 | Lv.1/10   |
-| 🤖🗡럭키부 Luckyboo       |                         (물리 속성 2) | A2 | Lv.1/10   |
+| 🤖🗡럭키부 Luckyboo        |                         (물리 속성 2) | A2 | Lv.1/10   |
 | 🤖스모부 Sumoboo           |                        (격파 Stun 1) | A2 | Lv.1/10   |
 | 🤖종이부 Paperboo         |                      (방어 Defense 1) | A5 | Lv.1/10   |
 | 🤖봉투부 Bagboo           |                       (강공 Attack 1) | A5 | Lv.1/10   |
