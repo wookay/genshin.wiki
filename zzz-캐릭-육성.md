@@ -66,7 +66,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🤖🔥울보부 Cryboo          |                           (불 속성 2) | A3 | Lv.10/20  |
 | 🤖❄️펭귄부 Penguinboo      |                         (얼음 속성 2) | A5 | Lv.1/10   |
 | 🤖🗡럭키부 Luckyboo        |                         (물리 속성 2) | A2 | Lv.1/10   |
-| 🤖스모부 Sumoboo           |                         (격파 Stun 1) | A2 | Lv.1/10   |
+| 🤖스모부 Sumoboo           |                         (격파 Stun 1) | A3 | Lv.1/10   |
 | 🤖종이부 Paperboo         |                       (방어 Defense 1) | A5 | Lv.1/10   |
 | 🤖봉투부 Bagboo           |                        (강공 Attack 1) | A5 | Lv.1/10   |
 | 🤖과녁부 Boollseye        |                 (꿰뚫기 Pierce-type 1) | A5 | Lv.1/10   |
