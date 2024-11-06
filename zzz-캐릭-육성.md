@@ -12,14 +12,14 @@ zzz 캐릭 육성  [[zzz HDD]]
 
 | 🗡🔥❄️⚡✨                | Rank | Faction                     | Lv.       | ⚙️ W-Engines                |                        | 신뢰  |
 |-----------------------------|------|-----------------------------|-----------|-----------------------------|------------------------|------|
-| 🗡파이퍼 휠  Piper Wheel     | A    | 🏍️Sons of Calydon           | M4 60/60 | A1 뛰뛰빵빵         Lv.60/60  | Roaring Ride           | -_- |
+| 🗡파이퍼 휠  Piper Wheel     | A    | 🏍️Sons of Calydon           | M4 60/60 | A2 뛰뛰빵빵         Lv.60/60  | Roaring Ride           | -_- |
 | 🗡카이사르  Caesar King      | S    | 🏍️Sons of Calydon           |    60/60 | A1 오리지널 변신 아이템 Lv.60/60 | Original Transmorpher | -_- |
 | 🗡네코미야  Nekomiya Mana    | S    | 🐇Cunning Hares              | M1 1/10  |                              |                        | -_- |
 | 🔥루시  Lucy                 | A    | 🏍️Sons of Calydon          | M5 60/60 | A5 시간의 파편        Lv.60/60  | Slice of Time         | 우호 |
 | 🔥11호  Soldier 11          | S    | 🥈Obol Squad                |    60/60 | A5 별빛 엔진         Lv.60/60   | Starlight Engine      | 친밀 |
 | ❄️미야비  Hoshimi Miyabi     |      | 特 Section 6                |          | 명전                          |                          |      |
 | ❄️소우카쿠  Soukaku          | A    | 特 Section 6                | M4 10/20 | B5 잔향 III형        Lv.0/10    | Reverb – Mark III      |      |
-| ⚡엔비  Anby                | A    | 🐇Cunning Hares             | M3 60/60 | A1 데마라 배터리 II형 Lv.60/60  | Demara Battery Mark II | 신뢰 |
+| ⚡엔비  Anby                | A    | 🐇Cunning Hares             | M3 60/60 | A5 데마라 배터리 II형 Lv.60/60  | Demara Battery Mark II | 신뢰 |
 | ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  |    60/60 | A3 리볼버 로터       Lv.60/60   | Six Shooter           | 우호 |
 | ⚡야나기  Yanagi            | S    | 特 Section 6                 |    55/60 | S1 시류의 현자       Lv.50/50   | Timeweaver            |      |
 | ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             | M2 60/60 | S1 흐느끼는 요람     Lv.60/60  | Weeping Cradl          |  신뢰 |
