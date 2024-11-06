@@ -18,7 +18,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🔥루시  Lucy                 | A    | 🏍️Sons of Calydon          | M5 60/60 | A5 시간의 파편        Lv.60/60  | Slice of Time         | 우호 |
 | 🔥11호  Soldier 11          | S    | 🥈Obol Squad                |    60/60 | A5 별빛 엔진         Lv.60/60   | Starlight Engine      | 친밀 |
 | ❄️미야비  Hoshimi Miyabi     |      | 特 Section 6                |          | 명전                          |                          |      |
-| ❄️소우카쿠  Soukaku          | A    | 特 Section 6                | M4 10/20 | B5 잔향 III형        Lv.0/10    | Reverb – Mark III      |      |
+| ❄️소우카쿠  Soukaku          | A    | 特 Section 6                | M5 10/20 | B5 잔향 III형        Lv.0/10    | Reverb – Mark III      |      |
 | ⚡엔비  Anby                | A    | 🐇Cunning Hares             | M3 60/60 | A5 데마라 배터리 II형 Lv.60/60  | Demara Battery Mark II | 신뢰 |
 | ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  |    60/60 | A3 리볼버 로터       Lv.60/60   | Six Shooter           | 우호 |
 | ⚡야나기  Yanagi            | S    | 特 Section 6                 |    55/60 | S1 시류의 현자       Lv.50/50   | Timeweaver            |      |
