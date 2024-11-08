@@ -17,7 +17,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🗡네코미야  Nekomiya Mana    | S    | 🐇Cunning Hares              | M1 1/10  |                              |                        | -_- |
 | 🔥루시  Lucy                 | A    | 🏍️Sons of Calydon          | M5 60/60 | A5 시간의 파편        Lv.60/60  | Slice of Time         | 우호 |
 | 🔥11호  Soldier 11          | S    | 🥈Obol Squad                |    60/60 | A5 별빛 엔진         Lv.60/60   | Starlight Engine      | 친밀 |
-| ❄️미야비  Hoshimi Miyabi     |      | 特 Section 6                |          | 명전                          |                          |      |
+| 🧊미야비  Hoshimi Miyabi     |      | 特 Section 6                |          | 명전                          |                          |      |
 | ❄️소우카쿠  Soukaku          | A    | 特 Section 6                | M5 10/20 | B5 잔향 III형        Lv.0/10    | Reverb – Mark III      |      |
 | ⚡엔비  Anby                | A    | 🐇Cunning Hares             | M3 60/60 | A5 데마라 배터리 II형 Lv.60/60  | Demara Battery Mark II | 신뢰 |
 | ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  |    60/60 | A3 리볼버 로터       Lv.60/60   | Six Shooter           | 우호 |
@@ -73,14 +73,14 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🤖✨데빌부 Devilboo       |                         (에테르 속성 2) | A4 | Lv.1/10   |
 |                           |                                       |    |           |
 
-| 미보유                     |                                 |    |           |
-|---------------------------|---------------------------------|----|-----------|
-| 🤖🚧세이프티 Safety        |                 (벨로보그 진영 2) | S  |           |
-| 🤖🧹버틀러 Butler          |        (빅토리아 하우스키핑 진영 2) | S  |           |
-| 🤖✨공명부 Resonaboo       | ✨니콜            (에테르 속성 2) | S  |           |
-| 🤖🚔최 순찰대원 Officer Cui | ⚡청의         (형사특수팀 진영 2) | S  |           |
-| 🤖特걸리버 요원 Agent Gulliver | ⚡야나기 ❄️소우카쿠 (6과 2)     | S  |           |
-|                              |                                |    |           |
+| 미보유                        |                                 |    |           |
+|------------------------------|---------------------------------|----|-----------|
+| 🤖🚧세이프티 Safety          |                 (벨로보그 진영 2) | S  |           |
+| 🤖🧹버틀러 Butler            |        (빅토리아 하우스키핑 진영 2) | S  |           |
+| 🤖✨공명부 Resonaboo         | ✨니콜            (에테르 속성 2) | S  |           |
+| 🤖🚔최 순찰대원 Officer Cui   | ⚡청의         (형사특수팀 진영 2) | S  |           |
+| 🤖特걸리버 요원 Agent Gulliver | ⚡야나기 ❄️소우카쿠       (6과 2) | S  |           |
+|                              |                                 |    |           |
 
 
 ** 진영  Faction
