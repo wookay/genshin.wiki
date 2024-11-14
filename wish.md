@@ -46,6 +46,7 @@
 * 계1
   - 🔆금희 Jinhsi 今汐  June 28, 2024
 * 계2
+  - 🔆파수인 The Shorekeeper 守岸人
   - 🔥장리 Changli 長離  July 18, 2024
 
 ### ELDEN RING
