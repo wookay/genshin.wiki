@@ -6,7 +6,7 @@ ww 캐릭 육성  [[ww 역경의 탑]]
 | 연각 레벨 Union Level   |   Lv 67      |     Lv 51      |               |
 | 데이터 스테이션 Data Bank |     21      |        21      |               |
 |                        |             |                 |               |
-| 🔆금희 Jinhsi 今汐      |     88      |        -        |                |
+| 🔆금희 Jinhsi 今汐      |  ✅ 88      |        -        |                |
 | 🔆파수인 The Shorekeeper 守岸人 |  -  |        20        |                |
 | 🔆방랑자 Rover Spectro  |   c5 71     |                 |               |
 | 🔆벨리나 Verina         |       -     | ✅    81        |               |
