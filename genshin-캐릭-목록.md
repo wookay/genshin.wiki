@@ -94,7 +94,7 @@ https://genshin-impact.fandom.com/wiki/Character/List
 |🍞| 카치나       | Kachina    | August 28, 2024     |  5.0 전반 |
 |💦| 말라니       | Mualani    | "                   |          |
 |🌱| 키니치       | Kinich     |                     |  5.1 후반 |
-|  |             |            |                     |          |
+|🌪️| 차스카       | Chasca     | November 20, 2024   |  5.2 전반 |
 |  |             |            |                     |          |
 |  |             |            |                     |          |
 |  |             |            |                     |          |
