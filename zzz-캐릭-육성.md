@@ -14,19 +14,19 @@ zzz 캐릭 육성  [[zzz HDD]]
 
 | 🗡🔥❄️⚡✨                | Rank | Faction                     | Lv.       | ⚙️ W-Engines                |                        | 신뢰  |
 |-----------------------------|------|-----------------------------|-----------|-----------------------------|------------------------|------|
-| 🗡파이퍼 휠  Piper Wheel     | A    | 🏍️Sons of Calydon           | M4 60/60 | A2 뛰뛰빵빵         Lv.60/60  | Roaring Ride           | -_- |
+| 🗡파이퍼 휠  Piper Wheel     | A    | 🏍️Sons of Calydon           | M6 60/60 | A5 뛰뛰빵빵           Lv.60/60 | Roaring Ride           | -_- |
 | 🗡카이사르  Caesar King      | S    | 🏍️Sons of Calydon           |    60/60 | A1 오리지널 변신 아이템 Lv.60/60 | Original Transmorpher | -_- |
-| 🗡네코미야  Nekomiya Mana    | S    | 🐇Cunning Hares              | M1 1/10  |                              |                        | -_- |
-| 🔥루시  Lucy                 | A    | 🏍️Sons of Calydon          | M5 60/60 | A5 시간의 파편        Lv.60/60  | Slice of Time         | 우호 |
+| 🗡네코미야  Nekomiya Mana    | S    | 🐇Cunning Hares             | M1 20/20 |                              |                        | -_- |
+| 🔥루시  Lucy                 | A    | 🏍️Sons of Calydon          | M6 60/60 | A5 시간의 파편        Lv.60/60  | Slice of Time          | 우호 |
 | 🔥11호  Soldier 11          | S    | 🥈Obol Squad                |    60/60 | A5 별빛 엔진         Lv.60/60   | Starlight Engine      | 친밀 |
-| ❄️미야비  Hoshimi Miyabi     | S    | 特 Section 6                |          | 명전                          |                          |      |
+| ❄️미야비  Hoshimi Miyabi     | S    | 特 Section 6                |    55/60 | S1 싸락눈 내린 별각   Lv.60/60   | Hailstorm Shrine      |      |
 | ❄️소우카쿠  Soukaku          | A    | 特 Section 6                | M5 10/20 | B5 잔향 III형        Lv.0/10    | Reverb – Mark III      |      |
-| ⚡엔비  Anby                | A    | 🐇Cunning Hares             | M3 60/60 | A5 데마라 배터리 II형 Lv.60/60  | Demara Battery Mark II | 신뢰 |
-| ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  |    60/60 | A3 리볼버 로터       Lv.60/60   | Six Shooter           | 우호 |
-| ⚡야나기  Yanagi            | S    | 特 Section 6                 |    55/60 | S1 시류의 현자       Lv.50/50   | Timeweaver            |      |
-| ⚡하루마사   Harumasa        | S    | 特 Section 6                 |          | 명함                          |                        |      |
-| ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             | M2 60/60 | S1 흐느끼는 요람     Lv.60/60  | Weeping Cradl          |  신뢰 |
-| 🗡코린  Corin Wickes        | A    | 🧹Victoria Housekeeping Co  | M6 35/40 | A1 하우스키퍼        Lv.40/40   | Housekeeper            | 신뢰 |
+| ⚡엔비  Anby                | A    | 🐇Cunning Hares             | M3 60/60 | A5 데마라 배터리 II형 Lv.60/60  | Demara Battery Mark II  | 신뢰 |
+| ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  |    60/60 | A3 리볼버 로터       Lv.60/60   | Six Shooter            | 우호 |
+| ⚡야나기  Yanagi            | S    | 特 Section 6                 |    55/60 | S1 시류의 현자       Lv.50/50   | Timeweaver             |      |
+| ⚡하루마사   Harumasa        | S    | 特 Section 6                 |    11/20 | A2 하우스키퍼      Lv.40/40   | Housekeeper              |      |
+| ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             | M2 60/60 | S1 흐느끼는 요람     Lv.60/60  | Weeping Cradl            |  신뢰 |
+| 🗡코린  Corin Wickes        | A    | 🧹Victoria Housekeeping Co  | M6 35/40 |                              |                          | 신뢰 |
 |                             |      |                             |          |                              |                          |      |
 | 🗡제인 도  Jane Doe         | S     | 🚔N.E.P.S.                  |          | 안뽑음                        |                         |      |
 | 🔥버니스  Burnice White      | S    | 🏍️Sons of Calydon           |          | 안뽑음                        | 10.16 버니스 루시 니콜     |      |
@@ -57,6 +57,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🤖🐇에밀리온 Amillion      | ✨니콜 ⚡엔비               (토끼굴 2) | S1 | Lv.60/60 |  
 | 🤖⚡플러그부 Plugboo       | ⚡야나기 ⚡청의 ⚡엔비    (전기 속성 2) | S1 | Lv.60/60  |
 | 🤖🏍️레드모쿠스 Red Moccus  | 🗡카이사르 🗡파이퍼 🔥루시    (칼리돈 2) | S2 | Lv.60/60  |
+| 🤖特걸리버 요원 Agent Gulliver | ❄️미야비 ⚡야나기 ❄️소우카쿠 (6과 2) | S1 | Lv.60/60  |
 | 🤖아보카부 Avocaboo (힐)    |                              (지원 1) | A5 | Lv.60/60  | 
 | 🤖🗡리볼버부 Bangvolver    | 🗡카이사르 🗡파이퍼 🗡코린 (물리 속성 2) | S1 | Lv.50/50  |
 | 🤖탐험부 Exploreboo        |                              (지원 1) | A4 | Lv.20/20  |
@@ -72,6 +73,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🤖⚡찌릿부 Electroboo     |                           (전기 속성 2) | A4 | Lv.1/10  |
 | 🤖자석부 Magnetiboo       |                       (이상 Anomaly 1) | A2 | Lv.1/10   |
 | 🤖압력부 Booressure       |                               (지원 1) | A5 | Lv.1/10   |
+| 🤖기사부                  |                               (지원 1) | A4 | Lv.1/10   |
 | 🤖✨데빌부 Devilboo       |                         (에테르 속성 2) | A4 | Lv.1/10   |
 |                           |                                       |    |           |
 
@@ -81,7 +83,6 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🤖🧹버틀러 Butler            |        (빅토리아 하우스키핑 진영 2) | S  |           |
 | 🤖✨공명부 Resonaboo         | ✨니콜            (에테르 속성 2) | S  |           |
 | 🤖🚔최 순찰대원 Officer Cui   | ⚡청의         (형사특수팀 진영 2) | S  |           |
-| 🤖特걸리버 요원 Agent Gulliver | ⚡야나기 ❄️소우카쿠       (6과 2) | S  |           |
 |                              |                                 |    |           |
 
 
