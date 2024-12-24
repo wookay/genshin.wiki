@@ -4,13 +4,13 @@ zzz 캐릭 육성  [[zzz HDD]]
 [[zzz 빌드]]
 [[zzz 미야비]]
 
-| Zenless Zone Zero              |       |  미야비 준비 |
-|--------------------------------|-------|------------|
-| 로프넷 레벨  Inter-Knot Level    | Lv 56 |            |
-| A 에테르 배터리 (배터리 60pt 회복) |    81 |  100 존버   |
-| S 조율 튜너 (디스크 메인 속성 지정) |    10 |    5 존버   |
-| S 햄스터 우리 접근기              |     4 |            |
-|                                |       |            |
+| Zenless Zone Zero              |       |
+|--------------------------------|-------|
+| 로프넷 레벨  Inter-Knot Level    | Lv 56 |
+| A 에테르 배터리 (배터리 60pt 회복) |    82 |
+| S 조율 튜너 (디스크 메인 속성 지정) |    7  |
+| S 햄스터 우리 접근기              |     1 |
+|                                |       |
 
 | 🗡🔥❄️⚡✨                | Rank | Faction                     | Lv.       | ⚙️ W-Engines                |                        | 신뢰  |
 |-----------------------------|------|-----------------------------|-----------|-----------------------------|------------------------|------|
@@ -19,17 +19,17 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🗡네코미야  Nekomiya Mana    | S    | 🐇Cunning Hares             | M1 20/20 |                              |                        | -_- |
 | 🔥루시  Lucy                 | A    | 🏍️Sons of Calydon          | M6 60/60 | A5 시간의 파편        Lv.60/60  | Slice of Time          | 우호 |
 | 🔥11호  Soldier 11          | S    | 🥈Obol Squad                |    60/60 | A5 별빛 엔진         Lv.60/60   | Starlight Engine      | 친밀 |
-| ❄️미야비  Hoshimi Miyabi     | S    | 特 Section 6                |    55/60 | S1 싸락눈 내린 별각   Lv.60/60   | Hailstorm Shrine      |      |
-| ❄️소우카쿠  Soukaku          | A    | 特 Section 6                | M5 10/20 | B5 잔향 III형        Lv.0/10    | Reverb – Mark III      |      |
+| ❄️미야비  Hoshimi Miyabi     | S    | 特 Section 6                |    60/60 | S1 싸락눈 내린 별각   Lv.60/60   | Hailstorm Shrine      |      |
+| ❄️소우카쿠  Soukaku          | A    | 特 Section 6                | M6 10/20 |                               |                         |      |
 | ⚡엔비  Anby                | A    | 🐇Cunning Hares             | M3 60/60 | A5 데마라 배터리 II형 Lv.60/60  | Demara Battery Mark II  | 신뢰 |
 | ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  |    60/60 | A3 리볼버 로터       Lv.60/60   | Six Shooter            | 우호 |
-| ⚡야나기  Yanagi            | S    | 特 Section 6                 |    55/60 | S1 시류의 현자       Lv.50/50   | Timeweaver             |      |
-| ⚡하루마사   Harumasa        | S    | 特 Section 6                 |    11/20 | A2 하우스키퍼      Lv.40/40   | Housekeeper              |      |
+| ⚡야나기  Yanagi            | S    | 特 Section 6                 |    60/60 | S1 시류의 현자       Lv.60/60   | Timeweaver             |      |
+| ⚡하루마사   Harumasa        | S    | 特 Section 6                 |    20/30 | A2 하우스키퍼      Lv.40/40   | Housekeeper              |      |
 | ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             | M2 60/60 | S1 흐느끼는 요람     Lv.60/60  | Weeping Cradl            |  신뢰 |
 | 🗡코린  Corin Wickes        | A    | 🧹Victoria Housekeeping Co  | M6 35/40 |                              |                          | 신뢰 |
 |                             |      |                             |          |                              |                          |      |
 | 🗡제인 도  Jane Doe         | S     | 🚔N.E.P.S.                  |          | 안뽑음                        |                         |      |
-| 🔥버니스  Burnice White      | S    | 🏍️Sons of Calydon           |          | 안뽑음                        | 10.16 버니스 루시 니콜     |      |
+| 🔥버니스  Burnice White      | S    | 🏍️Sons of Calydon           |          | 안뽑음                        |                         |      |
 | ❄️엘렌  Ellen               | S    | 🧹Victoria Housekeeping Co  |           | 안뽑음                        |                         |      |
 | ✨주연  Zhu Yuan            | S    | 🚔N.E.P.S.                  |           | 안뽑음                        | 꿰뚫기 Pierce-type       |      |
 |                             |      |                             |           |                              |                         |      |
