@@ -1,5 +1,6 @@
 [[캐릭 육성]]  [[Imaginarium Theater]]  [[Spiral Abyss]]
   - Imaginarium Theater party
+  - https://homdgcat.wiki/gi/maze?lang=KR
   - [[공연 비결]]
 
 
