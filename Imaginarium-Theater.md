@@ -5,7 +5,7 @@
   - [[공연 비결]]
 
 현실 속 환상극
-* https://homdgcat.wiki/gi/maze
+* https://homdgcat.wiki/gi/maze?lang=KR
 
 * v5.3[2] 2025 2월 🔥💦🌪️  2025/02/01 - 2024/02/
   - 개막 🔥호두 🔥가명 💦모나 💦행추 🌪️벤티 🌪️헤이조
