@@ -97,7 +97,7 @@ https://genshin-impact.fandom.com/wiki/Character/List
 |🍞| 실로닌       | Xilonen    | October 9, 2024     |  5.1 전반 |
 |🌪️| 차스카       | Chasca     | November 20, 2024   |  5.2 전반 |
 |⚡| 올로룬       | Ororon     | "                   |          |
-|🔥| 마비카       | Mavuika    | January, 2025       | 5.3 전반  |
-|❄️| 시틀라리     | Citlali    | "                   |          |
+|🔥| 마비카       | Mavuika    | January 1, 2025     | 5.3 전반  |
+|❄️| 시틀라리     | Citlali    | "                   |           |
 |🌪️| 남연        | Lan Yan 蓝砚 |                    | 5.3 후반  |
 |  |             |            |                     |          |
