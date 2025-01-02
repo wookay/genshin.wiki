@@ -6,3 +6,12 @@ https://honkai-star-rail.fandom.com/wiki/Character/List
 |--|----------|-------------------|---------|-----------|---------------|
 |  |          |                   |         |            |              |
 |  |          |                   |         |            |              |
+
+** upcomimg
+Character | Rarity | Path | Combat Type
+-- | -- | -- | --
+Aglaea |   | Remembrance | Lightning
+Mydei |   | Destruction | Imaginary
+The Herta |   | Erudition | Ice
+Trailblazer |   | Remembrance | Ice
+Tribbie |   | Harmony | Quantum
