@@ -99,5 +99,5 @@ https://genshin-impact.fandom.com/wiki/Character/List
 |⚡| 올로룬       | Ororon     | "                   |          |
 |🔥| 마비카       | Mavuika    | January 1, 2025     | 5.3 전반  |
 |❄️| 시틀라리     | Citlali    | "                   |           |
-|🌪️| 남연        | Lan Yan 蓝砚 |                    | 5.3 후반  |
-|  |             |            |                     |          |
+|🌪️| 남연        | Lan Yan 蓝砚 | January 21, 2025   | 5.3 후반  |
+|  |             |             |                    |          |
