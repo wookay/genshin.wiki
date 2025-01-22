@@ -24,7 +24,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🔥11호  Soldier 11          | S    | 🥈Obol Squad                |    60/60 | A5 별빛 엔진         Lv.60/60   | Starlight Engine      | 친밀 |
 | 🧊미야비  Hoshimi Miyabi     | S    | 特 Section 6                |    60/60 | S1 싸락눈 내린 별각   Lv.60/60   | Hailstorm Shrine      |      |
 | ❄️소우카쿠  Soukaku          | A    | 特 Section 6                | M6 10/20 |                               |                         |      |
-| ⚡엔비  Anby                | A    | 🐇Cunning Hares             | M4 60/60 | A5 데마라 배터리 II형 Lv.60/60  | Demara Battery Mark II  | 신뢰 |
+| ⚡엔비  Anby                | A    | 🐇Cunning Hares             | M6 60/60 | A5 데마라 배터리 II형 Lv.60/60  | Demara Battery Mark II  | 신뢰 |
 | ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  |    60/60 | A3 리볼버 로터       Lv.60/60   | Six Shooter            | 우호 |
 | ⚡야나기  Yanagi            | S    | 特 Section 6                 |    60/60 | S1 시류의 현자       Lv.60/60   | Timeweaver             |      |
 | ⚡하루마사   Harumasa        | S    | 特 Section 6                 |    20/30 | A2 하우스키퍼      Lv.40/40   | Housekeeper              |      |
