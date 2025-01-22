@@ -32,7 +32,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             | M2 60/60 | S1 흐느끼는 요람     Lv.60/60  | Weeping Cradl            |  신뢰 |
 | 🗡코린  Corin Wickes        | A    | 🧹Victoria Housekeeping Co  | M6 35/40 |                              |                          | 신뢰 |
 |                             |      |                             |          |                              |                          |      ||
-| 🗡이블린  Evelyn            | S     | ⚜스타즈 오브 리라            |           |                              |                         |      |
+| 🔥이블린  Evelyn             | S     | ⚜스타즈 오브 리라            |           |                              |                         |      |
 | 🗡제인 도  Jane Doe         | S     | 🚔N.E.P.S.                  |          | 안뽑음                        |                         |      |
 | 🔥버니스  Burnice White      | S    | 🏍️Sons of Calydon           |          | 안뽑음                        |                         |      |
 | ❄️엘렌  Ellen               | S    | 🧹Victoria Housekeeping Co  |           | 안뽑음                        |                         |      |
