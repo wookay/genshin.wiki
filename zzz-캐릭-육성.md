@@ -12,9 +12,6 @@ zzz 캐릭 육성  [[zzz HDD]]
 | S 햄스터 우리 접근기              |    4  |
 |                                |       |
 
-- ✨아스트라 Astra 지원
-- 🔥이블린 Evelyn 강공
-
 | 🗡🔥❄️⚡✨                | Rank | Faction                     | Lv.       | ⚙️ W-Engines                |                        | 신뢰  |
 |-----------------------------|------|-----------------------------|-----------|-----------------------------|------------------------|------|
 | 🗡파이퍼 휠  Piper Wheel     | A    | 🏍️Sons of Calydon           | M6 60/60 | A5 뛰뛰빵빵           Lv.60/60 | Roaring Ride           | -_- |
@@ -33,7 +30,8 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🗡코린  Corin Wickes        | A    | 🧹Victoria Housekeeping Co  | M6 35/40 |                              |                          | 신뢰 |
 |                             |      |                             |          |                              |                          |      |
 | 🔥이블린  Evelyn             | S     | ⚜스타즈 오브 리라            |          |                              |                         |      |
-|   실버 솔져 엔비  Silver Soldier - Anby |   |                       |          |                              |                         |      |
+| ⚡실버 솔져 엔비  Silver Soldier - Anby |   |                       |          |                              |                         |      |
+|   펄크라 페리니  Pulchra Fellini        |   | 🏍️Sons of Calydon     |          | 계2 뽑음                      |                         |      |
 | 🗡제인 도  Jane Doe         | S     | 🚔N.E.P.S.                  |          | 안뽑음                        |                         |      |
 | 🔥버니스  Burnice White      | S    | 🏍️Sons of Calydon           |          | 안뽑음                        |                         |      |
 | ❄️엘렌  Ellen               | S    | 🧹Victoria Housekeeping Co  |           | 안뽑음                        |                         |      |
