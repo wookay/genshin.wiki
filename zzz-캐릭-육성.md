@@ -26,7 +26,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ⚡야나기  Yanagi            | S    | 特 Section 6                 |    60/60 | S1 시류의 현자       Lv.60/60   | Timeweaver             |      |
 | ⚡하루마사   Harumasa        | S    | 特 Section 6                 |    20/30 | A2 하우스키퍼      Lv.40/40   | Housekeeper              |      |
 | ✨아스트라 야오  Astra Yao    | S    | ⚜스타즈 오브 리라            |     1/10 | A1 호전적인 꽝꽝이  Lv.60/60    |                         |      |
-| ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             | M2 60/60 | S1 흐느끼는 요람     Lv.60/60  | Weeping Cradl            |  신뢰 |
+| ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             | M3 60/60 | S1 흐느끼는 요람     Lv.60/60  | Weeping Cradl            |  신뢰 |
 | 🗡코린  Corin Wickes        | A    | 🧹Victoria Housekeeping Co  | M6 35/40 |                              |                          | 신뢰 |
 |                             |      |                             |          |                              |                          |      |
 | 🔥이블린  Evelyn             | S     | ⚜스타즈 오브 리라            |          | v1.5 후반 - 계1 뽑음          |                         |      |
