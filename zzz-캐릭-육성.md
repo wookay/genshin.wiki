@@ -13,7 +13,6 @@ zzz 캐릭 육성  [[zzz HDD]]
 |                                |       |
 
 
-- 비비안 Vivian
 | 🗡🔥❄️⚡✨                | Rank | Faction                     | Lv.       | ⚙️ W-Engines                |                        | 신뢰  |
 |-----------------------------|------|-----------------------------|-----------|-----------------------------|------------------------|------|
 | 🗡파이퍼 휠  Piper Wheel     | A    | 🏍️Sons of Calydon           | M6 60/60 | A5 뛰뛰빵빵           Lv.60/60 | Roaring Ride           | -_- |
@@ -33,8 +32,9 @@ zzz 캐릭 육성  [[zzz HDD]]
 |                             |      |                             |          |                              |                          |      |
 | 🔥이블린  Evelyn             | S     | ⚜스타즈 오브 리라            |          | v1.5 후반 - 계1 뽑음          |                         |      |
 | ⚡실버 솔져 엔비  Silver Soldier - Anby |   | ?                     |          | v1.6 계2 뽑음                |                         |      |
-| ⚡트리거  Trigger                     |    | 🥈Obol Squad          |          | v1.6 계2 뽑음                |                         |      |
+| ⚡트리거  Trigger                      |   | 🥈Obol Squad          |          | v1.6 계2 뽑음                |                         |      |
 | 🗡펄크라 페리니  Pulchra Fellini        |   | 🏍️Sons of Calydon     |          | v1.6 계2 뽑음                |                         |      |
+|   비비안 Vivian              |      |                             |           | 뽑음                          |                         |      |
 | 🗡제인 도  Jane Doe         | S     | 🚔N.E.P.S.                  |          | 안뽑음                        |                         |      |
 | 🔥버니스  Burnice White      | S    | 🏍️Sons of Calydon           |          | 안뽑음                        |                         |      |
 | ❄️엘렌  Ellen               | S    | 🧹Victoria Housekeeping Co  |           | 안뽑음                        |                         |      |
