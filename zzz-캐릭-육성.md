@@ -6,7 +6,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 
 | Zenless Zone Zero              |       |
 |--------------------------------|-------|
-| 로프넷 레벨  Inter-Knot Level    | Lv 57 |
+| 로프넷 레벨  Inter-Knot Level    | Lv 58 |
 | A 에테르 배터리 (배터리 60pt 회복) |    86 |
 | S 조율 튜너 (디스크 메인 속성 지정) |    8  |
 | S 햄스터 우리 접근기              |    4  |
@@ -18,6 +18,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🗡파이퍼 휠  Piper Wheel     | A    | 🏍️Sons of Calydon           | M6 60/60 | A5 뛰뛰빵빵           Lv.60/60 | Roaring Ride           | -_- |
 | 🗡카이사르  Caesar King      | S    | 🏍️Sons of Calydon           |    60/60 | A1 오리지널 변신 아이템 Lv.60/60 | Original Transmorpher | -_- |
 | 🗡네코미야  Nekomiya Mana    | S    | 🐇Cunning Hares             | M1 20/20 |                              |                        | -_- |
+| 🔥이블린  Evelyn             | S     | ⚜스타즈 오브 리라            | M1  1/10 | S1 심금을 울리는 야상곡 Lv.0/10 |                        |      |
 | 🔥루시  Lucy                 | A    | 🏍️Sons of Calydon          | M6 60/60 | A5 시간의 파편        Lv.60/60  | Slice of Time          | 우호 |
 | 🔥11호  Soldier 11          | S    | 🥈Obol Squad                |    60/60 | A5 별빛 엔진         Lv.60/60   | Starlight Engine      | 친밀 |
 | 🧊미야비  Hoshimi Miyabi     | S    | 特 Section 6                |    60/60 | S1 싸락눈 내린 별각   Lv.60/60   | Hailstorm Shrine      |      |
@@ -27,10 +28,9 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ⚡야나기  Yanagi            | S    | 特 Section 6                 |    60/60 | S1 시류의 현자       Lv.60/60   | Timeweaver             |      |
 | ⚡하루마사   Harumasa        | S    | 特 Section 6                 |    20/30 | A2 하우스키퍼      Lv.40/40   | Housekeeper              |      |
 | ✨아스트라 야오  Astra Yao    | S    | ⚜스타즈 오브 리라            |     1/10 | A1 호전적인 꽝꽝이  Lv.60/60    |                         |      |
-| ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             | M3 60/60 | S1 흐느끼는 요람     Lv.60/60  | Weeping Cradl            |  신뢰 |
+| ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             | M6 60/60 | S1 흐느끼는 요람     Lv.60/60  | Weeping Cradl            |  신뢰 |
 | 🗡코린  Corin Wickes        | A    | 🧹Victoria Housekeeping Co  | M6 35/40 |                              |                          | 신뢰 |
 |                             |      |                             |          |                              |                          |      |
-| 🔥이블린  Evelyn             | S     | ⚜스타즈 오브 리라            |          | v1.5 후반 - 계1 뽑음          |                         |      |
 | ⚡실버 솔져 엔비  Silver Soldier - Anby |   | ?                     |          | v1.6 계2 뽑음                |                         |      |
 | ⚡트리거  Trigger                      |   | 🥈Obol Squad          |          | v1.6 계2 뽑음                |                         |      |
 | 🗡펄크라 페리니  Pulchra Fellini        |   | 🏍️Sons of Calydon     |          | v1.6 계2 뽑음                |                         |      |
