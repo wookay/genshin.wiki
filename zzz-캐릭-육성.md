@@ -46,19 +46,19 @@ zzz 캐릭 육성  [[zzz HDD]]
 |            | Role                   |                                      |
 |------------|------------------------|--------------------------------------|
 | 🔥이블린     |                        |                                     |
-| 🔥11호      | 퓨어 딜러 Pure DPS      |                                      |
+| 🔥11호      | 퓨어 딜러 Pure DPS      | Slash                                |
 | 🗡코린      | 퓨어 딜러 Pure DPS      | Charge                               |
 | 🗡파이퍼 휠  | 이상 딜러 Anomaly DPS   | Assault, Charge                      |
-| ⚡야나기      | 이상 딜러 Anomaly DPS   |                                      |
-| ⚡앤톤      |          Attack         |                                     |
+| ⚡야나기     | 이상 딜러 Anomaly DPS   |                                     |
+| ⚡앤톤      |          Attack         | Pierce                              |
 | ✨니콜      | 지원      Support       | Debuff                              |
 | 🔥루시       | 지원     Support       | Buff, Charge, Minion                 |
 | ❄️소우카쿠   | 지원     Support        | Buff                                |
 | 🗡카이사르   | 방어     Defence        | Buff, Debuff, Hybrid (Stun), Shield |
 | ⚡청의      | 격파     Stun           | Charge, Debuff                      |
 | ⚡엔비      | 격파     Stun           | Combo                               | 
-| ⚡0호엔비    |         Attack         |                                     | 
-| ⚡트리거     | 격파    Stun           |                                     | 
+| ⚡0호엔비    |         Attack         | Slash                               | 
+| ⚡트리거     | 격파    Stun           | Pierce                              | 
 |             |                        |                                     |
 
 ** 🤖방부  Bangboo
@@ -107,9 +107,9 @@ zzz 캐릭 육성  [[zzz HDD]]
 - 🚔뉴에리두 치안국  Criminal Investigation Special Response Team - 형사특수팀 🚔N.E.P.S.
 - 特 대공동 특별행동부 제6과  Section 6
 - 🏍️칼리돈의 자손  Sons of Calydon
-- 🥈오볼로스 소대  Obol Squad
+- 👊오볼로스 소대  Obol Squad
+- 🥈  Defense Force - Silver Squad
 
 ** 에이전트  Agents
-- 🔥루시 Luciana Auxesis Theodoro de Montefio
-- ⚡리나 Alexandrina Sebastiane
-- ⚡야나기 - 지배자 휘장, 특화 전기충격 칩, 활력 구동, 고차원 데이터: 파멸의 돌진 
+- 🔥루시  Luciana Auxesis Theodoro de Montefio
+- ⚡리나  Alexandrina Sebastiane
