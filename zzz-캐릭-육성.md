@@ -57,7 +57,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🗡카이사르   | 방어     Defence        | Buff, Debuff, Hybrid (Stun), Shield |
 | ⚡청의      | 격파     Stun           | Charge, Debuff                      |
 | ⚡엔비      | 격파     Stun           | Combo                               | 
-| ⚡0엔비     |         Attack         |                                     | 
+| ⚡0호엔비    |         Attack         |                                     | 
 | ⚡트리거     | 격파    Stun           |                                     | 
 |             |                        |                                     |
 
