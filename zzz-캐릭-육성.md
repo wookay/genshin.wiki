@@ -28,14 +28,14 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ⚡하루마사   Harumasa        | S    | 特 Section 6                 |    20/30 | A5 도금된 화신풍     Lv.60/60  | Gilded Blossom          |      |
 | ⚡앤톤  Anton Ivanov        | A    | 🚧Belobog                   | M6 55/60 | A5 별빛 엔진         Lv.60/60  | Starlight Engine        |      |
 | ✨아스트라 야오  Astra Yao    | S    | ⚜스타즈 오브 리라            |     1/10 | A2 호전적인 꽝꽝이    Lv.60/60  | Kaboom the Cannon       |      |
-| ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             | M6 60/60 | S2 흐느끼는 요람     Lv.60/60  | Weeping Cradl            |  신뢰 |
-| 🔥11호  Soldier 11          | S    | 🥈Obol Squad                |    60/60 |                               |                         | 친밀 |
-| 🗡코린  Corin Wickes        | A    | 🧹Victoria Housekeeping Co  | M6 35/40 |                              |                          | 신뢰 |
-|                             |      |                             |          |                              |                          |      |
-| ⚡실버 솔져 엔비  Silver Soldier - Anby |   | ?                     |          | v1.6 계2 뽑음                |                         |      |
-| ⚡트리거  Trigger                      |   | 🥈Obol Squad          |          | v1.6 계2 뽑음                |                         |      |
-| 🗡펄크라 페리니  Pulchra Fellini        |   | 🏍️Sons of Calydon     |          | v1.6 계2 뽑음                |                         |      |
-|   비비안 Vivian              |      |                             |           | 뽑음                          |                         |      |
+| ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             | M6 60/60 | S2 흐느끼는 요람     Lv.60/60  | Weeping Cradl            | 신뢰 |
+| 🔥11호  Soldier 11          | S    | 👊Obol Squad                |    60/60 |                               |                         | 친밀 |
+| 🗡코린  Corin Wickes        | A    | 🧹Victoria Housekeeping Co  | M6 35/40 |                               |                         | 신뢰 |
+|                             |      |                             |          |                               |                         |      |
+| ⚡0호 엔비  Soldier 0 - Anby | S    | 🥈Defense Force - Silver Squad |       | v1.6 계2 뽑음                 |                         |      |
+| ⚡트리거  Trigger            |      | 👊Obol Squad                |          | v1.6 계2 뽑음                 |                         |      |
+| 🗡펄크라 페리니  Pulchra Fellini |   | 🏍️Sons of Calydon           |          | v1.6 계2 뽑음                 |                         |      |
+| ✨비비안  Vivian             |      |                             |           | 뽑음                         |                         |      |
 | 🗡제인 도  Jane Doe         | S     | 🚔N.E.P.S.                  |          | 안뽑음                        |                         |      |
 | 🔥버니스  Burnice White      | S    | 🏍️Sons of Calydon           |          | 안뽑음                        |                         |      |
 | ❄️엘렌  Ellen               | S    | 🧹Victoria Housekeeping Co  |           | 안뽑음                        |                         |      |
@@ -57,6 +57,8 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🗡카이사르   | 방어     Defence        | Buff, Debuff, Hybrid (Stun), Shield |
 | ⚡청의      | 격파     Stun           | Charge, Debuff                      |
 | ⚡엔비      | 격파     Stun           | Combo                               | 
+| ⚡0엔비     |         Attack         |                                     | 
+| ⚡트리거     | 격파    Stun           |                                     | 
 |             |                        |                                     |
 
 ** 🤖방부  Bangboo
@@ -66,6 +68,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 |---------------------------|--------------------------------------|----|-----------|
 | 🤖🐇에밀리온 Amillion      | ✨니콜 ⚡엔비               (토끼굴 2) | S1 | Lv.60/60 |  
 | 🤖⚡플러그부 Plugboo       | ⚡야나기 ⚡청의 ⚡엔비    (전기 속성 2) | S1 | Lv.60/60  |
+| 🤖✨공명부 Resonaboo       | ✨니콜 ✨아스트라       (에테르 속성 2) | S  |           |
 | 🤖🏍️레드모쿠스 Red Moccus  | 🗡카이사르 🗡파이퍼 🔥루시    (칼리돈 2) | S2 | Lv.60/60  |
 | 🤖特걸리버 요원 Agent Gulliver | 🧊미야비 ⚡야나기 ❄️소우카쿠 (6과 2) | S4 | Lv.60/60  |
 | 🤖아보카부 Avocaboo (힐)    |                              (지원 1) | A5 | Lv.60/60  | 
@@ -92,7 +95,6 @@ zzz 캐릭 육성  [[zzz HDD]]
 |------------------------------|---------------------------------|----|-----------|
 | 🤖🚧세이프티 Safety          |                 (벨로보그 진영 2) | S  |           |
 | 🤖🧹버틀러 Butler            |        (빅토리아 하우스키핑 진영 2) | S  |           |
-| 🤖✨공명부 Resonaboo         | ✨니콜            (에테르 속성 2) | S  |           |
 | 🤖🚔최 순찰대원 Officer Cui   | ⚡청의         (형사특수팀 진영 2) | S  |           |
 | 🤖불량부                      |                        (이상 1) |  A  |           |
 |                              |                                 |    |           |
