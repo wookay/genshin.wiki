@@ -1,3 +1,5 @@
+[[starrail 캐릭 육성]]  starrail 유물 평가  [[starrail builds]]
+
 ### A1
 
 ```
