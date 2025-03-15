@@ -30,15 +30,15 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  |    60/60 | A3 리볼버 로터       Lv.60/60   | Six Shooter            | 우호 |
 | ⚡야나기  Yanagi            | S    | 特 Section 6                 |    60/60 | S1 시류의 현자       Lv.60/60   | Timeweaver             |      |
 | ⚡하루마사   Harumasa        | S    | 特 Section 6                 |    20/30 | A5 도금된 화신풍     Lv.60/60  | Gilded Blossom          |      |
+| ⚡0호 엔비  Soldier 0 - Anby | S    | 🥈Defense Force - Silver Squad |       | v1.6 계2 뽑음                 | 무기 - 강공               |      |
 | ⚡앤톤  Anton Ivanov        | A    | 🚧Belobog                   | M6 55/60 | A5 별빛 엔진         Lv.60/60  | Starlight Engine        |      |
 | ✨아스트라 야오  Astra Yao    | S    | ⚜Stars of Lyra            |     1/10 | A2 호전적인 꽝꽝이    Lv.60/60  | Kaboom the Cannon       |      |
 | ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             | M6 60/60 | S2 흐느끼는 요람     Lv.60/60  | Weeping Cradl            | 신뢰 |
 | 🔥11호  Soldier 11          | S    | 👊Obol Squad                |    60/60 |                               |                         | 친밀 |
 | 🗡코린  Corin Wickes        | A    | 🧹Victoria Housekeeping Co  | M6 35/40 |                               |                         | 신뢰 |
-|                             |      |                             |          |                               |                         |      |
-| ⚡0호 엔비  Soldier 0 - Anby | S    | 🥈Defense Force - Silver Squad |       | v1.6 계2 뽑음                 | 무기 - 강공               |      |
-| ⚡트리거  Trigger            |      | 👊Obol Squad                |          | v1.6 계2 뽑음                 | 무기 - 격파               |      |
 | 🗡펄크라 페리니  Pulchra Fellini |   | 🏍️Sons of Calydon           |          | v1.6 계2 뽑음                 | 무기 - 격파               |      |
+|                             |      |                             |          |                               |                         |      |
+| ⚡트리거  Trigger            |      | 👊Obol Squad                |          | v1.6 계2 뽑음                 | 무기 - 격파               |      |
 | ✨비비안  Vivian             | S    | 🕊️Mockingbird               |          | 뽑음                         | 무기 - 이상               |      |
 |   귤복복  Ju Fufu             |      |   운규산                     |          |                              |                         |      |
 | 🗡제인 도  Jane Doe          | S    | 🚔N.E.P.S.                  |          | 안뽑음                        |                         |      |
