@@ -36,12 +36,13 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🔥11호  Soldier 11          | S    | 👊Obol Squad                |    60/60 |                               |                         | 친밀 |
 | 🗡코린  Corin Wickes        | A    | 🧹Victoria Housekeeping Co  | M6 35/40 |                               |                         | 신뢰 |
 |                             |      |                             |          |                               |                         |      |
-| ⚡0호 엔비  Soldier 0 - Anby | S    | 🥈Defense Force - Silver Squad |       | v1.6 계2 뽑음                 |                         |      |
-| ⚡트리거  Trigger            |      | 👊Obol Squad                |          | v1.6 계2 뽑음                 |                         |      |
-| 🗡펄크라 페리니  Pulchra Fellini |   | 🏍️Sons of Calydon           |          | v1.6 계2 뽑음                 |                         |      |
-| ✨비비안  Vivian             |      |                             |           | 뽑음                         |                         |      |
-| 🗡제인 도  Jane Doe         | S     | 🚔N.E.P.S.                  |          | 안뽑음                        |                         |      |
-| 🔥버니스  Burnice White      | S    | 🏍️Sons of Calydon           |          | 안뽑음                        |                         |      |
+| ⚡0호 엔비  Soldier 0 - Anby | S    | 🥈Defense Force - Silver Squad |       | v1.6 계2 뽑음                 | 무기 - 강공               |      |
+| ⚡트리거  Trigger            |      | 👊Obol Squad                |          | v1.6 계2 뽑음                 | 무기 - 격파               |      |
+| 🗡펄크라 페리니  Pulchra Fellini |   | 🏍️Sons of Calydon           |          | v1.6 계2 뽑음                 | 무기 - 격파               |      |
+| ✨비비안  Vivian             | S    | 🕊️Mockingbird               |          | 뽑음                         | 무기 - 이상               |      |
+|   귤복복  Ju Fufu             |      |   운규산                     |          |                              |                         |      |
+| 🗡제인 도  Jane Doe          | S    | 🚔N.E.P.S.                  |          | 안뽑음                        |                         |      |
+| 🔥버니스  Burnice White      | S    | 🏍️Sons of Calydon           |          | 안뽑음                        |                          |      |
 | ❄️엘렌  Ellen               | S    | 🧹Victoria Housekeeping Co  |           | 안뽑음                        |                         |      |
 | ✨주연  Zhu Yuan            | S    | 🚔N.E.P.S.                  |           | 안뽑음                        | 꿰뚫기 Pierce-type       |      |
 |                             |      |                             |           |                              |                         |      |
