@@ -100,4 +100,7 @@ https://genshin-impact.fandom.com/wiki/Character/List
 |🔥| 마비카       | Mavuika    | January 1, 2025     | 5.3 전반  |
 |❄️| 시틀라리     | Citlali    | "                   |           |
 |🌪️| 남연        | Lan Yan 蓝砚 | January 21, 2025   | 5.3 후반  |
+|🌪️| 미즈키       | Yumemizuki Mizuki | February 12, 2025 | 5.4 전반 |
+|⚡| 바레사       | Varesa      |                    | 5.5      |
+|⚡| 얀사         | Iansan     |                     |         |
 |  |             |             |                    |          |
