@@ -36,11 +36,14 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             | M6 60/60 | S2 흐느끼는 요람     Lv.60/60  | Weeping Cradl            | 신뢰 |
 | 🔥11호  Soldier 11          | S    | 👊Obol Squad                |    60/60 |                               |                         | 친밀 |
 | 🗡코린  Corin Wickes        | A    | 🧹Victoria Housekeeping Co  | M6 35/40 |                               |                         | 신뢰 |
-| 🗡펄크라 페리니  Pulchra Fellini |   | 🏍️Sons of Calydon           |          | v1.6 계2 뽑음                 | 무기 - 격파               |      |
+| 🗡펄크라 페리니  Pulchra Fellini |   | 🏍️Sons of Calydon           |         | 계2                           | 무기 - 격파               |      |
 |                             |      |                             |          |                               |                         |      |
 | ⚡트리거  Trigger            |      | 👊Obol Squad                |          | v1.6 계2 뽑음                 | 무기 - 격파               |      |
-| ✨비비안  Vivian             | S    | 🕊️Mockingbird               |          | 뽑음                         | 무기 - 이상               |      |
-|   귤복복  Ju Fufu             |      |   운규산                     |          |                              |                         |      |
+| ✨비비안  Vivian             | S    | 🕊️Mockingbird               |          | v1.7 계1 뽑음                 | 무기 - 이상               |      |
+| ❄️휴고                       |      | 🕊️Mockingbird               |          | 계2 뽑음                      |                         |      |
+|   의현                       |      |   운규산                      |          | 계1 뽑음                      | 스킨 예정                |     |
+|   귤복복  Ju Fufu             |      |   운규산                     |          | 계1 뽑음                      |                         |      |
+|                             |      |                             |           |                              |                         |      |
 | 🗡제인 도  Jane Doe          | S    | 🚔N.E.P.S.                  |          | 안뽑음                        |                         |      |
 | 🔥버니스  Burnice White      | S    | 🏍️Sons of Calydon           |          | 안뽑음                        |                          |      |
 | ❄️엘렌  Ellen               | S    | 🧹Victoria Housekeeping Co  |           | 안뽑음                        |                         |      |
