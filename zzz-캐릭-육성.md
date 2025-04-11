@@ -40,10 +40,10 @@ zzz 캐릭 육성  [[zzz HDD]]
 |                             |      |                             |          |                               |                         |      |
 | ⚡트리거  Trigger            |      | 👊Obol Squad                |          | v1.6 계2 뽑음                 | 무기 - 격파               |      |
 | ✨비비안  Vivian             | S    | 🕊️Mockingbird               |          | v1.7 계1 뽑음                 | 무기 - 이상               |      |
-| ❄️휴고                       |      | 🕊️Mockingbird               |          | 계2 뽑음                      |                         |      |
-|   의현                       |      |   운규산                      |          | 계1 뽑음                      | 스킨 예정                |     |
-|   귤복복  Ju Fufu             |      |   운규산                     |          | 계1 뽑음                      |                         |      |
-|                             |      |                             |           |                              |                         |      |
+| ❄️휴고                       |      | 🕊️Mockingbird               |          | v1.7 계2 뽑음                 |                         |      |
+|   의현   儀玄                 |      | ⛰️운규산                      |          | v2.0 계1 뽑음                | 스킨 예정                |     |
+|   귤복복  Ju Fufu             |      | ⛰️운규산                     |          | v2.0 계1 뽑음                 |                         |      |
+|                             |      |                             |         |                             |                         |      |
 | 🗡제인 도  Jane Doe          | S    | 🚔N.E.P.S.                  |          | 안뽑음                        |                         |      |
 | 🔥버니스  Burnice White      | S    | 🏍️Sons of Calydon           |          | 안뽑음                        |                          |      |
 | ❄️엘렌  Ellen               | S    | 🧹Victoria Housekeeping Co  |           | 안뽑음                        |                         |      |
