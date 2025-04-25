@@ -18,7 +18,10 @@ zzz 빌드
 |                |           |                                       |                                     |                               |
 
 ```
-루미나 광장 - 
+❄️소우카쿠
+이상마 공퍼 이상장악
+4블루스
+
 ⚡청의
 Disk 4  CRIT Rate% >= CRIT DMG%
 Disk 5  Electric DMG%
