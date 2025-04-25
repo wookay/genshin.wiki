@@ -18,6 +18,7 @@ zzz 빌드
 |                |           |                                       |                                     |                               |
 
 ```
+루미나 광장 - 
 ⚡청의
 Disk 4  CRIT Rate% >= CRIT DMG%
 Disk 5  Electric DMG%
