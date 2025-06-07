@@ -10,40 +10,49 @@ zzz 캐릭 육성  [[zzz HDD]]
 
 | Zenless Zone Zero              | 계1   | 계2    |
 |--------------------------------|-------|-------|
-| 로프넷 레벨  Inter-Knot Level    | Lv 59 | Lv 57 |
+| 로프넷 레벨  Inter-Knot Level    | Lv 60 | Lv 57 |
 | A 에테르 배터리 (배터리 60pt 회복) |    86 |       |
 | S 조율 튜너 (디스크 메인 속성 지정) |    8  |       |
 | S 햄스터 우리 접근기              |    4  |       |
 |                                |       |       |
 
 
-| 🗡🔥❄️⚡✨                | Rank | Faction                     | Lv.       | ⚙️ W-Engines                |                        | 신뢰  |
+| 계1 🗡🔥❄️⚡✨             | Rank | Faction                     | Lv.       | ⚙️ W-Engines                |                        |     |
 |-----------------------------|------|-----------------------------|-----------|-----------------------------|------------------------|------|
-| 🗡파이퍼 휠  Piper Wheel     | A    | 🏍️Sons of Calydon           | M6 60/60 | A5 뛰뛰빵빵           Lv.60/60 | Roaring Ride           | -_- |
-| 🗡카이사르  Caesar King      | S    | 🏍️Sons of Calydon           |    60/60 | A1 오리지널 변신 아이템 Lv.60/60 | Original Transmorpher | -_- |
-| 🗡네코미야  Nekomiya Mana    | S    | 🐇Cunning Hares             | M1 20/20 | A2 하우스키퍼      Lv.41/50    | Housekeeper            | -_- |
+| 🗡파이퍼 휠  Piper Wheel     | A    | 🏍️Sons of Calydon           | M6 60/60 | A5 뛰뛰빵빵           Lv.60/60 | Roaring Ride           |     |
+| 🗡카이사르  Caesar King      | S    | 🏍️Sons of Calydon           |    60/60 | A1 오리지널 변신 아이템 Lv.60/60 | Original Transmorpher |      |
 | 🔥이블린  Evelyn             | S    | ⚜Stars of Lyra             | M2 60/60 | S1 심금을 울리는 야상곡 Lv.60/60 | Heartstring Nocturne  |      |
-| 🔥루시  Lucy                 | A    | 🏍️Sons of Calydon          | M6 60/60 | A5 시간의 파편        Lv.60/60  | Slice of Time          | 우호 |
+| 🔥루시  Lucy                 | A    | 🏍️Sons of Calydon          | M6 60/60 | A5 시간의 파편        Lv.60/60  | Slice of Time          |      |
 | 🧊미야비  Hoshimi Miyabi     | S    | 特 Section 6                |    60/60 | S1 싸락눈 내린 별각   Lv.60/60   | Hailstorm Shrine      |      |
 | ❄️소우카쿠  Soukaku          | A    | 特 Section 6                | M6 30/30 | A5 수줍은 악마        Lv.0/10   | Bashful Demon          |      |
-| ⚡엔비  Anby                | A    | 🐇Cunning Hares             | M6 60/60 | A5 데마라 배터리 II형 Lv.60/60   | Demara Battery Mark II | 신뢰 |
-| ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  |    60/60 | A3 리볼버 로터       Lv.60/60   | Six Shooter            | 우호 |
+| ⚡엔비  Anby                | A    | 🐇Cunning Hares             | M6 60/60 | A5 데마라 배터리 II형 Lv.60/60   | Demara Battery Mark II |     |
+| ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  |    60/60 | A3 리볼버 로터       Lv.60/60   | Six Shooter            |      |
 | ⚡야나기  Yanagi            | S    | 特 Section 6                 |    60/60 | S1 시류의 현자       Lv.60/60   | Timeweaver             |      |
 | ⚡하루마사   Harumasa        | S    | 特 Section 6                 |    20/30 | A5 도금된 화신풍     Lv.60/60  | Gilded Blossom          |      |
-| ⚡0호 엔비  Soldier 0 - Anby | S    | 🥈Defense Force - Silver Squad |       | v1.6 계2 뽑음                 | 무기 - 강공               |      |
+| ⚡그레이스  Grace            | S    | 🚧Belobog                   |          |                              |                         |      |
 | ⚡앤톤  Anton Ivanov        | A    | 🚧Belobog                   | M6 55/60 | A5 별빛 엔진         Lv.60/60  | Starlight Engine        |      |
 | ✨아스트라 야오  Astra Yao    | S    | ⚜Stars of Lyra            |     1/10 | A2 호전적인 꽝꽝이    Lv.60/60  | Kaboom the Cannon       |      |
-| ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             | M6 60/60 | S2 흐느끼는 요람     Lv.60/60  | Weeping Cradl            | 신뢰 |
-| 🔥11호  Soldier 11          | S    | 👊Obol Squad                |    60/60 |                              |                         | 친밀 |
-| 🗡코린  Corin Wickes        | A    | 🧹Victoria Housekeeping Co  | M6 35/40 |                              |                         | 신뢰 |
-| 🗡펄크라 페리니  Pulchra Fellini |   | 🏍️Sons of Calydon           |          | 계2                          | 무기 - 격파               |      |
-| ⚡트리거  Trigger            |      | 👊Obol Squad                |          | v1.6 계2 뽑음                | 무기 - 격파               |      |
+| ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             | M6 60/60 | S2 흐느끼는 요람     Lv.60/60  | Weeping Cradl            |     |
+| 🔥11호  Soldier 11          | S    | 👊Obol Squad                |    60/60 |                              |                         |      |
 | ✨비비안  Vivian             | S    | 🕊️Mockingbird               |          | v1.7 계1 뽑음                | 무기 - 이상               |      |
 |                              |      |                             |          |                             |                         |      |
-|   의현   儀玄                 |      | ⛰️운규산                     |          | v2.0 계1 뽑음                | 스킨 예정                |     |
+
+
+| 계2 🗡🔥❄️⚡✨             | Rank | Faction                     | Lv.       | ⚙️ W-Engines                |                        |     |
+|-----------------------------|------|-----------------------------|-----------|-----------------------------|------------------------|------|
+| ⚡0호 엔비  Soldier 0 - Anby | S    | 🥈Defense Force - Silver Squad |       | v1.6 계2 뽑음                 |                        |      |
+| ⚡트리거  Trigger            |      | 👊Obol Squad                |          | v1.6 계2 뽑음                 |                        |      |
+| 💫의현   儀玄  Yixuan        | S    | ⛰️운규산                     |          | S1 청명의 보금자리   Lv.60/60  | Qingming Birdcage       |     |
+| 🗡네코미야  Nekomiya Mana    | S    | 🐇Cunning Hares             | M1 20/20 | A2 하우스키퍼      Lv.41/50    | Housekeeper            |     |
+| 🗡펄크라 페리니  Pulchra Fellini |   | 🏍️Sons of Calydon           |          | 계2                          | 무기 - 격파               |      |
+| 🗡코린  Corin Wickes        | A    | 🧹Victoria Housekeeping Co  | M6 35/40 |                              |                         |      |
+|                              |      |                             |          |                             |                         |      |
 | 🔥귤복복  Ju Fufu             | S    | ⛰️운규산                     |          | v2.0 계2 뽑음                |                         |      |
 |                              |      |                             |          |                             |                         |      |
-| ❄️휴고                       |      | 🕊️Mockingbird               |          | 안뽑음                       |                         |      |
+
+| 안뽑음 🗡🔥❄️⚡✨          | Rank | Faction                     | Lv.       | ⚙️ W-Engines                |                        |      |
+|-----------------------------|------|-----------------------------|-----------|-----------------------------|------------------------|------|
+| ❄️휴고    Hugo              | S   | 🕊️Mockingbird               |          | 안뽑음                       |                         |      |
 | 🗡제인 도  Jane Doe          | S    | 🚔N.E.P.S.                  |          | 안뽑음                        |                         |      |
 | 🔥버니스  Burnice White      | S    | 🏍️Sons of Calydon           |          | 안뽑음                        |                          |      |
 | ❄️엘렌  Ellen               | S    | 🧹Victoria Housekeeping Co  |           | 안뽑음                        |                         |      |
