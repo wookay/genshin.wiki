@@ -11,7 +11,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | Zenless Zone Zero              | 계1   | 계2    |
 |--------------------------------|-------|-------|
 | 로프넷 레벨  Inter-Knot Level    | Lv 60 | Lv 57 |
-| A 에테르 배터리 (배터리 60pt 회복) |  114  |  13   |
+| A 에테르 배터리 (배터리 60pt 회복) |  114  |  15   |
 | S 조율 튜너 (디스크 메인 속성 지정) |   16  |  15   |
 | S 햄스터 우리 접근기              |    8  |   1   |
 |                                |       |       |
@@ -38,26 +38,26 @@ zzz 캐릭 육성  [[zzz HDD]]
 |                              |      |                             |          |                             |                         |      |
 
 
-| 계2 🗡🔥❄️⚡✨             | Rank | Faction                     | Lv.       | ⚙️ W-Engines                |                        |     |
+| 계2 🗡🔥❄️⚡✨             | Rank | Faction                     | Lv.       | ⚙️ W-Engines               |                        |      |
 |-----------------------------|------|-----------------------------|-----------|-----------------------------|------------------------|------|
-| ⚡0호 엔비  Soldier 0 - Anby | S    | 🥈Defense Force - Silver Squad |       | v1.6 계2 뽑음                 |                        |      |
-| ⚡트리거  Trigger            |      | 👊Obol Squad                |          | v1.6 계2 뽑음                 |                        |      |
-| 💫의현   儀玄  Yixuan        | S    | ⛰️운규산                     |          | S1 청명의 보금자리   Lv.60/60  | Qingming Birdcage       |     |
-| 🗡네코미야  Nekomiya Mana    | S    | 🐇Cunning Hares             | M1 20/20 | A2 하우스키퍼      Lv.41/50    | Housekeeper            |     |
-| 🗡펄크라 페리니  Pulchra Fellini |   | 🏍️Sons of Calydon           |          | 계2                          | 무기 - 격파               |      |
-| 🗡코린  Corin Wickes        | A    | 🧹Victoria Housekeeping Co  | M6 35/40 |                              |                         |      |
-|                              |      |                             |          |                             |                         |      |
-| 🔥귤복복  Ju Fufu             | S    | ⛰️운규산                     |          | v2.0 계2 뽑음                |                         |      |
-|                              |      |                             |          |                             |                         |      |
+| ⚡0호 엔비  Soldier 0 - Anby | S    | 🥈Defense Force - Silver Squad | 60/60 | S1 순결한 희생      Lv.60/60  | Severed Innocence      |      |
+| ⚡트리거  Trigger            | S    | 👊Obol Squad                | M1 60/60 | S1 탐혼의 눈동자     Lv.60/60  | Spectral Gaze          |      |
+| 💫의현   儀玄  Yixuan        | S    | ⛰️운규산                     |    60/60 | S1 청명의 보금자리   Lv.60/60  | Qingming Birdcage      |      |
+| 🗡네코미야  Nekomiya Mana    | S    | 🐇Cunning Hares             | M1 20/20 | S1 스틸 쿠션        Lv.60/60  | Steel Cushion          |      |
+| 🗡펄크라 페리니  Pulchra Fellini |   | 🏍️Sons of Calydon           |          | 계2                          |                        |      |
+| 🗡코린  Corin Wickes         | A    | 🧹Victoria Housekeeping Co  | M6 35/40 |                             |                        |      |
+|                              |      |                             |          |                             |                        |      |
+| 🔥귤복복  Ju Fufu             | S    | ⛰️운규산                     |          | v2.0 계2 뽑음                |                        |      |
+|                              |      |                             |          |                             |                        |      |
 
 | 안뽑음 🗡🔥❄️⚡✨          | Rank | Faction                     | Lv.       | ⚙️ W-Engines                |                        |      |
 |-----------------------------|------|-----------------------------|-----------|-----------------------------|------------------------|------|
-| ❄️휴고    Hugo              | S   | 🕊️Mockingbird               |          | 안뽑음                       |                         |      |
-| 🗡제인 도  Jane Doe          | S    | 🚔N.E.P.S.                  |          | 안뽑음                        |                         |      |
-| 🔥버니스  Burnice White      | S    | 🏍️Sons of Calydon           |          | 안뽑음                        |                          |      |
-| ❄️엘렌  Ellen               | S    | 🧹Victoria Housekeeping Co  |           | 안뽑음                        |                         |      |
-| ✨주연  Zhu Yuan            | S    | 🚔N.E.P.S.                  |           | 안뽑음                        | 꿰뚫기 Pierce-type       |      |
-|                             |      |                             |           |                              |                         |      |
+| ❄️휴고     Hugo             | S    | 🕊️Mockingbird               |          | 안뽑음                        |                         |      |
+| 🗡제인 도  Jane Doe          | S    | 🚔N.E.P.S.                  |          | 안뽑음                        |                        |      |
+| 🔥라이터   Lighter           | S    | 🏍️Sons of Calydon           |          | 안뽑음                        |                        |      |
+| 🔥버니스   Burnice White     | S    | 🏍️Sons of Calydon           |          | 안뽑음                        |                        |      |
+| ❄️엘렌    Ellen             | S    | 🧹Victoria Housekeeping Co  |           | 안뽑음                       |                         |      |
+| ✨주연    Zhu Yuan          | S    | 🚔N.E.P.S.                  |           | 안뽑음                       | 꿰뚫기 Pierce-type       |      |
 
 ** Roles
 |            | Role                   |                                      |
