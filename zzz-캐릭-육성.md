@@ -36,7 +36,8 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🔥11호  Soldier 11          | S    | 👊Obol Squad                |    60/60 |                              |                         |      |
 | ✨비비안  Vivian             | S    | 🕊️Mockingbird               |   60/60  | S1 별빛 꿈을 누비는 새 Lv.60/60 | Flight of Fancy        |      |
 |                              |      |                             |          |                             |                         |      |
-| 🗡유즈하  Yuzuha              |      |                             |          | 계1 뽑음                     |                         |      |
+| 🗡유즈하  Yuzuha              |      |                             |          | 계1 뽑음                     | 지원                    |      |
+| 🗡앨리스  Alice               |      |                             |          | 계1 뽑음                     | 이상                    |      |
 |                              |      |                             |          |                             |                         |      |
 
 | 계2 🗡🔥❄️⚡✨             | Rank | Faction                     | Lv.       | ⚙️ W-Engines               |                        |      |
