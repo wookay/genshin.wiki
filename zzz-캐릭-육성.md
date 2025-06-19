@@ -49,7 +49,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🗡펄크라 페리니  Pulchra Fellini | A | 🏍️Sons of Calydon           |          | 계2                          |                        |      |
 | 🗡코린  Corin Wickes         | A    | 🧹Victoria Housekeeping Co  | M6 35/40 |                             |                        |      |
 |                              |      |                             |          |                             |                        |      |
-| 🔥귤복복  Ju Fufu             | S    | ⛰️운규산                     |          | v2.0 계2 뽑음                |                        |      |
+| 🔥귤복복  Ju Fufu             | S    | ⛰️운규산                     |          | v2.0 계2 뽑음 Stun           |                        |      |
 |                              |      |                             |          |                             |                        |      |
 
 | 안뽑음 🗡🔥❄️⚡✨          | Rank | Faction                     | Lv.       | ⚙️ W-Engines                |                        |      |
