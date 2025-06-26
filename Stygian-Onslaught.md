@@ -1,4 +1,4 @@
-[[]]
+[[Imaginarium Theater]]
 
 지맥 제압전  [[Stygian Onslaught]]
 * https://homdgcat.wiki/gi/3boss
