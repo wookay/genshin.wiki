@@ -1,0 +1,27 @@
+[[]]
+
+지맥 제압전  [[Stygian Onslaught]]
+* https://homdgcat.wiki/gi/3boss
+* Difficulty: Normal, Advancing, Hard, Menacing, Fearless, Dire
+
+### 5.7
+https://www.youtube.com/watch?v=UV9d4W8KZF0
+[F2P] Stygian Onslaught Fearless | New Endgame Genshin Impact 5.7 | SLaN
+
+ * 환인간
+   - 백술창 아를레키노
+   - 베넷: 교관4, ER 시계
+   - 절현 피슬: 공2 번2
+   - 드슬 시틀라리: 잿더미4, EM EM Crit
+
+----
+
+https://www.youtube.com/watch?v=x0AZKt_fnRU
+NEW ENDGAME Stygian Onslaught Fearless & Dire Difficulty 6 | Genshin Impact 5.7 | Reia
+ * 환인간 - 아를레키노 실로닌 레일라 베넷
+
+----
+
+https://www.youtube.com/watch?v=778yEIzporM
+Stygian Onslaught: Fearless Diluc All Bosses | 5.7 Stygian Onslaught | Genshin Impact | Cavernman
+ * 환인간 - 다이루크 베넷 나히다 향릉
