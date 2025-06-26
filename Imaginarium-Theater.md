@@ -4,7 +4,7 @@
   - [[genshin 상시]]
   - [[공연 비결]], [[그림 속 궤적]]
 
-지맥 제압전
+지맥 제압전  [[Stygian Onslaught]]
 * https://homdgcat.wiki/gi/3boss
 
 현실 속 환상극
