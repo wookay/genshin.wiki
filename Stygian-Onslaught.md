@@ -5,6 +5,17 @@
 * Difficulty: Normal, Advancing, Hard, Menacing, Fearless, Dire
 
 ### 5.7
+https://www.youtube.com/watch?v=4qXKMvjvVMw&t=59s
+[원신] 호두 (5.7 절망 환인간 42초)
+푸카리 colacocker
+ * 환인간
+   - 호두
+   - 치오리
+   - 실로닌
+   - 시틀: 교관4
+
+----
+
 https://www.youtube.com/watch?v=UV9d4W8KZF0
 [F2P] Stygian Onslaught Fearless | New Endgame Genshin Impact 5.7 | SLaN
 
