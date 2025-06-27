@@ -11,7 +11,7 @@ https://www.youtube.com/watch?v=4qXKMvjvVMw&t=59s
  * 환인간
    - 호두
    - 치오리
-   - 실로닌
+   - x실로닌
    - 시틀: 교관4
 
 ----
