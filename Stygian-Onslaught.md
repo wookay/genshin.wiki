@@ -16,6 +16,15 @@ https://www.youtube.com/watch?v=4qXKMvjvVMw&t=59s
 
 ----
 
+https://www.youtube.com/watch?v=_3ECKL1Dkw4
+ * 용암룡
+   - 향릉
+   - 얀샤
+   - 슈브
+   - 클로린드
+
+----
+
 https://www.youtube.com/watch?v=UV9d4W8KZF0
 [F2P] Stygian Onslaught Fearless | New Endgame Genshin Impact 5.7 | SLaN
 
