@@ -19,7 +19,7 @@ https://www.youtube.com/watch?v=4qXKMvjvVMw&t=59s
 https://www.youtube.com/watch?v=_3ECKL1Dkw4
  * 용암룡
    - 향릉
-   - 얀샤
+   - x얀샤  피슬
    - 슈브
    - 클로린드
 
