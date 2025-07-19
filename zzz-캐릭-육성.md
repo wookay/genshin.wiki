@@ -36,8 +36,8 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🔥11호  Soldier 11          | S    | 👊Obol Squad                |    60/60 |                              |                         |      |
 | ✨비비안  Vivian             | S    | 🕊️Mockingbird               |   60/60  | S1 별빛 꿈을 누비는 새 Lv.60/60 | Flight of Fancy        |      |
 |                              |      |                             |          |                             |                         |      |
-| 🗡유즈하  Yuzuha              |      |                             |          | 계1 뽑음                     | 지원                    |      |
-| 🗡앨리스  Alice               |      |                             |          | 계1 뽑음                     | 이상                    |      |
+| 🗡유즈하  Yuzuha              |      | 👻Spook Shack              |          | 계1 뽑음                     | 지원                    |      |
+| 🗡앨리스  Alice               |      | 👻Spook Shack              |          | 계1 뽑음                     | 이상                    |      |
 |                              |      |                             |          |                             |                         |      |
 
 | 계2 🗡🔥❄️⚡✨             | Rank | Faction                     | Lv.       | ⚙️ W-Engines               |                        |      |
@@ -92,6 +92,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🤖特걸리버 요원 Agent Gulliver | 🧊미야비 ⚡야나기 ❄️소우카쿠 (6과 2) | S4 | Lv.60/60  |
 | 🤖아보카부 Avocaboo (힐)    |                              (지원 1) | A5 | Lv.60/60  | 
 | 🤖🗡리볼버부 Bangvolver    | 🗡카이사르 🗡파이퍼 🗡코린 (물리 속성 2) | S1 | Lv.50/50  |
+| 🤖🕊️로빈  Robin           | ✨비비안                   (모킹버드 1) | S1 | Lv.60/60  |
 | 🤖탐험부 Exploreboo        |                              (지원 1) | A4 | Lv.20/20  |
 | 🤖🔥울보부 Cryboo          |                           (불 속성 2) | A3 | Lv.10/20  |
 | 🤖❄️사크부 Sharkboo       | 🧊미야비 ❄️소우카쿠        (얼음 속성 2) | S1 | Lv.1/10   |
