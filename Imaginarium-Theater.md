@@ -3,7 +3,7 @@
   - [[genshin 캐릭 목록]]
   - [[genshin 상시]]
   - [[공연 비결]], [[그림 속 궤적]]
-  - [[공월의 노래]]
+  - [[공월의 노래]]  Song of the Welkin Moon
 
 지맥 제압전  [[Stygian Onslaught]]
 * https://homdgcat.wiki/gi/3boss
