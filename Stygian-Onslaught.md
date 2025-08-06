@@ -2,8 +2,7 @@
 
 지맥 제압전  [[Stygian Onslaught]]
 * https://homdgcat.wiki/gi/3boss
-* Difficulty: Normal, Advancing, Hard, Menacing, Fearless, Dire
-              보통,    숙련,       어려움, 위험,    극한,      절망
+* Difficulty: 보통 Normal, 숙련 Advancing, 어려움 Hard, 위험 Menacing, 극한 Fearless, 절망 Dire
 
 ### 5.7
 
