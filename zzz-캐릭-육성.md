@@ -45,7 +45,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 계2 🗡🔥❄️⚡✨             | Rank | Faction                       | Lv.      | ⚙️ W-Engines               |                        |      |
 |-----------------------------|------|-------------------------------|----------|-----------------------------|------------------------|------|
 | 🧊미야비  Hoshimi Miyabi     | S    | 特 Section 6                  |    60/60 | S1 싸락눈 내린 별각   Lv.60/60 | Hailstorm Shrine       |      |
-| ⚡0호 엔비  Soldier 0 - Anby | S    | 🥈Defense Force - Silver Squad | 60/60  | S1 순결한 희생      Lv.60/60  | Severed Innocence      |      |
+| ⚡0호 엔비  Soldier 0 - Anby | S    | 👊Defense Force - Silver Squad | 60/60  | S1 순결한 희생      Lv.60/60  | Severed Innocence      |      |
 | ⚡트리거  Trigger            | S    | 👊Defense Force - Obol Squad | M1 60/60 | S1 탐혼의 눈동자     Lv.60/60  | Spectral Gaze          |      |
 | 💫의현   儀玄  Yixuan        | S    | ⛰️운규산                      |    60/60 | S1 청명의 보금자리   Lv.60/60  | Qingming Birdcage      |      |
 | 🔥귤복복  Ju Fufu             | S    | ⛰️운규산                      |          | v2.0 계2 뽑음 Stun           |                        |      |
