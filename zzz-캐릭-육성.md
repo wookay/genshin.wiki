@@ -10,7 +10,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 
 | Zenless Zone Zero              | 계1   | 계2    |
 |--------------------------------|-------|-------|
-| 로프넷 레벨  Inter-Knot Level    | Lv 60 | Lv 58 |
+| 로프넷 레벨  Inter-Knot Level    | Lv 60 | Lv 60 |
 | A 에테르 배터리 (배터리 60pt 회복) |  114  |  15   |
 | S 조율 튜너 (디스크 메인 속성 지정) |   16  |  15   |
 | S 햄스터 우리 접근기              |    8  |   1   |
@@ -33,24 +33,28 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ⚡앤톤  Anton Ivanov        | A    | 🚧Belobog                   | M6 60/60 | A5 별빛 엔진         Lv.60/60  | Starlight Engine        |      |
 | ✨아스트라 야오  Astra Yao    | S    | ⚜Stars of Lyra            |     60/60 | A1 호전적인 꽝꽝이    Lv.60/60  | Kaboom the Cannon       |      |
 | ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             | M6 60/60 | S2 흐느끼는 요람     Lv.60/60  | Weeping Cradl           |     |
-| 🔥11호  Soldier 11          | S    | 👊Obol Squad                |    60/60 |                              |                         |      |
-| ✨비비안  Vivian             | S    | 🕊️Mockingbird               |   60/60  | S1 별빛 꿈을 누비는 새 Lv.60/60 | Flight of Fancy        |      |
+| 🔥11호  Soldier 11          | S    | 👊New Eridu Defense Force    |    60/60 |                              |                        |      |
+| ✨비비안  Vivian             | S    | 🕊️Mockingbird               |    60/60 | S1 별빛 꿈을 누비는 새 Lv.60/60 | Flight of Fancy        |      |
+| 🗡유즈하  Yuzuha              |      | 👻Spook Shack              |          |                              |                        |      |
+| 🗡앨리스  Alice               |      | 👻Spook Shack              |          |                             |                         |      |
 |                              |      |                             |          |                             |                         |      |
-| 🗡유즈하  Yuzuha              |      | 👻Spook Shack              |          | 계1 뽑음                     | 지원                    |      |
-| 🗡앨리스  Alice               |      | 👻Spook Shack              |          | 계1 뽑음                     | 이상                    |      |
+| ✨루시아 Lucia                | S    |                             |          |                             |                         |      |
+| ❄️이드하리 Yidhari            | S    |                             |          |                             |                         |      |
 |                              |      |                             |          |                             |                         |      |
 
-| 계2 🗡🔥❄️⚡✨             | Rank | Faction                     | Lv.       | ⚙️ W-Engines               |                        |      |
-|-----------------------------|------|-----------------------------|-----------|-----------------------------|------------------------|------|
-| ⚡0호 엔비  Soldier 0 - Anby | S    | 🥈Defense Force - Silver Squad | 60/60 | S1 순결한 희생      Lv.60/60  | Severed Innocence      |      |
-| ⚡트리거  Trigger            | S    | 👊Obol Squad                | M1 60/60 | S1 탐혼의 눈동자     Lv.60/60  | Spectral Gaze          |      |
-| 💫의현   儀玄  Yixuan        | S    | ⛰️운규산                     |    60/60 | S1 청명의 보금자리   Lv.60/60  | Qingming Birdcage      |      |
-| 🗡네코미야  Nekomiya Mana    | S    | 🐇Cunning Hares             | M1 20/20 | S1 스틸 쿠션        Lv.60/60  | Steel Cushion          |      |
-| 🗡펄크라 페리니  Pulchra Fellini | A | 🏍️Sons of Calydon           |          | 계2                          |                        |      |
-| 🗡코린  Corin Wickes         | A    | 🧹Victoria Housekeeping Co  | M6 35/40 |                             |                        |      |
-|                              |      |                             |          |                             |                        |      |
-| 🔥귤복복  Ju Fufu             | S    | ⛰️운규산                     |          | v2.0 계2 뽑음 Stun           |                        |      |
-|                              |      |                             |          |                             |                        |      |
+| 계2 🗡🔥❄️⚡✨             | Rank | Faction                       | Lv.      | ⚙️ W-Engines               |                        |      |
+|-----------------------------|------|-------------------------------|----------|-----------------------------|------------------------|------|
+| 🧊미야비  Hoshimi Miyabi     | S    | 特 Section 6                  |    60/60 | S1 싸락눈 내린 별각   Lv.60/60 | Hailstorm Shrine       |      |
+| ⚡0호 엔비  Soldier 0 - Anby | S    | 🥈Defense Force - Silver Squad | 60/60  | S1 순결한 희생      Lv.60/60  | Severed Innocence      |      |
+| ⚡트리거  Trigger            | S    | 👊Defense Force - Obol Squad | M1 60/60 | S1 탐혼의 눈동자     Lv.60/60  | Spectral Gaze          |      |
+| 💫의현   儀玄  Yixuan        | S    | ⛰️운규산                      |    60/60 | S1 청명의 보금자리   Lv.60/60  | Qingming Birdcage      |      |
+| 🔥귤복복  Ju Fufu             | S    | ⛰️운규산                      |          | v2.0 계2 뽑음 Stun           |                        |      |
+| ⚡시드 Seed                  | S    | 👊Defense Force - Obol Squad |          |                             |                         |      |
+| 🔥오피 Orphie & Magus        | S     | 👊Defense Force - Obol Squad |          |                             |                        |      |
+| 🗡네코미야  Nekomiya Mana    | S    | 🐇Cunning Hares               | M1 20/20 | S1 스틸 쿠션        Lv.60/60  | Steel Cushion          |      |
+| 🗡펄크라 페리니  Pulchra Fellini | A | 🏍️Sons of Calydon             |          | 계2                          |                        |      |
+| 🗡코린  Corin Wickes         | A    | 🧹Victoria Housekeeping Co    | M6 35/40 |                             |                        |      |
+|                              |      |                               |          |                             |                        |      |
 
 | 안뽑음 🗡🔥❄️⚡✨          | Rank | Faction                     | Lv.       | ⚙️ W-Engines                |                        |      |
 |-----------------------------|------|-----------------------------|-----------|-----------------------------|------------------------|------|
@@ -61,28 +65,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ❄️엘렌    Ellen             | S    | 🧹Victoria Housekeeping Co  |           | 안뽑음                       |                         |      |
 | ✨주연    Zhu Yuan          | S    | 🚔N.E.P.S.                  |           | 안뽑음                       | 꿰뚫기 Pierce-type       |      |
 
-** Roles
-|            | Role                   |                                      |
-|------------|------------------------|--------------------------------------|
-| 🔥이블린     |                        |                                     |
-| 🔥11호      | 퓨어 딜러 Pure DPS      | Slash                                |
-| 🗡코린      | 퓨어 딜러 Pure DPS      | Charge                               |
-| 🗡파이퍼 휠  | 이상 딜러 Anomaly DPS   | Assault, Charge                      |
-| ⚡야나기     | 이상 딜러 Anomaly DPS   |                                     |
-| ⚡앤톤      |          Attack         | Pierce                              |
-| ✨니콜      | 지원      Support       | Debuff                              |
-| 🔥루시       | 지원     Support       | Buff, Charge, Minion                 |
-| ❄️소우카쿠   | 지원     Support        | Buff                                |
-| 🗡카이사르   | 방어     Defence        | Buff, Debuff, Hybrid (Stun), Shield |
-| ⚡청의      | 격파     Stun           | Charge, Debuff                      |
-| ⚡엔비      | 격파     Stun           | Combo                               | 
-| ⚡0호엔비    |         Attack         | Slash                               | 
-| ⚡트리거     | 격파    Stun           | Pierce                              | 
-|             |                        |                                     |
-
 ** 🤖방부  Bangboo
- * S급 지정 - 가챠 존버해서 v1.2 방부 뽑기
-
 | 보유                       |                                      |    |           |
 |---------------------------|--------------------------------------|----|-----------|
 | 🤖🐇에밀리온 Amillion      | ✨니콜 ⚡엔비               (토끼굴 2) | S1 | Lv.60/60 |  
