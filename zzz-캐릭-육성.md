@@ -38,8 +38,8 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🗡유즈하  Yuzuha              |      | 👻Spook Shack              |          |                              |                        |      |
 | 🗡앨리스  Alice               |      | 👻Spook Shack              |          |                             |                         |      |
 |                              |      |                             |          |                             |                         |      |
-| ✨루시아 Lucia                | S    |                             |          |                             |                         |      |
-| ❄️이드하리 Yidhari            | S    |                             |          |                             |                         |      |
+| ✨루시아 Lucia                | S    | 👻Spook Shack              |          |                             |                         |      |
+| ❄️이드하리 Yidhari            | S    | 👻Spook Shack              |          |                             |                         |      |
 |                              |      |                             |          |                             |                         |      |
 
 | 계2 🗡🔥❄️⚡✨             | Rank | Faction                       | Lv.      | ⚙️ W-Engines               |                        |      |
