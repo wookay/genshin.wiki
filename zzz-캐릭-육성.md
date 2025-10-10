@@ -33,7 +33,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ⚡앤톤  Anton Ivanov        | A    | 🚧Belobog                   | M6 60/60 | A5 별빛 엔진         Lv.60/60  | Starlight Engine        |      |
 | ✨아스트라 야오  Astra Yao    | S    | ⚜Stars of Lyra            |     60/60 | A1 호전적인 꽝꽝이    Lv.60/60  | Kaboom the Cannon       |      |
 | ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             | M6 60/60 | S2 흐느끼는 요람     Lv.60/60  | Weeping Cradl           |     |
-| 🔥11호  Soldier 11          | S    | 👊New Eridu Defense Force    |    60/60 |                              |                        |      |
+| 🔥11호  Soldier 11          | S    | 👊Defense Force - Obol Squad |    60/60 |                              |                        |      |
 | ✨비비안  Vivian             | S    | 🕊️Mockingbird               |    60/60 | S1 별빛 꿈을 누비는 새 Lv.60/60 | Flight of Fancy        |      |
 | 🗡유즈하  Yuzuha              |      | 👻Spook Shack              |          |                              |                        |      |
 | 🗡앨리스  Alice               |      | 👻Spook Shack              |          |                             |                         |      |
