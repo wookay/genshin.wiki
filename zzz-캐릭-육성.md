@@ -11,7 +11,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 
 | 계1 🗡🔥❄️⚡✨💢           | Rank | Faction                     |          | ⚙️ W-Engines               |                         |      |
 |-----------------------------|------|-----------------------------|----------|-----------------------------|-------------------------|------|
-| ✨루시아 Lucia               | S    | 👻Spook Shack               | v2.3    |                              |                        |      |
+| ✨루시아 Lucia               | S M1 | 👻Spook Shack               | v2.3    |                              |                        |      |
 | 🗡앨리스  Alice              | S    | 👻Spook Shack               | v2.1    |                              |                        |      |
 | 🗡유즈하  Yuzuha             | S    | 👻Spook Shack               | v2.1    |                              |                        |      |
 | ✨비비안  Vivian             | S    | 🕊️Mockingbird               | v1.7    | S1 별빛 꿈을 누비는 새 Lv.60/60 | Flight of Fancy        |      |
@@ -34,6 +34,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 
 | 계2 🗡🔥❄️⚡✨💢          | Rank | Faction                       |          | ⚙️ W-Engines               |                         |      |
 |-----------------------------|------|-------------------------------|----------|-----------------------------|------------------------|------|
+| 🗡다이아린  Dialyn           | S     | 🌿Krampus Compliance Authority | v2.4   | S1 Yesterday Calls          |                        |      |
 | 🔥오피 Orphie & Magus        | S     | 👊Defense Force - Obol Squad | v2.2    |                             |                        |      |
 | ⚡시드 Seed                  | S    | 👊Defense Force - Obol Squad  | v2.2    |                             |                        |      |
 | 🔥귤복복  Ju Fufu             | S    | ⛰️운규산                       | v2.0    |              Stun           |                        |      |
@@ -43,9 +44,11 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ⚡하루마사   Harumasa        | S    | 特 Section 6                   |  v1.4   | A5 도금된 화신풍     Lv.60/60  | Gilded Blossom         |      |
 | 🧊미야비  Hoshimi Miyabi     | S    | 特 Section 6                  | v1.4     | S1 싸락눈 내린 별각   Lv.60/60 | Hailstorm Shrine       |      |
 |                             |      |                               |          |                              |                        |      |
-| 🗡네코미야  Nekomiya Mana    | S    | 🐇Cunning Hares               | M1 20/20 | S1 스틸 쿠션        Lv.60/60  | Steel Cushion          |      |
+| 🔥11호  Soldier 11          | S M1 | 👊Defense Force - Obol Squad  |          |                              |                        |      |
+| 🗡네코미야  Nekomiya Mana    | S M1  | 🐇Cunning Hares               |         | S1 스틸 쿠션        Lv.60/60  | Steel Cushion          |      |
 | 🗡펄크라 페리니  Pulchra Fellini | A | 🏍️Sons of Calydon             |          | 계2                          |                        |      |
-| 🗡코린  Corin Wickes         | A    | 🧹Victoria Housekeeping Co    | M6 35/40 |                             |                        |      |
+| ✨니콜  Nicole Demara       | A M6  | 🐇Cunning Hares               |          | S2 흐느끼는 요람     Lv.60/60  | Weeping Cradl           |      |
+| 🗡코린  Corin Wickes         | A M6 | 🧹Victoria Housekeeping Co    |          |                             |                        |      |
 |                              |      |                               |          |                             |                        |      |
 
 | 안뽑음 🗡🔥❄️⚡✨💢        | Rank | Faction                     |           | ⚙️ W-Engines                |                        |      |
