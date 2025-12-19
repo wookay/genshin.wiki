@@ -22,7 +22,8 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🗡카이사르  Caesar King      | S    | 🏍️Sons of Calydon           | v1.2     | A1 오리지널 변신 아이템 Lv.60/60 | Original Transmorpher |      |
 | ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  | v1.1     | A3 리볼버 로터       Lv.60/60   | Six Shooter           |      |
 |                             |      |                             |          |                             |                      |      |
-| ⚔️엽빛나  叶瞬光               | S    | ⛰️운규산                      | v2.5    |                              |                      |      |
+| ⚔️엽빛나  叶瞬光               | S    | ⛰️운규산                      | v2.5     |                              |                      |      |
+|   치나츠 & 스킨                |      |                             | v2.6     |                             |                       |      |
 |                             |      |                             |          |                             |                      |      |
 | ⚡그레이스  Grace              | S    | 🚧Belobog                   | M2       |                              |                      |      |
 | 🔥11호  Soldier 11          | S    | 👊Defense Force - Obol Squad |          |                              |                      |      |
