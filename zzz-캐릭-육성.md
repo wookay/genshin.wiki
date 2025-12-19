@@ -9,8 +9,8 @@ zzz 캐릭 육성  [[zzz HDD]]
 | S 햄스터 우리 접근기              |    8  |   1   |
 |                                |       |       |
 
-| 계1 🗡🔥❄️⚡✨💢           | Rank | Faction                     |          | ⚙️ W-Engines               |                         |      |
-|-----------------------------|------|-----------------------------|----------|-----------------------------|-------------------------|------|
+| 계1 🗡🔥❄️⚡✨💢             | Rank | Faction                     |          | ⚙️ W-Engines               |                         |      |
+|---------------------------|------|-----------------------------|----------|-----------------------------|-------------------------|------|
 | ✨루시아 Lucia               | S M1 | 👻Spook Shack               | v2.3    |                              |                        |      |
 | 🗡앨리스  Alice              | S    | 👻Spook Shack               | v2.1    |                              |                        |      |
 | 🗡유즈하  Yuzuha             | S    | 👻Spook Shack               | v2.1    |                              |                        |      |
@@ -21,16 +21,18 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ⚡야나기  Yanagi            | S    | 特 Section 6                 | v1.3     | S1 시류의 현자       Lv.60/60   | Timeweaver            |      |
 | 🗡카이사르  Caesar King      | S    | 🏍️Sons of Calydon           | v1.2     | A1 오리지널 변신 아이템 Lv.60/60 | Original Transmorpher |      |
 | ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  | v1.1     | A3 리볼버 로터       Lv.60/60   | Six Shooter           |      |
-|                             |      |                             |          |                             |                          |      |
-| ⚡그레이스  Grace            | S    | 🚧Belobog                   | M2       |                              |                        |      |
-| 🔥11호  Soldier 11          | S    | 👊Defense Force - Obol Squad |          |                              |                        |      |
+|                             |      |                             |          |                             |                      |      |
+| ⚔️엽빛나  叶瞬光               | S    | ⛰️운규산                      | v2.5    |                              |                      |      |
+|                             |      |                             |          |                             |                      |      |
+| ⚡그레이스  Grace              | S    | 🚧Belobog                   | M2       |                              |                      |      |
+| 🔥11호  Soldier 11          | S    | 👊Defense Force - Obol Squad |          |                              |                      |      |
 | 🗡파이퍼 휠  Piper Wheel     | A    | 🏍️Sons of Calydon           | M6       | A5 뛰뛰빵빵           Lv.60/60 | Roaring Ride           |      |
 | 🔥루시  Lucy                 | A    | 🏍️Sons of Calydon          | M6       | A5 시간의 파편        Lv.60/60  | Slice of Time          |      |
 | ❄️소우카쿠  Soukaku          | A    | 特 Section 6                | M6       | A5 수줍은 악마        Lv.0/10   | Bashful Demon          |      |
 | ⚡엔비  Anby                | A    | 🐇Cunning Hares             | M6       | A5 데마라 배터리 II형 Lv.60/60   | Demara Battery Mark II |      |
 | ⚡앤톤  Anton Ivanov        | A    | 🚧Belobog                   | M6       | A5 별빛 엔진         Lv.60/60  | Starlight Engine        |      |
 | ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             | M6       | S2 흐느끼는 요람     Lv.60/60  | Weeping Cradl           |      |
-|                             |      |                             |          |                             |                          |      |
+|                             |      |                             |          |                           |                         |      |
 
 | 계2 🗡🔥❄️⚡✨💢          | Rank | Faction                       |          | ⚙️ W-Engines               |                         |      |
 |-----------------------------|------|-------------------------------|----------|-----------------------------|------------------------|------|
@@ -43,13 +45,16 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ⚡0호 엔비  Soldier 0 - Anby | S    | 👊Defense Force - Silver Squad | v1.6   | S1 순결한 희생      Lv.60/60  | Severed Innocence      |      |
 | ⚡하루마사   Harumasa        | S    | 特 Section 6                   |  v1.4   | A5 도금된 화신풍     Lv.60/60  | Gilded Blossom         |      |
 | 🧊미야비  Hoshimi Miyabi     | S    | 特 Section 6                  | v1.4     | S1 싸락눈 내린 별각   Lv.60/60 | Hailstorm Shrine       |      |
-|                             |      |                               |          |                              |                        |      |
-| 🔥11호  Soldier 11          | S M1 | 👊Defense Force - Obol Squad  |          |                              |                        |      |
+|                             |      |                               |          |                          |                        |      | 
+| 🗡제인 도  Jane Doe          | S    | 🚔N.E.P.S.                     | v1.1 v2.5 배포 |                      |                        |      |
+| ❄️자오  Zhao                 | S    | 🌿Krampus Compliance Authority | v2.5 배포 |                           |                        |      |
+|                            |      |                               |          |                             |                       |      |
+| 🔥11호  Soldier 11          | S M1 | 👊Defense Force - Obol Squad  |          |                            |                        |      |
 | 🗡네코미야  Nekomiya Mana    | S M1  | 🐇Cunning Hares               |         | S1 스틸 쿠션        Lv.60/60  | Steel Cushion          |      |
 | 🗡펄크라 페리니  Pulchra Fellini | A | 🏍️Sons of Calydon             |          | 계2                          |                        |      |
-| ✨니콜  Nicole Demara       | A M6  | 🐇Cunning Hares               |          | S2 흐느끼는 요람     Lv.60/60  | Weeping Cradl           |      |
-| 🗡코린  Corin Wickes         | A M6 | 🧹Victoria Housekeeping Co    |          |                             |                        |      |
-|                              |      |                               |          |                             |                        |      |
+| ✨니콜  Nicole Demara       | A M6  | 🐇Cunning Hares               |          | S2 흐느끼는 요람     Lv.60/60  | Weeping Cradl          |      |
+| 🗡코린  Corin Wickes         | A M6 | 🧹Victoria Housekeeping Co    |          |                             |                       |      |
+|                            |      |                               |          |                             |                       |      |
 
 | 안뽑음 🗡🔥❄️⚡✨💢        | Rank | Faction                     |           | ⚙️ W-Engines                |                        |      |
 |-----------------------------|------|-----------------------------|-----------|-----------------------------|------------------------|------|
@@ -57,7 +62,6 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ❄️휴고     Hugo             | S    | 🕊️Mockingbird               | v1.7     |                              |                        |      |
 | 🔥라이터   Lighter           | S    | 🏍️Sons of Calydon           | v1.3     |                              |                        |      |
 | 🔥버니스   Burnice White     | S    | 🏍️Sons of Calydon           | v1.2     |                              |                        |      |
-| 🗡제인 도  Jane Doe          | S    | 🚔N.E.P.S.                  | v1.1     |                              |                        |      |
 | ✨주연    Zhu Yuan          | S    | 🚔N.E.P.S.                  | v1.0      |                             | Pierce-type 꿰뚫기       |      |
 | ❄️엘렌    Ellen             | S    | 🧹Victoria Housekeeping Co  | v1.0      |                             |                         |      |
 
