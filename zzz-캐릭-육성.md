@@ -47,7 +47,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ⚡하루마사   Harumasa        | S    | 特 Section 6                   |  v1.4   | A5 도금된 화신풍     Lv.60/60  | Gilded Blossom         |      |
 | 🧊미야비  Hoshimi Miyabi     | S    | 特 Section 6                  | v1.4     | S1 싸락눈 내린 별각   Lv.60/60 | Hailstorm Shrine       |      |
 |                             |      |                               |          |                          |                        |      | 
-| 🗡제인 도  Jane Doe          | S    | 🚔N.E.P.S.                     | v1.1 v2.5 배포 |                      |                        |      |
+| 🗡제인 도  Jane Doe          | S    | 🚔N.E.P.S.                     | v1.1 v2.5 스킨, 픽업 |                 |                        |      |
 | ❄️자오  Zhao                 | S    | 🌿Krampus Compliance Authority | v2.5 배포 |                           |                        |      |
 |                            |      |                               |          |                             |                       |      |
 | 🔥11호  Soldier 11          | S M1 | 👊Defense Force - Obol Squad  |          |                            |                        |      |
