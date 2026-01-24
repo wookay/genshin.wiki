@@ -4,6 +4,22 @@
 * https://homdgcat.wiki/gi/3boss
 * Difficulty: 보통 Normal, 숙련 Advancing, 어려움 Hard, 위험 Menacing, 극한 Fearless, 절망 Dire
 
+
+### 6.3
+https://www.youtube.com/watch?v=1cQTkNKWfn8
+
+```
+A1
+1       🍞치오리 💦콜롬비나 ⚡이네파 
+
+A2
+2       ⚡플린스 💦아이노3 ⚡피슬6 🌪️설탕6
+
+A3
+3       ❄️스커크 💦행추6 💦푸리나 ❄️에스코피에
+```
+
+
 ### 5.7
 
 ```
