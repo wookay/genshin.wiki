@@ -1,4 +1,5 @@
 ** 덱
+```
 ### a2 재깍흑마5
 # 직업: 흑마법사
 # 대전 방식: 정규
@@ -32,7 +33,7 @@
 AAECAdTwBhKUoASWuAauwAaxwQaUygaW0waL3Ab23QaK4gaq6gbh6wasiAeCmAfsmweGnQfXnQfenQfgnQcGlbMGheIG7eoGqYgH4ZsHqq0HAAA=
 # 
 # 이 덱을 사용하려면 클립보드에 복사한 후 하스스톤에서 새로운 덱을 만드세요.
-
+```
 
 
 * https://hsreplay.net/replay/oDi2UEvxrxSRKiiADxhY69
