@@ -26,14 +26,14 @@ zzz 캐릭 육성  [[zzz HDD]]
 |   치나츠 & 스킨                |      |                             | v2.6     |                             |                       |      |
 |                             |      |                             |          |                             |                      |      |
 |                             |      |                             |          |                             |                      |      |
-| ⚡그레이스  Grace              | S    | 🚧Belobog                   | M2       |                              |                      |      |
+| ⚡그레이스  Grace            | S M2 STR 6/6 | 🚧Belobog           |          |                              |                      |      |
 | 🔥11호  Soldier 11          | S    | 👊Defense Force - Obol Squad |          |                              |                      |      |
-| 🗡파이퍼 휠  Piper Wheel     | A    | 🏍️Sons of Calydon           | M6       | A5 뛰뛰빵빵           Lv.60/60 | Roaring Ride           |      |
-| 🔥루시  Lucy                 | A    | 🏍️Sons of Calydon          | M6       | A5 시간의 파편        Lv.60/60  | Slice of Time          |      |
-| ❄️소우카쿠  Soukaku          | A    | 特 Section 6                | M6       | A5 수줍은 악마        Lv.0/10   | Bashful Demon          |      |
-| ⚡엔비  Anby                | A    | 🐇Cunning Hares             | M6       | A5 데마라 배터리 II형 Lv.60/60   | Demara Battery Mark II |      |
-| ⚡앤톤  Anton Ivanov        | A    | 🚧Belobog                   | M6       | A5 별빛 엔진         Lv.60/60  | Starlight Engine        |      |
-| ✨니콜  Nicole Demara       | A    | 🐇Cunning Hares             | M6       | S2 흐느끼는 요람     Lv.60/60  | Weeping Cradl           |      |
+| 🗡파이퍼 휠  Piper Wheel     | A M6 | 🏍️Sons of Calydon           |          | A5 뛰뛰빵빵           Lv.60/60 | Roaring Ride           |      |
+| 🔥루시  Lucy                 | A M6 | 🏍️Sons of Calydon          |          | A5 시간의 파편        Lv.60/60  | Slice of Time          |      |
+| ❄️소우카쿠  Soukaku          | A M6 | 特 Section 6                |          | A5 수줍은 악마        Lv.0/10   | Bashful Demon          |      |
+| ⚡엔비  Anby                | A M6 | 🐇Cunning Hares             |          | A5 데마라 배터리 II형 Lv.60/60   | Demara Battery Mark II |      |
+| ⚡앤톤  Anton Ivanov        | A M6 | 🚧Belobog                   |          | A5 별빛 엔진         Lv.60/60  | Starlight Engine        |      |
+| ✨니콜  Nicole Demara       | A M6 | 🐇Cunning Hares             |          | S2 흐느끼는 요람     Lv.60/60  | Weeping Cradl           |      |
 |                             |      |                             |          |                           |                         |      |
 
 | 계2 🗡🔥❄️⚡✨💢          | Rank | Faction                       |          | ⚙️ W-Engines               |                         |      |
@@ -55,7 +55,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 🗡네코미야  Nekomiya Mana    | S M1  | 🐇Cunning Hares               |         | S1 스틸 쿠션        Lv.60/60  | Steel Cushion          |      |
 | 🗡펄크라 페리니  Pulchra Fellini | A | 🏍️Sons of Calydon             |          | 계2                          |                        |      |
 | ✨니콜  Nicole Demara       | A M6  | 🐇Cunning Hares               |          | S2 흐느끼는 요람     Lv.60/60  | Weeping Cradl          |      |
-| 🗡코린  Corin Wickes         | A M6 | 🧹Victoria Housekeeping Co    |          |                             |                       |      |
+| 🗡코린  Corin Wickes        | A M6 | 🧹Victoria Housekeeping Co    |          |                             |                       |      |
 |                            |      |                               |          |                             |                       |      |
 
 | 안뽑음 🗡🔥❄️⚡✨💢        | Rank | Faction                     |           | ⚙️ W-Engines                |                        |      |
