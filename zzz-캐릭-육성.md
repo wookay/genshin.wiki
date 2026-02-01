@@ -25,6 +25,7 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ⚔️엽빛나  叶瞬光               | S    | ⛰️운규산                      | v2.5     |                              |                      |      |
 |   치나츠 & 스킨                |      |                             | v2.6     |                             |                       |      |
 |                             |      |                             |          |                             |                      |      |
+|                             |      |                             |          |                             |                      |      |
 | ⚡그레이스  Grace              | S    | 🚧Belobog                   | M2       |                              |                      |      |
 | 🔥11호  Soldier 11          | S    | 👊Defense Force - Obol Squad |          |                              |                      |      |
 | 🗡파이퍼 휠  Piper Wheel     | A    | 🏍️Sons of Calydon           | M6       | A5 뛰뛰빵빵           Lv.60/60 | Roaring Ride           |      |
@@ -44,13 +45,13 @@ zzz 캐릭 육성  [[zzz HDD]]
 | 💫의현   儀玄  Yixuan        | S    | ⛰️운규산                        | v2.0   | S1 청명의 보금자리   Lv.60/60  | Qingming Birdcage      |      |
 | ⚡트리거  Trigger            | S M1 | 👊Defense Force - Obol Squad   | v1.6   | S1 탐혼의 눈동자     Lv.60/60  | Spectral Gaze          |      |
 | ⚡0호 엔비  Soldier 0 - Anby | S    | 👊Defense Force - Silver Squad | v1.6   | S1 순결한 희생      Lv.60/60  | Severed Innocence      |      |
+| 🔥11호  Soldier 11         | S M2 STR 0/6 | 👊Defense Force - Obol Squad |    | S3 유황석                     |                        |      |
 | ⚡하루마사   Harumasa        | S    | 特 Section 6                   |  v1.4   | A5 도금된 화신풍     Lv.60/60  | Gilded Blossom         |      |
 | 🧊미야비  Hoshimi Miyabi     | S    | 特 Section 6                  | v1.4     | S1 싸락눈 내린 별각   Lv.60/60 | Hailstorm Shrine       |      |
-|                             |      |                               |          |                          |                        |      | 
-| 🗡제인 도  Jane Doe          | S    | 🚔N.E.P.S.                     | v1.1 v2.5 스킨, 픽업 |                 |                        |      |
+|                             |      |                               |          |                             |                        |      | 
+| 🗡제인 도  Jane Doe          | S    | 🚔N.E.P.S.                     | v1.1 v2.5 스킨 |                      |                        |      |
 | ❄️자오  Zhao                 | S    | 🌿Krampus Compliance Authority | v2.5 배포 |                           |                        |      |
-|                            |      |                               |          |                             |                       |      |
-| 🔥11호  Soldier 11          | S M1 | 👊Defense Force - Obol Squad  |          |                            |                        |      |
+|                            |      |                               |           |                             |                       |      |
 | 🗡네코미야  Nekomiya Mana    | S M1  | 🐇Cunning Hares               |         | S1 스틸 쿠션        Lv.60/60  | Steel Cushion          |      |
 | 🗡펄크라 페리니  Pulchra Fellini | A | 🏍️Sons of Calydon             |          | 계2                          |                        |      |
 | ✨니콜  Nicole Demara       | A M6  | 🐇Cunning Hares               |          | S2 흐느끼는 요람     Lv.60/60  | Weeping Cradl          |      |
