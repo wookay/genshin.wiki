@@ -23,10 +23,10 @@ zzz 캐릭 육성  [[zzz HDD]]
 | ⚡청의  Qingyi              | S    | 🚔N.E.P.S.                  | v1.1     | A3 리볼버 로터       Lv.60/60   | Six Shooter           |      |
 |                             |      |                             |          |                             |                      |      |
 | ⚔️엽빛나  叶瞬光             | S    | ⛰️운규산                     | v2.5     |                              |                      |      |
-|   치나츠  千夏                | S   | 😇AOD                       | v2.6     |                             |                       |      |
+| 🗡치나츠  千夏                | S   | 😇AOD                       | v2.6     |                             |                       |      |
+| ✨아리아  Aria               | S    | 😇AOD                      | v2.6      |                             |                      |      |
 |                             |      |                             |          |                             |                      |      |
-|                             |      |                             |          |                             |                      |      |
-| ⚡그레이스  Grace            | S M2 STR 6/6 | 🚧Belobog           |          |                              |                      |      |
+| ⚡그레이스  Grace            | S M3 STR 6/6 | 🚧Belobog           |          |                              |                      |      |
 | 🔥11호  Soldier 11          | S    | 👊Defense Force - Obol Squad |          |                              |                      |      |
 | 🗡파이퍼 휠  Piper Wheel     | A M6 | 🏍️Sons of Calydon           |          | A5 뛰뛰빵빵           Lv.60/60 | Roaring Ride           |      |
 | 🔥루시  Lucy                 | A M6 | 🏍️Sons of Calydon          |          | A5 시간의 파편        Lv.60/60  | Slice of Time          |      |
