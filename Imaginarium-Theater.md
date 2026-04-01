@@ -10,8 +10,11 @@
 * https://homdgcat.wiki/gi/3boss
 
 현실 속 환상극
-* https://homdgcat.wiki/gi/maze?lang=KR
-  - 9별 : 축성의 서리 보상
+* https://genshin-impact.fandom.com/wiki/Imaginarium_Theater/Seasons
+
+* 2026 4월 💦❄️🍞   2026/4/01 - 2026/04/
+  - 개막 💦모나 💦행추 ❄️라이오슬리 ❄️로자리아 🍞나비아 🍞카치나
+  - 초청 🌪️차스카 🌪️설탕 🔥클레 🌱라우마
 
 * 2026 3월 ⚡❄️🌪️   2026/3/01 - 2026/03/
   - 개막 ⚡바레사 ⚡도리 ❄️유라 ❄️미카 🌪️한운 🌪️사유
